@@ -1,0 +1,1 @@
+{"sms":{"ready":false,"detail":"短信服务未配置（SMS_PROVIDER=aliyun）"},"email":{"ready":true,"detail":""},"oauth":{"wechat":{"ready":false,"detail":"微信登录未配置（WECHAT_APP_ID / WECHAT_APP_SECRET）"},"qq":{"ready":false,"detail":"QQ 登录未配置（QQ_APP_ID / QQ_APP_SECRET）"}}}

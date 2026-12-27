@@ -1,0 +1,23 @@
+{
+  "version": "2.2.0",
+  "generated_at": "2026-12-27",
+  "viewport": "1440x1000",
+  "local_url": "http://127.0.0.1:4173/",
+  "original_url": "https://maizhizhennongyepingtai.cloud/",
+  "pairs": [
+    {
+      "page": "登录页（未登录）",
+      "original": "evidence/original_login.png",
+      "local": "evidence/e2e_v2/local_login.png",
+      "mean_abs_diff": 15.26,
+      "pixels_near_identical_pct": 90.7
+    },
+    {
+      "page": "农户首页（登录后）",
+      "original": "evidence/original_home.png",
+      "local": "evidence/final_route_check_v2/farmer_home.png",
+      "mean_abs_diff": 5.51,
+      "pixels_near_identical_pct": 94.5
+    }
+  ]
+}

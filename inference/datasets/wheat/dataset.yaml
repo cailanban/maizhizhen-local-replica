@@ -1,0 +1,17 @@
+path: /Users/jxy/Documents/Trae-CN/temp_20261227_01/inference/datasets/wheat
+train: images/train
+val: images/val
+test: images/test
+nc: 11
+names:
+  0: 白粉病
+  1: 赤霉病
+  2: 小麦叶锈病
+  3: 小麦条锈病
+  4: 小麦颖枯病
+  5: 蚜虫
+  6: 纹枯病
+  7: 麦蜘蛛
+  8: 黑穗病
+  9: 全蚀病
+  10: 健康

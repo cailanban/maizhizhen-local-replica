@@ -1,0 +1,454 @@
+{
+  "version": "2.2.1-qa",
+  "performance": {
+    "concurrency_30": {
+      "ok": 30,
+      "total": 30,
+      "wall_ms": 8
+    },
+    "endpoints": [
+      {
+        "label": "GET /api/public/stats",
+        "n": 12,
+        "avg_ms": 1,
+        "p50_ms": 1,
+        "p95_ms": 2,
+        "max_ms": 2,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "POST /api/auth/login/password",
+        "n": 8,
+        "avg_ms": 1,
+        "p50_ms": 1,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/history/detections",
+        "n": 12,
+        "avg_ms": 1,
+        "p50_ms": 0,
+        "p95_ms": 2,
+        "max_ms": 2,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/history/stats?days=30",
+        "n": 10,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/detect/diseases",
+        "n": 10,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/detect/disease/赤霉病",
+        "n": 10,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/policies",
+        "n": 10,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 0,
+        "max_ms": 0,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/weather/compare (cached)",
+        "n": 5,
+        "avg_ms": 358,
+        "p50_ms": 2,
+        "p95_ms": 1782,
+        "max_ms": 1782,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/weather/risk (cached)",
+        "n": 5,
+        "avg_ms": 1,
+        "p50_ms": 1,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/plots",
+        "n": 10,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/ai-hub/overview",
+        "n": 8,
+        "avg_ms": 0,
+        "p50_ms": 0,
+        "p95_ms": 1,
+        "max_ms": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/qa/models (probe cached)",
+        "n": 3,
+        "avg_ms": 123,
+        "p50_ms": 101,
+        "p95_ms": 172,
+        "max_ms": 172,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/ai-hub/retrieval-eval",
+        "n": 5,
+        "avg_ms": 18,
+        "p50_ms": 12,
+        "p95_ms": 47,
+        "max_ms": 47,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "GET /api/security-center/overview",
+        "n": 6,
+        "avg_ms": 1,
+        "p50_ms": 0,
+        "p95_ms": 2,
+        "max_ms": 2,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "POST /api/qa/ask (DeepSeek Flash)",
+        "n": 2,
+        "avg_ms": 10824,
+        "p50_ms": 12917,
+        "p95_ms": 12917,
+        "max_ms": 12917,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "label": "POST /api/detect/ (YOLO 真实推理, 样例)",
+        "n": 3,
+        "avg_ms": 116,
+        "p50_ms": 69,
+        "p95_ms": 211,
+        "max_ms": 211,
+        "statuses": [
+          200
+        ]
+      }
+    ]
+  },
+  "responsive": [
+    {
+      "viewport": "desktop",
+      "role": "anon",
+      "route": "/login",
+      "load_ms": 2014,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 545,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/",
+      "load_ms": 2066,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 773,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/detect",
+      "load_ms": 1921,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 273,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/weather",
+      "load_ms": 1932,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 1218,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/history",
+      "load_ms": 1913,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 891,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/knowledge",
+      "load_ms": 1942,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 5461,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "farmer",
+      "route": "/plots",
+      "load_ms": 1915,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 584,
+      "errs": []
+    },
+    {
+      "viewport": "desktop",
+      "role": "admin",
+      "route": "/ai-hub",
+      "load_ms": 1916,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "overflow": false,
+      "bodyLen": 609,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "anon",
+      "route": "/login",
+      "load_ms": 1921,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 523,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/",
+      "load_ms": 1951,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 760,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/detect",
+      "load_ms": 1931,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 260,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/weather",
+      "load_ms": 1911,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 1205,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/history",
+      "load_ms": 1921,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 878,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/knowledge",
+      "load_ms": 1918,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 5448,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "farmer",
+      "route": "/plots",
+      "load_ms": 1904,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 571,
+      "errs": []
+    },
+    {
+      "viewport": "tablet",
+      "role": "admin",
+      "route": "/ai-hub",
+      "load_ms": 1914,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "overflow": false,
+      "bodyLen": 595,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "anon",
+      "route": "/login",
+      "load_ms": 2302,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 173,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/",
+      "load_ms": 2377,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 731,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/detect",
+      "load_ms": 2318,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 249,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/weather",
+      "load_ms": 2306,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 1194,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/history",
+      "load_ms": 2304,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 867,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/knowledge",
+      "load_ms": 2322,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 5433,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "farmer",
+      "route": "/plots",
+      "load_ms": 2336,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 560,
+      "errs": []
+    },
+    {
+      "viewport": "mobile",
+      "role": "admin",
+      "route": "/ai-hub",
+      "load_ms": 2355,
+      "scrollW": 390,
+      "innerW": 390,
+      "overflow": false,
+      "bodyLen": 583,
+      "errs": []
+    }
+  ]
+}

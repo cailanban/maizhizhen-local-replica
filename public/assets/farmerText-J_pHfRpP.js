@@ -1,0 +1,1 @@
+function s(r){let e=String(r||"").trim();return!e||e==="无"||e==="—"?"":(e=e.replace(/[，、]?\s*甚至(绝收|毁产|绝产)/g,""),e=e.replace(/[，、][^，、]*(?:绝收|毁产|绝产)/g,""),e=e.replace(/大流行年/g,"流行年份").replace(/重发田块/g,"重病田"),e=e.replace(/(\d+(?:\.\d+)?\s*%)\s*[-–—]\s*(\d+(?:\.\d+)?\s*%)/g,"$1—$2"),e.replace(/[，；;]\s*$/,""))}export{s as l};

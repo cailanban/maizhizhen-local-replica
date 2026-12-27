@@ -1,0 +1,7 @@
+# 真实 YOLO 推理与训练依赖（Python 3.9+；Apple Silicon 自动启用 MPS，Linux 回退 CPU）
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.3
+pillow>=10.0
+numpy>=1.24
+pyyaml>=6.0

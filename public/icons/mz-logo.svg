@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 128" width="108" height="128" role="img" aria-label="麦智诊">
+  <defs>
+    <!-- 底板：米金渐变。忠于原图配色，且在深绿侧栏上有清晰边界
+         （若用原图那种深绿底，贴到深色侧栏上会糊成一片黑） -->
+    <linearGradient id="mzLogoBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E8CB"/>
+      <stop offset="1" stop-color="#E2C585"/>
+    </linearGradient>
+    <!-- 麦粒：米白到浅金的柔和渐变 -->
+    <linearGradient id="mzLogoGrain" x1=".25" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#FDF6E5"/>
+      <stop offset=".55" stop-color="#F2DCA8"/>
+      <stop offset="1" stop-color="#E2B768"/>
+    </linearGradient>
+    <!-- 麦芒：淡麦秆色，比麦粒浅一档 -->
+    <linearGradient id="mzLogoAwn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2C384"/>
+      <stop offset="1" stop-color="#C9A45E"/>
+    </linearGradient>
+    <!-- 叶片：嫩绿压暗一档，与米金底协调 -->
+    <linearGradient id="mzLogoLeaf" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#8BC15A"/>
+      <stop offset="1" stop-color="#689D3E"/>
+    </linearGradient>
+    <!-- 单颗麦粒：水滴形，尖端朝上、底部圆润 -->
+    <path id="mzGrain" d="M0 -13.2 C6.3 -12.5 9.6 -6.8 9.6 0 C9.6 6.8 5.5 11.5 0 11.5 C-5.5 11.5 -9.6 6.8 -9.6 0 C-9.6 -6.8 -6.3 -12.5 0 -13.2 Z"/>
+  </defs>
+
+  <!-- 底板 -->
+  <rect x="1" y="1" width="106" height="126" rx="26" fill="url(#mzLogoBg)"/>
+
+  <!-- 叶鞘秆 -->
+  <rect x="49" y="104" width="10" height="21" rx="5" fill="#6E963E"/>
+
+  <!-- 叶片：宽大包裹式，左右对称向上托住麦穗 -->
+  <path d="M54 120 C41 117 28 106 19 80 C33 86 47 100 54 114 Z" fill="url(#mzLogoLeaf)"/>
+  <path d="M54 120 C67 117 80 106 89 80 C75 86 61 100 54 114 Z" fill="#689D3E"/>
+
+  <!-- 麦芒：圆头细线，5 根放射 -->
+  <g fill="none" stroke="url(#mzLogoAwn)" stroke-width="2.6" stroke-linecap="round">
+    <path d="M54 24 L54 10"/>
+    <path d="M54 24 L42.5 13"/>
+    <path d="M54 24 L65.5 13"/>
+    <path d="M54 26 L36.5 18"/>
+    <path d="M54 26 L71.5 18"/>
+  </g>
+
+  <!-- 麦粒：顶部一颗 + 两列各四颗 -->
+  <g fill="url(#mzLogoGrain)" stroke="#CE963C" stroke-width="1.4">
+    <use href="#mzGrain" transform="translate(54 35)"/>
+    <use href="#mzGrain" transform="translate(43 50) rotate(-8)"/>
+    <use href="#mzGrain" transform="translate(65 50) rotate(8)"/>
+    <use href="#mzGrain" transform="translate(42 68) rotate(-6)"/>
+    <use href="#mzGrain" transform="translate(66 68) rotate(6)"/>
+    <use href="#mzGrain" transform="translate(43 86) rotate(-6)"/>
+    <use href="#mzGrain" transform="translate(65 86) rotate(6)"/>
+    <use href="#mzGrain" transform="translate(43 103) rotate(-8)"/>
+    <use href="#mzGrain" transform="translate(65 103) rotate(8)"/>
+  </g>
+  <!-- 顶粒高光 -->
+  <ellipse cx="51" cy="30" rx="2.6" ry="4" fill="rgba(255,255,255,0.65)"/>
+</svg>

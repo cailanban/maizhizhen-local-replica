@@ -1,0 +1,278 @@
+{
+  "/api/analytics/confidence": {
+    "file": "api__analytics__confidence.json",
+    "status": 200
+  },
+  "/api/analytics/disease": {
+    "file": "api__analytics__disease.json",
+    "status": 200
+  },
+  "/api/analytics/engines": {
+    "file": "api__analytics__engines.json",
+    "status": 200
+  },
+  "/api/analytics/hourly": {
+    "file": "api__analytics__hourly.json",
+    "status": 200
+  },
+  "/api/analytics/overview": {
+    "file": "api__analytics__overview.json",
+    "status": 200
+  },
+  "/api/analytics/plots": {
+    "file": "api__analytics__plots.json",
+    "status": 200
+  },
+  "/api/analytics/region": {
+    "file": "api__analytics__region.json",
+    "status": 200
+  },
+  "/api/analytics/trend": {
+    "file": "api__analytics__trend.json",
+    "status": 200
+  },
+  "/api/auth/account/impact": {
+    "file": "api__auth__account__impact.json",
+    "status": 200
+  },
+  "/api/auth/bindings": {
+    "file": "api__auth__bindings.json",
+    "status": 200
+  },
+  "/api/auth/channels/status": {
+    "file": "api__auth__channels__status.json",
+    "status": 200
+  },
+  "/api/auth/human-token": {
+    "file": "api__auth__human-token.json",
+    "status": 200
+  },
+  "/api/auth/logs": {
+    "file": "api__auth__logs.json",
+    "status": 200
+  },
+  "/api/auth/me": {
+    "file": "api__auth__me.json",
+    "status": 200
+  },
+  "/api/auth/roles": {
+    "file": "api__auth__roles.json",
+    "status": 200
+  },
+  "/api/consult/experts": {
+    "file": "api__consult__experts.json",
+    "status": 200
+  },
+  "/api/consult/my/contacts": {
+    "file": "api__consult__my__contacts.json",
+    "status": 200
+  },
+  "/api/consult/summary": {
+    "file": "api__consult__summary.json",
+    "status": 200
+  },
+  "/api/consult/threads": {
+    "file": "api__consult__threads.json",
+    "status": 200
+  },
+  "/api/detect/disease/{name}": {
+    "file": "api__detect__disease__{name}.json",
+    "status": 200
+  },
+  "/api/detect/diseases": {
+    "file": "api__detect__diseases.json",
+    "status": 200
+  },
+  "/api/detect/engine": {
+    "file": "api__detect__engine.json",
+    "status": 200
+  },
+  "/api/detect/samples": {
+    "file": "api__detect__samples.json",
+    "status": 200
+  },
+  "/api/detect/search": {
+    "file": "api__detect__search.json",
+    "status": 200
+  },
+  "/api/docs/endpoints": {
+    "file": "api__docs__endpoints.json",
+    "status": 200
+  },
+  "/api/feedback/mine": {
+    "file": "api__feedback__mine.json",
+    "status": 200
+  },
+  "/api/history/detection/trash": {
+    "file": "api__history__detection__trash.json",
+    "status": 200
+  },
+  "/api/history/detections": {
+    "file": "GET_history_detections_page=1&page_size=10.json",
+    "status": 200
+  },
+  "/api/history/location-archive": {
+    "file": "api__history__location-archive.json",
+    "status": 200
+  },
+  "/api/history/location-archive/groups": {
+    "file": "api__history__location-archive__groups.json",
+    "status": 200
+  },
+  "/api/history/stats": {
+    "file": "GET_history_stats_days=30.json",
+    "status": 200
+  },
+  "/api/lesions/summary": {
+    "file": "api__lesions__summary.json",
+    "status": 200
+  },
+  "/api/notifications/summary": {
+    "file": "api__notifications__summary.json",
+    "status": 200
+  },
+  "/api/plots": {
+    "file": "api__plots.json",
+    "status": 200
+  },
+  "/api/plots/archived/list": {
+    "file": "api__plots__archived__list.json",
+    "status": 200
+  },
+  "/api/plots/delete-requests/list": {
+    "file": "api__plots__delete-requests__list.json",
+    "status": 200
+  },
+  "/api/plots/edit-requests/list": {
+    "file": "api__plots__edit-requests__list.json",
+    "status": 200
+  },
+  "/api/policies": {
+    "file": "api__policies.json",
+    "status": 200
+  },
+  "/api/policies/": {
+    "file": "api__policies.json",
+    "status": 200
+  },
+  "/api/policies/meta": {
+    "file": "api__policies__meta.json",
+    "status": 200
+  },
+  "/api/policies/search": {
+    "file": "api__policies__search.json",
+    "status": 200
+  },
+  "/api/public/stats": {
+    "file": "api__public__stats.json",
+    "status": 200
+  },
+  "/api/qa/history": {
+    "file": "api__qa__history.json",
+    "status": 200
+  },
+  "/api/qa/models": {
+    "file": "api__qa__models.json",
+    "status": 200
+  },
+  "/api/qa/web-search": {
+    "file": "api__qa__web-search.json",
+    "status": 200
+  },
+  "/api/qa/web-search/status": {
+    "file": "api__qa__web-search__status.json",
+    "status": 200
+  },
+  "/api/region/bounds/coverage": {
+    "file": "api__region__bounds__coverage.json",
+    "status": 200
+  },
+  "/api/region/children": {
+    "file": "api__region__children.json",
+    "status": 200
+  },
+  "/api/region/locate": {
+    "file": "api__region__locate.json",
+    "status": 200
+  },
+  "/api/region/reverse": {
+    "file": "api__region__reverse.json",
+    "status": 200
+  },
+  "/api/region/reverse/town": {
+    "file": "api__region__reverse__town.json",
+    "status": 200
+  },
+  "/api/region/stats": {
+    "file": "api__region__stats.json",
+    "status": 200
+  },
+  "/api/region/tree": {
+    "file": "api__region__tree.json",
+    "status": 200
+  },
+  "/api/spray/tasks": {
+    "file": "api__spray__tasks.json",
+    "status": 200
+  },
+  "/api/spray/window": {
+    "file": "api__spray__window.json",
+    "status": 200
+  },
+  "/api/trash/items": {
+    "file": "api__trash__items.json",
+    "status": 200
+  },
+  "/api/trash/summary": {
+    "file": "api__trash__summary.json",
+    "status": 200
+  },
+  "/api/vision/status": {
+    "file": "api__vision__status.json",
+    "status": 200
+  },
+  "/api/voice/status": {
+    "file": "api__voice__status.json",
+    "status": 200
+  },
+  "/api/weather/advice": {
+    "file": "api__weather__advice.json",
+    "status": 200
+  },
+  "/api/weather/alarms": {
+    "file": "api__weather__alarms.json",
+    "status": 200
+  },
+  "/api/weather/cities": {
+    "file": "api__weather__cities.json",
+    "status": 200
+  },
+  "/api/weather/compare": {
+    "file": "api__weather__compare.json",
+    "status": 200
+  },
+  "/api/weather/disasters": {
+    "file": "api__weather__disasters.json",
+    "status": 200
+  },
+  "/api/weather/diseases": {
+    "file": "api__weather__diseases.json",
+    "status": 200
+  },
+  "/api/weather/forecast": {
+    "file": "api__weather__forecast.json",
+    "status": 200
+  },
+  "/api/weather/public/brief": {
+    "file": "api__weather__public__brief.json",
+    "status": 200
+  },
+  "/api/weather/risk": {
+    "file": "api__weather__risk.json",
+    "status": 200
+  },
+  "/api/lesions/by-image/{image_id}": {
+    "file": "GET_lesions_by-image_5774244c6891.json",
+    "status": 200
+  }
+}

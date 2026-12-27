@@ -1,0 +1,119 @@
+{
+  "version": "2.2.0",
+  "verified_at": "2026-12-27",
+  "capabilities": {
+    "llm": {
+      "provider": "DeepSeek 官方 API",
+      "main": "deepseek-v4-pro",
+      "router": "deepseek-flash",
+      "guard": "deepseek-flash",
+      "protocol": "OpenAI 兼容 + SSE",
+      "secret_location": "data/runtime/llm_key.json (0600, excluded from snapshot)"
+    },
+    "detection": {
+      "runtime": "inference/serve.py (ultralytics 8.4 + torch 2.8 MPS, port 4180)",
+      "models": {
+        "generic": {
+          "weight": "yolov8-best.pt",
+          "weight_mb": 6.47,
+          "epochs": 12,
+          "imgsz": 416,
+          "mAP50": 0.17158,
+          "test_mAP50": 0.1946,
+          "test_mAP50_95": 0.0885,
+          "test_precision": 0.6239,
+          "test_recall": 0.191,
+          "trained_at": "2026-12-27 15:28:57"
+        },
+        "ebs": {
+          "weight": "ebs_yolo.pt",
+          "weight_mb": 6.47,
+          "epochs": 6,
+          "imgsz": 416,
+          "mAP50": 0.32397,
+          "test_mAP50": 0.33229143615469453,
+          "test_mAP50_95": 0.13828700200973187,
+          "test_precision": 0.45095977535226617,
+          "test_recall": 0.3455434626545362,
+          "trained_at": "2026-12-27 15:38:47"
+        },
+        "acbg": {
+          "weight": "yolo_acbg.pt",
+          "weight_mb": 6.47,
+          "epochs": 6,
+          "imgsz": 416,
+          "mAP50": 0.06819,
+          "test_mAP50": 0.1823442217352751,
+          "test_mAP50_95": 0.06510166657768694,
+          "test_precision": 0.25537927937140825,
+          "test_recall": 0.3333333333333333,
+          "trained_at": "2026-12-27 15:42:37"
+        }
+      },
+      "thresholds": {
+        "generic_conf": 0.25,
+        "ebs_min": 0.3,
+        "acbg_min": 0.65
+      },
+      "dataset": {
+        "name": "Inria AgML 小麦病害检测（CC-BY-4.0）",
+        "images": 4739,
+        "boxes": 7295,
+        "classes": 11
+      }
+    },
+    "weather": {
+      "provider": "Open-Meteo (ECMWF/GFS)",
+      "mode": "real",
+      "days": 16,
+      "cache_ttl_min": 10,
+      "rule_engine": "64 disease baseline rules"
+    },
+    "knowledge_graph": {
+      "nodes": 559,
+      "edges": 783,
+      "documents": 62,
+      "retrieval": {
+        "hybrid_recall_at_3": 1.0,
+        "hybrid_mrr": 1.0,
+        "tfidf_recall_at_3": 0.8667,
+        "tfidf_mrr": 0.6667
+      }
+    }
+  },
+  "verification": {
+    "api_smoke": {
+      "passed": 46,
+      "failed": 0
+    },
+    "e2e_browser": {
+      "passed": 8,
+      "total": 8
+    },
+    "route_regression": {
+      "routes": 48,
+      "bad": 0
+    },
+    "visual_compare": {
+      "login_near_identical_pct": 90.7,
+      "farmer_home_near_identical_pct": 94.5
+    },
+    "deepseek_qa": {
+      "ask": "~18.7s / 436 chars",
+      "sse": "~25.7s / 407 chars / 278 token chunks / guard pass"
+    },
+    "sample_detection": {
+      "sample_15_rust_leaf.jpg": "小麦条锈病 0.689 (acbg) + 小麦叶锈病 0.266 (generic)",
+      "sample_14_fusarium_field.jpg": "0 检出",
+      "sample_12_aphid_colony.jpg": "0 检出",
+      "sample_0_healthy_crop.jpg": "0 检出"
+    }
+  },
+  "honest_limits": [
+    "检测精度：通用 11 类测试集 mAP50=0.1946，赤霉病专用 mAP50=0.3323，条锈病专用 mAP50=0.1823；低于原站私有模型（其公开页面声明 mAP50 0.93，但其权重与训练集不可得，本地用公开 CC-BY-4.0 数据集真实训练）",
+    "类别覆盖：本地真实模型支持 11 类（10 病 + 健康），原站通用模型称 17 类；其余病种仍可在知识库/图谱查询，但检测模型只对已训练 11 类出框",
+    "原站私有业务数据（账号、地块、诊断、工单）无法获取：种子演示数据为本地构造，但所有写操作真实持久化",
+    "DeepSeek API Key 仅保存在 data/runtime/llm_key.json（0600），不在快照内；快照还原后需自行配置 key 才能问答",
+    "训练权重保存在 inference/models/*.pt（约 19MB）；训练集图像 1.2GB 未入快照（inference/datasets），可按 export_dataset.py 注释重新下载导出并重训"
+  ]
+}

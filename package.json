@@ -1,0 +1,15 @@
+{
+  "name": "maizhizhen-local-replica",
+  "version": "2.2.1",
+  "private": true,
+  "type": "module",
+  "description": "麦智诊小麦病虫害智能诊断与防治决策平台 · 本地复刻版",
+  "scripts": {
+    "start": "NODE_EXTRA_CA_CERTS=/etc/ssl/cert.pem node server.mjs",
+    "dev": "NODE_EXTRA_CA_CERTS=/etc/ssl/cert.pem node server.mjs",
+    "test:smoke": "node tests/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

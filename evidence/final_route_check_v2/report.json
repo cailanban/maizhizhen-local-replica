@@ -1,0 +1,482 @@
+[
+  {
+    "role": "farmer",
+    "route": "/",
+    "hash": "/",
+    "textLen": 802,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/detect",
+    "hash": "/detect",
+    "textLen": 273,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/consult",
+    "hash": "/consult",
+    "textLen": 1171,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/weather",
+    "hash": "/weather",
+    "textLen": 1218,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/history",
+    "hash": "/history",
+    "textLen": 864,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/knowledge",
+    "hash": "/knowledge",
+    "textLen": 5461,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/security",
+    "hash": "/security",
+    "textLen": 171,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/policy-home",
+    "hash": "/policy-home",
+    "textLen": 108,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/policy",
+    "hash": "/policy",
+    "textLen": 1519,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/settings-home",
+    "hash": "/settings-home",
+    "textLen": 109,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/profile",
+    "hash": "/profile",
+    "textLen": 233,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/plots",
+    "hash": "/plots",
+    "textLen": 550,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "farmer",
+    "route": "/geo-archive",
+    "hash": "/geo-archive",
+    "textLen": 1049,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/",
+    "hash": "/",
+    "textLen": 1299,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/detect",
+    "hash": "/detect",
+    "textLen": 287,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/consult",
+    "hash": "/consult",
+    "textLen": 1213,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/dispatch",
+    "hash": "/dispatch",
+    "textLen": 2084,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/history",
+    "hash": "/history",
+    "textLen": 974,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/knowledge",
+    "hash": "/knowledge",
+    "textLen": 5475,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/annotate",
+    "hash": "/annotate",
+    "textLen": 589,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/policy-home",
+    "hash": "/policy-home",
+    "textLen": 122,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/policy",
+    "hash": "/policy",
+    "textLen": 1533,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/settings-home",
+    "hash": "/settings-home",
+    "textLen": 123,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/profile",
+    "hash": "/profile",
+    "textLen": 253,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/uav-service",
+    "hash": "/uav-service",
+    "textLen": 125,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/uav",
+    "hash": "/uav",
+    "textLen": 981,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/uav-report/1",
+    "hash": "/uav-report/1",
+    "textLen": 2286,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/plots",
+    "hash": "/plots",
+    "textLen": 564,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "station",
+    "route": "/geo-archive",
+    "hash": "/geo-archive",
+    "textLen": 1063,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/",
+    "hash": "/",
+    "textLen": 475,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/chat",
+    "hash": "/chat?days=7&topic=overview",
+    "textLen": 580,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/history",
+    "hash": "/",
+    "textLen": 488,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/ai-hub",
+    "hash": "/ai-hub",
+    "textLen": 607,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/security-center",
+    "hash": "/security-center",
+    "textLen": 575,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/security",
+    "hash": "/security",
+    "textLen": 197,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/policy-home",
+    "hash": "/policy-home",
+    "textLen": 139,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/policy",
+    "hash": "/policy",
+    "textLen": 1550,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/policy-admin",
+    "hash": "/policy-admin",
+    "textLen": 437,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/llm",
+    "hash": "/llm",
+    "textLen": 242,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/settings-home",
+    "hash": "/settings-home",
+    "textLen": 140,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/admin",
+    "hash": "/admin",
+    "textLen": 828,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/admin/threads",
+    "hash": "/admin/threads",
+    "textLen": 1754,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/profile",
+    "hash": "/profile",
+    "textLen": 264,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/uav-service",
+    "hash": "/uav-service",
+    "textLen": 137,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/uav",
+    "hash": "/uav",
+    "textLen": 993,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/uav-report/1",
+    "hash": "/uav-report/1",
+    "textLen": 2298,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/plots",
+    "hash": "/plots",
+    "textLen": 576,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  },
+  {
+    "role": "admin",
+    "route": "/geo-archive",
+    "hash": "/geo-archive",
+    "textLen": 1069,
+    "errToast": false,
+    "apiFails": [],
+    "cons": [],
+    "errs": []
+  }
+]

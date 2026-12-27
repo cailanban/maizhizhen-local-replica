@@ -1,0 +1,53 @@
+
+> maizhizhen-local-replica@2.2.0 test:smoke
+> node tests/smoke.mjs
+
+[smoke] base = http://127.0.0.1:4173
+  ✓ GET /api/health 返回 ok
+  ✓ GET /api/public/stats 含真实统计（11 类检测/62 病种/559 图谱节点/演示账号）
+  ✓ 未登录访问 /api/auth/me 返回 401
+  ✓ GET /openapi.json 可读且端点 >200
+  ✓ farmer 登录并 /api/auth/me 角色正确
+  ✓ station 登录并 /api/auth/me 角色正确
+  ✓ admin 登录并 /api/auth/me 角色正确
+  ✓ 错误密码返回 401
+  ✓ GET /api/detect/diseases 返回完整病种列表（≥58 条）
+  ✓ GET /api/detect/disease/赤霉病 有推荐药剂与亩用量
+  ✓ POST /api/detect/ 真实 YOLO 推理返回检测结果与引擎
+  ✓ GET /api/history/detections 分页含 items/total
+  ✓ GET /api/history/stats 含 total/trend
+  ✓ POST /api/qa/ask 真实大模型 RAG 返回回答与图谱来源
+  ✓ POST /api/qa/stream 为 text/event-stream 且含 token/done
+  ✓ GET /api/weather/compare 为真实 Open-Meteo 实况与 64 病种风险
+  ✓ GET /api/weather/risk 用真实预报计算逐日风险与窗口
+  ✓ POST /api/plots 新建地块
+  ✓ GET /api/plots 列表包含新建地块
+  ✓ PUT /api/plots/:id 更新成功
+  ✓ GET /api/plots/:id/summary 返回汇总
+  ✓ POST /api/consult/threads 创建工单
+  ✓ POST 工单留言成功
+  ✓ 农技站接单成功
+  ✓ GET 工单详情含两条留言
+  ✓ 农技站结束服务
+  ✓ GET /api/consult/summary 返回计数
+  ✓ GET /api/history/pool 返回样本池数组
+  ✓ POST /api/learning/annotate 提交标注
+  ✓ GET /api/learning/overview 含 visible 计数
+  ✓ GET /api/learning/models 含 items/env
+  ✓ GET /api/insight/decision 含 decisions/summary/simulation
+  ✓ POST /api/insight/ask 返回结论/指标/图表
+  ✓ POST /api/insight/decision/task 下发防治工单
+  ✓ GET /api/ai-hub/overview 含 modules/engines/真实模型指标
+  ✓ GET /api/security-center/overview 含 controls/risk/accounts/audit/trend
+  ✓ GET /api/admin/llm DeepSeek 三模型角色真实探测
+  ✓ GET /api/qa/models 列出 DeepSeek 模型并真实探测
+  ✓ GET /api/ai-hub/retrieval-eval 为真实图谱检索评测（hybrid+tfidf）
+  ✓ GET /api/admin/gnn/status 返回真实图谱节点/关系数
+  ✓ GET /api/admin/summary 返回关键统计
+  ✓ GET /api/uav/overview 含 frames_total 与汇总
+  ✓ GET /api/uav/missions 返回任务列表
+  ✓ GET /api/uav/mission/1 含 frames/lesions/position_summary
+  ✓ GET /api/policies 关键词过滤有效
+  ✓ POST /api/feedback 提交反馈
+
+[smoke] 通过 46 项，失败 0 项

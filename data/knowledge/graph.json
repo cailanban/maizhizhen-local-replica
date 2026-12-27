@@ -1,0 +1,7739 @@
+{
+ "nodes": [
+  {
+   "id": "Disease::白粉病",
+   "type": "Disease",
+   "label": "白粉病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::赤霉病",
+   "type": "Disease",
+   "label": "赤霉病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::壳针孢叶枯病",
+   "type": "Disease",
+   "label": "壳针孢叶枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::纹枯病",
+   "type": "Disease",
+   "label": "纹枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::蚜虫",
+   "type": "Disease",
+   "label": "蚜虫",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::冠腐和根腐",
+   "type": "Disease",
+   "label": "冠腐和根腐",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::全蚀病",
+   "type": "Disease",
+   "label": "全蚀病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::黑穗病",
+   "type": "Disease",
+   "label": "黑穗病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦蜘蛛",
+   "type": "Disease",
+   "label": "麦蜘蛛",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::茎基腐病",
+   "type": "Disease",
+   "label": "茎基腐病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::健康",
+   "type": "Disease",
+   "label": "健康",
+   "category": "正常",
+   "kind": "健康",
+   "severity": "无"
+  },
+  {
+   "id": "Disease::锈病",
+   "type": "Disease",
+   "label": "锈病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::叶斑病",
+   "type": "Disease",
+   "label": "叶斑病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::潜蝇侵蚀",
+   "type": "Disease",
+   "label": "潜蝇侵蚀",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::瘟病",
+   "type": "Disease",
+   "label": "瘟病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::胞囊线虫",
+   "type": "Disease",
+   "label": "胞囊线虫",
+   "category": "线虫病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::茎蜂侵蚀",
+   "type": "Disease",
+   "label": "茎蜂侵蚀",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦梭条斑花叶病",
+   "type": "Disease",
+   "label": "小麦梭条斑花叶病",
+   "category": "病毒病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦雪霉叶枯病",
+   "type": "Disease",
+   "label": "小麦雪霉叶枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::金针虫",
+   "type": "Disease",
+   "label": "金针虫",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦粘虫",
+   "type": "Disease",
+   "label": "小麦粘虫",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦吸浆虫",
+   "type": "Disease",
+   "label": "小麦吸浆虫",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦黄矮病",
+   "type": "Disease",
+   "label": "小麦黄矮病",
+   "category": "病毒病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::麦叶蜂",
+   "type": "Disease",
+   "label": "麦叶蜂",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦腥黑穗病",
+   "type": "Disease",
+   "label": "小麦腥黑穗病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦秆黑粉病",
+   "type": "Disease",
+   "label": "小麦秆黑粉病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦颖枯病",
+   "type": "Disease",
+   "label": "小麦颖枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦丛矮病",
+   "type": "Disease",
+   "label": "小麦丛矮病",
+   "category": "病毒病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦土传花叶病毒病",
+   "type": "Disease",
+   "label": "小麦土传花叶病毒病",
+   "category": "病毒病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦根结线虫病",
+   "type": "Disease",
+   "label": "小麦根结线虫病",
+   "category": "线虫病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦细菌性条斑病",
+   "type": "Disease",
+   "label": "小麦细菌性条斑病",
+   "category": "细菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦蛴螬",
+   "type": "Disease",
+   "label": "小麦蛴螬",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::蝼蛄",
+   "type": "Disease",
+   "label": "蝼蛄",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦灰飞虱",
+   "type": "Disease",
+   "label": "小麦灰飞虱",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦蓟马",
+   "type": "Disease",
+   "label": "小麦蓟马",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦叶蝉",
+   "type": "Disease",
+   "label": "小麦叶蝉",
+   "category": "害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦条锈病",
+   "type": "Disease",
+   "label": "小麦条锈病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦叶锈病",
+   "type": "Disease",
+   "label": "小麦叶锈病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦秆锈病",
+   "type": "Disease",
+   "label": "小麦秆锈病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::小麦散黑穗病",
+   "type": "Disease",
+   "label": "小麦散黑穗病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦黄斑叶枯病",
+   "type": "Disease",
+   "label": "小麦黄斑叶枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦链格孢叶枯病",
+   "type": "Disease",
+   "label": "小麦链格孢叶枯病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦霜霉病",
+   "type": "Disease",
+   "label": "小麦霜霉病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::小麦炭疽病",
+   "type": "Disease",
+   "label": "小麦炭疽病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::小麦眼斑病",
+   "type": "Disease",
+   "label": "小麦眼斑病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦灰霉病",
+   "type": "Disease",
+   "label": "小麦灰霉病",
+   "category": "真菌病害",
+   "kind": "病害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::小麦黑颖病",
+   "type": "Disease",
+   "label": "小麦黑颖病",
+   "category": "细菌病害",
+   "kind": "病害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::小麦细菌性叶枯病",
+   "type": "Disease",
+   "label": "小麦细菌性叶枯病",
+   "category": "细菌病害",
+   "kind": "病害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::麦长管蚜",
+   "type": "Disease",
+   "label": "麦长管蚜",
+   "category": "刺吸式害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::禾谷缢管蚜",
+   "type": "Disease",
+   "label": "禾谷缢管蚜",
+   "category": "刺吸式害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦二叉蚜",
+   "type": "Disease",
+   "label": "麦二叉蚜",
+   "category": "刺吸式害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦长腿蜘蛛",
+   "type": "Disease",
+   "label": "麦长腿蜘蛛",
+   "category": "螨类害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦圆蜘蛛",
+   "type": "Disease",
+   "label": "麦圆蜘蛛",
+   "category": "螨类害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦红吸浆虫",
+   "type": "Disease",
+   "label": "麦红吸浆虫",
+   "category": "双翅目害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::麦黄吸浆虫",
+   "type": "Disease",
+   "label": "麦黄吸浆虫",
+   "category": "双翅目害虫",
+   "kind": "虫害",
+   "severity": "高"
+  },
+  {
+   "id": "Disease::麦秆蝇",
+   "type": "Disease",
+   "label": "麦秆蝇",
+   "category": "双翅目害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小地老虎",
+   "type": "Disease",
+   "label": "小地老虎",
+   "category": "地下害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::麦种蝇",
+   "type": "Disease",
+   "label": "麦种蝇",
+   "category": "双翅目害虫",
+   "kind": "虫害",
+   "severity": "低"
+  },
+  {
+   "id": "Disease::麦蛾",
+   "type": "Disease",
+   "label": "麦蛾",
+   "category": "仓储害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::玉米象",
+   "type": "Disease",
+   "label": "玉米象",
+   "category": "仓储害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::谷蠹",
+   "type": "Disease",
+   "label": "谷蠹",
+   "category": "仓储害虫",
+   "kind": "虫害",
+   "severity": "中"
+  },
+  {
+   "id": "Disease::小麦负泥虫",
+   "type": "Disease",
+   "label": "小麦负泥虫",
+   "category": "鞘翅目害虫",
+   "kind": "虫害",
+   "severity": "低"
+  },
+  {
+   "id": "Chemical::三唑酮",
+   "type": "Chemical",
+   "label": "三唑酮",
+   "product": "15% 三唑酮可湿性粉剂"
+  },
+  {
+   "id": "Chemical::戊唑醇",
+   "type": "Chemical",
+   "label": "戊唑醇",
+   "product": "43% 戊唑醇悬浮剂"
+  },
+  {
+   "id": "Chemical::嘧菌酯",
+   "type": "Chemical",
+   "label": "嘧菌酯",
+   "product": "25% 嘧菌酯悬浮剂"
+  },
+  {
+   "id": "Chemical::醚菌·啶酰菌胺",
+   "type": "Chemical",
+   "label": "醚菌·啶酰菌胺",
+   "product": "30% 醚菌·啶酰菌胺悬浮剂"
+  },
+  {
+   "id": "Symptom::叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期霉层变灰褐色并散生黑色小点（闭囊壳）。病叶光合能力下降、提早枯黄，千粒重降低。典型特征是'正面白、背面绿'，与锈病的'正反面都有粉'不同。",
+   "type": "Symptom",
+   "label": "叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期"
+  },
+  {
+   "id": "Pathogen::布氏白粉菌（Blumeria graminis f. sp. tritici），专性寄生真菌",
+   "type": "Pathogen",
+   "label": "布氏白粉菌（Blumeria graminis f. s"
+  },
+  {
+   "id": "Condition::气温 12-25℃、相对湿度 50% 以上；偏施氮肥、群体过大、通风透光差、田间郁闭湿度大的麦田发病重。密植高肥是主要诱因。",
+   "type": "Condition",
+   "label": "气温 12-25℃、相对湿度 50% 以上；偏施"
+  },
+  {
+   "id": "Part::叶片、叶鞘、茎秆，严重时危害穗部",
+   "type": "Part",
+   "label": "叶片、叶鞘、茎秆，严重时危害穗部"
+  },
+  {
+   "id": "Stage::拔节期—抽穗期（4 月至 5 月）",
+   "type": "Stage",
+   "label": "拔节期—抽穗期（4 月至 5 月）"
+  },
+  {
+   "id": "Measure::选用抗病品种；合理密植、控制氮肥、增施磷钾肥；及时清沟排渍降湿；收获后清除病残体减少菌源。",
+   "type": "Measure",
+   "label": "选用抗病品种；合理密植、控制氮肥、增施磷钾肥；及"
+  },
+  {
+   "id": "Variety::郑州 831",
+   "type": "Variety",
+   "label": "郑州 831"
+  },
+  {
+   "id": "Variety::豫麦 9",
+   "type": "Variety",
+   "label": "豫麦 9"
+  },
+  {
+   "id": "Variety::15",
+   "type": "Variety",
+   "label": "15"
+  },
+  {
+   "id": "Variety::16",
+   "type": "Variety",
+   "label": "16"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业"
+  },
+  {
+   "id": "Chemical::氰烯菌酯",
+   "type": "Chemical",
+   "label": "氰烯菌酯",
+   "product": "25% 氰烯菌酯悬浮剂"
+  },
+  {
+   "id": "Chemical::氟唑菌酰羟胺",
+   "type": "Chemical",
+   "label": "氟唑菌酰羟胺",
+   "product": "200 克/升氟唑菌酰羟胺悬浮剂"
+  },
+  {
+   "id": "Chemical::多菌灵",
+   "type": "Chemical",
+   "label": "多菌灵",
+   "product": "50% 多菌灵可湿性粉剂"
+  },
+  {
+   "id": "Symptom::先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时在颖壳基部和小穗轴上产生粉红色或橙红色霉层；后期籽粒皱缩干瘪、灰白带红，并产生 DON（呕吐毒素）等真菌毒素。",
+   "type": "Symptom",
+   "label": "先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时"
+  },
+  {
+   "id": "Pathogen::禾谷镰刀菌（Fusarium graminearum）等多种镰刀菌复合侵染，并产生 DON 等真菌毒素",
+   "type": "Pathogen",
+   "label": "禾谷镰刀菌（Fusarium graminearum）等"
+  },
+  {
+   "id": "Condition::抽穗扬花期连续阴雨、气温 15-30℃（最适 24-25℃）、相对湿度 85% 以上持续 3 天以上即大流行；地势低洼、秸秆还田量大、稻茬麦田风险高。",
+   "type": "Condition",
+   "label": "抽穗扬花期连续阴雨、气温 15-30℃（最适 2"
+  },
+  {
+   "id": "Part::穗部，也可危害茎基部和籽粒",
+   "type": "Part",
+   "label": "穗部，也可危害茎基部和籽粒"
+  },
+  {
+   "id": "Stage::抽穗扬花期（防治唯一关键窗口）",
+   "type": "Stage",
+   "label": "抽穗扬花期（防治唯一关键窗口）"
+  },
+  {
+   "id": "Measure::选用抗病品种；深翻灭茬减少菌源；适期早播使扬花期避开连阴雨；及时清沟排水。病麦籽粒毒素超标不可作食用或饲用。",
+   "type": "Measure",
+   "label": "选用抗病品种；深翻灭茬减少菌源；适期早播使扬花期"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦赤霉病防控技术方案》；中国农药信息网(icama.org.cn)登记信息；GB 2761 食品中真菌毒素限量；NY/T 小麦防治技术规程",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦赤霉病防控技术方案》；中国农药"
+  },
+  {
+   "id": "Chemical::苯醚甲环唑",
+   "type": "Chemical",
+   "label": "苯醚甲环唑",
+   "product": "10% 苯醚甲环唑水分散粒剂"
+  },
+  {
+   "id": "Chemical::丙环唑",
+   "type": "Chemical",
+   "label": "丙环唑",
+   "product": "25% 丙环唑乳油"
+  },
+  {
+   "id": "Chemical::吡唑醚菌酯",
+   "type": "Chemical",
+   "label": "吡唑醚菌酯",
+   "product": "25% 吡唑醚菌酯乳油"
+  },
+  {
+   "id": "Symptom::下部叶片先出现淡黄色小斑，逐渐扩展为褐色椭圆形或长条形病斑，边缘清晰，病斑中央灰白色并散生细小黑点（分生孢子器）；严重时整叶枯死。",
+   "type": "Symptom",
+   "label": "下部叶片先出现淡黄色小斑，逐渐扩展为褐色椭圆形或长条形病"
+  },
+  {
+   "id": "Pathogen::小麦壳针孢菌（Zymoseptoria tritici）",
+   "type": "Pathogen",
+   "label": "小麦壳针孢菌（Zymoseptoria tritici）"
+  },
+  {
+   "id": "Condition::气温 15-25℃、相对湿度 70% 以上；连作、密植、免耕秸秆还田量大、氮肥偏高田块发病重，靠雨水飞溅传播。",
+   "type": "Condition",
+   "label": "气温 15-25℃、相对湿度 70% 以上；连作"
+  },
+  {
+   "id": "Part::叶片、叶鞘，自下而上发展",
+   "type": "Part",
+   "label": "叶片、叶鞘，自下而上发展"
+  },
+  {
+   "id": "Stage::拔节期—灌浆期（4-5 月）",
+   "type": "Stage",
+   "label": "拔节期—灌浆期（4-5 月）"
+  },
+  {
+   "id": "Measure::轮作倒茬 2-3 年；清除病残体、深翻还田；选用耐病品种；控氮增钾，改善群体通风透光。",
+   "type": "Measure",
+   "label": "轮作倒茬 2-3 年；清除病残体、深翻还田；选用"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)；NY/T 小麦防治技术规程",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国"
+  },
+  {
+   "id": "Chemical::井冈霉素水剂",
+   "type": "Chemical",
+   "label": "井冈霉素水剂",
+   "product": "5% 井冈霉素水剂"
+  },
+  {
+   "id": "Chemical::噻呋酰胺",
+   "type": "Chemical",
+   "label": "噻呋酰胺",
+   "product": "24% 噻呋酰胺悬浮剂"
+  },
+  {
+   "id": "Chemical::苯甲·丙环唑",
+   "type": "Chemical",
+   "label": "苯甲·丙环唑",
+   "product": "30% 苯甲·丙环唑乳油"
+  },
+  {
+   "id": "Symptom::苗期至拔节期在叶鞘上产生黄褐色椭圆形或梭形病斑，边缘暗褐色、中央灰白，病斑常相互连成'云纹状'花斑；后期茎秆基腐，植株枯死或形成枯白穗（不倒而枯）。",
+   "type": "Symptom",
+   "label": "苗期至拔节期在叶鞘上产生黄褐色椭圆形或梭形病斑，边缘暗褐"
+  },
+  {
+   "id": "Pathogen::禾谷丝核菌（Rhizoctonia cerealis）等丝核菌，土传为主",
+   "type": "Pathogen",
+   "label": "禾谷丝核菌（Rhizoctonia cerealis）等"
+  },
+  {
+   "id": "Condition::早播、高密度、高肥水、田间郁闭湿度大的麦田重发；菌源来自土壤和病残体，靠流水和接触传播。",
+   "type": "Condition",
+   "label": "早播、高密度、高肥水、田间郁闭湿度大的麦田重发；"
+  },
+  {
+   "id": "Part::叶鞘、茎秆基部",
+   "type": "Part",
+   "label": "叶鞘、茎秆基部"
+  },
+  {
+   "id": "Stage::返青期—拔节期（2-4 月）",
+   "type": "Stage",
+   "label": "返青期—拔节期（2-4 月）"
+  },
+  {
+   "id": "Measure::选用耐病品种；适当迟播、控旺长；增施钾肥增强茎秆；及时排水降湿；药剂拌种压低菌源。",
+   "type": "Measure",
+   "label": "选用耐病品种；适当迟播、控旺长；增施钾肥增强茎秆"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国农药信息网(icama.org.cn)；《农业植物病理学》(高等农业院校教材)；NY/T 小麦防治技术规程",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国"
+  },
+  {
+   "id": "Chemical::吡虫啉",
+   "type": "Chemical",
+   "label": "吡虫啉",
+   "product": "10% 吡虫啉可湿性粉剂"
+  },
+  {
+   "id": "Chemical::噻虫嗪",
+   "type": "Chemical",
+   "label": "噻虫嗪",
+   "product": "25% 噻虫嗪水分散粒剂"
+  },
+  {
+   "id": "Chemical::吡蚜酮",
+   "type": "Chemical",
+   "label": "吡蚜酮",
+   "product": "50% 吡蚜酮可湿性粉剂"
+  },
+  {
+   "id": "Symptom::聚集在叶片、茎秆和穗部刺吸汁液，导致叶片发黄、植株矮小、穗粒数减少、千粒重下降；同时排泄蜜露诱发煤污病，并传播小麦黄矮病毒（BYDV）。",
+   "type": "Symptom",
+   "label": "聚集在叶片、茎秆和穗部刺吸汁液，导致叶片发黄、植株矮小、"
+  },
+  {
+   "id": "Pathogen::禾谷缢管蚜、麦长管蚜、麦二叉蚜等刺吸式害虫",
+   "type": "Pathogen",
+   "label": "禾谷缢管蚜、麦长管蚜、麦二叉蚜等刺吸式害虫"
+  },
+  {
+   "id": "Condition::温暖干燥、群体郁闭、偏施氮肥田块发生重；天敌（瓢虫、草蛉、食蚜蝇）受农药杀伤后易暴发。",
+   "type": "Condition",
+   "label": "温暖干燥、群体郁闭、偏施氮肥田块发生重；天敌（瓢"
+  },
+  {
+   "id": "Part::叶片、叶鞘、穗部（刺吸汁液并传毒）",
+   "type": "Part",
+   "label": "叶片、叶鞘、穗部（刺吸汁液并传毒）"
+  },
+  {
+   "id": "Stage::拔节—灌浆期（4-5 月），穗期危害最重",
+   "type": "Stage",
+   "label": "拔节—灌浆期（4-5 月），穗期危害最重"
+  },
+  {
+   "id": "Measure::保护利用天敌（瓢虫、草蛉）；黄板诱杀辅助；合理肥水减少旺长；种子包衣（吡虫啉/噻虫嗪）压低苗期基数。",
+   "type": "Measure",
+   "label": "保护利用天敌（瓢虫、草蛉）；黄板诱杀辅助；合理肥"
+  },
+  {
+   "id": "Variety::营造不利于蚜虫取食的条件",
+   "type": "Variety",
+   "label": "营造不利于蚜虫取食的条件"
+  },
+  {
+   "id": "Variety::冬",
+   "type": "Variety",
+   "label": "冬"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦蚜虫等虫害防控技术方案》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦蚜虫等虫害防控技术方案》；中国"
+  },
+  {
+   "id": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "Chemical",
+   "label": "咯菌腈悬浮种衣剂",
+   "product": "2.5% 咯菌腈悬浮种衣剂"
+  },
+  {
+   "id": "Chemical::戊唑醇悬浮种衣剂",
+   "type": "Chemical",
+   "label": "戊唑醇悬浮种衣剂",
+   "product": "6% 戊唑醇悬浮种衣剂"
+  },
+  {
+   "id": "Symptom::苗期芽腐、根腐致死苗；成株期茎基部变褐、根系发黄腐烂，地上部叶片黄枯；穗部染病出现'黑胚'，籽粒皱缩变色。病株易早衰、遇旱易青枯。",
+   "type": "Symptom",
+   "label": "苗期芽腐、根腐致死苗；成株期茎基部变褐、根系发黄腐烂，地"
+  },
+  {
+   "id": "Pathogen::平脐蠕孢（Bipolaris sorokiniana）等多种真菌复合侵染，土传与种传",
+   "type": "Pathogen",
+   "label": "平脐蠕孢（Bipolaris sorokiniana）等"
+  },
+  {
+   "id": "Condition::连作、土壤板结、排水不良、低温高湿、种子带菌田块重发；干旱与连阴雨交替加重病情。",
+   "type": "Condition",
+   "label": "连作、土壤板结、排水不良、低温高湿、种子带菌田块"
+  },
+  {
+   "id": "Part::根、茎基部、叶、穗（全生育期均可危害）",
+   "type": "Part",
+   "label": "根、茎基部、叶、穗（全生育期均可危害）"
+  },
+  {
+   "id": "Stage::苗期与成株期（返青后加重）",
+   "type": "Stage",
+   "label": "苗期与成株期（返青后加重）"
+  },
+  {
+   "id": "Measure::与禾本科作物轮作；深翻减少菌源；选用耐病品种；种子包衣；合理排灌、增施磷钾肥壮根。",
+   "type": "Measure",
+   "label": "与禾本科作物轮作；深翻减少菌源；选用耐病品种；种"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦土传病害防控技术意见》；中国农"
+  },
+  {
+   "id": "Chemical::硅噻菌胺",
+   "type": "Chemical",
+   "label": "硅噻菌胺",
+   "product": "12.5% 硅噻菌胺悬浮剂"
+  },
+  {
+   "id": "Symptom::苗期不明显；成株期茎基部变黑、根变黑腐烂，植株矮缩、早枯形成'白穗'，白穗直立不倒；拔起病株可见根变黑、茎基有黑色膏药状菌膜，潮湿时有黑色菌丝。",
+   "type": "Symptom",
+   "label": "苗期不明显；成株期茎基部变黑、根变黑腐烂，植株矮缩、早枯"
+  },
+  {
+   "id": "Pathogen::禾顶囊壳菌（Gaeumannomyces graminis var. tritici），严格土传",
+   "type": "Pathogen",
+   "label": "禾顶囊壳菌（Gaeumannomyces gramini"
+  },
+  {
+   "id": "Condition::连作麦田、土壤偏碱、缺肥瘠薄地发病重；一旦传入很难根除，呈点片或条带状扩散。",
+   "type": "Condition",
+   "label": "连作麦田、土壤偏碱、缺肥瘠薄地发病重；一旦传入很"
+  },
+  {
+   "id": "Part::根、茎基部（系统性根腐）",
+   "type": "Part",
+   "label": "根、茎基部（系统性根腐）"
+  },
+  {
+   "id": "Stage::抽穗—灌浆期显症（'白穗'期最明显）",
+   "type": "Stage",
+   "label": "抽穗—灌浆期显症（'白穗'期最明显）"
+  },
+  {
+   "id": "Measure::与非寄主作物实行 3 年以上轮作是最有效手段；增施有机肥与磷钾肥壮根；药剂拌种；严禁病土调运。",
+   "type": "Measure",
+   "label": "与非寄主作物实行 3 年以上轮作是最有效手段；增"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦全蚀病等土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦全蚀病等土传病害防控技术意见》"
+  },
+  {
+   "id": "Chemical::戊唑醇湿拌种剂",
+   "type": "Chemical",
+   "label": "戊唑醇湿拌种剂",
+   "product": "2% 戊唑醇湿拌种剂"
+  },
+  {
+   "id": "Symptom::抽穗后病穗比健穗稍早抽出，小穗全部被破坏，充满黑褐色冬孢子粉（有腥臭味），随风散尽后只剩穗轴；与腥黑穗不同，散黑穗孢子散落后不残留瘤状结构。",
+   "type": "Symptom",
+   "label": "抽穗后病穗比健穗稍早抽出，小穗全部被破坏，充满黑褐色冬孢"
+  },
+  {
+   "id": "Pathogen::小麦散黑粉菌（Ustilago tritici），花器侵染、种传",
+   "type": "Pathogen",
+   "label": "小麦散黑粉菌（Ustilago tritici），花器侵"
+  },
+  {
+   "id": "Condition::花期遇雨、湿度大利于孢子萌发侵染花器；种子带菌是主要初侵染源；多年连作、自留种田块重发。",
+   "type": "Condition",
+   "label": "花期遇雨、湿度大利于孢子萌发侵染花器；种子带菌是"
+  },
+  {
+   "id": "Part::穗部（整个麦穗变黑粉）",
+   "type": "Part",
+   "label": "穗部（整个麦穗变黑粉）"
+  },
+  {
+   "id": "Stage::抽穗期显症",
+   "type": "Stage",
+   "label": "抽穗期显症"
+  },
+  {
+   "id": "Measure::建立无病留种田；统一供种并包衣；轮作倒茬；及时拔除病穗并带出田外。",
+   "type": "Measure",
+   "label": "建立无病留种田；统一供种并包衣；轮作倒茬；及时拔"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦种传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦种传病害防控技术意见》；中国农"
+  },
+  {
+   "id": "Chemical::阿维菌素",
+   "type": "Chemical",
+   "label": "阿维菌素",
+   "product": "1.8% 阿维菌素乳油"
+  },
+  {
+   "id": "Chemical::哒螨灵",
+   "type": "Chemical",
+   "label": "哒螨灵",
+   "product": "15% 哒螨灵乳油"
+  },
+  {
+   "id": "Symptom::在叶片正面刺吸，形成白色褪绿斑点，受害叶呈灰白色、生长不良；严重时整叶干枯，远看似火烧（'火垄'）。多集中田垄一行行发黄。",
+   "type": "Symptom",
+   "label": "在叶片正面刺吸，形成白色褪绿斑点，受害叶呈灰白色、生长不"
+  },
+  {
+   "id": "Pathogen::麦蜘蛛为小麦螨类害虫统称（官方通名），含两个正式种：麦圆蜘蛛（麦圆叶爪螨，Penthaleus major）与麦长腿蜘蛛（麦岩螨，Petrobia latens），蛛形纲、叶螨总科",
+   "type": "Pathogen",
+   "label": "麦蜘蛛为小麦螨类害虫统称（官方通名），含两个正式种：麦圆"
+  },
+  {
+   "id": "Condition::干旱少雨、温暖、杂草多的麦田重发；麦圆蜘蛛喜阴凉潮湿，麦长腿蜘蛛喜干燥温暖。",
+   "type": "Condition",
+   "label": "干旱少雨、温暖、杂草多的麦田重发；麦圆蜘蛛喜阴凉"
+  },
+  {
+   "id": "Part::叶片（刺吸汁液）",
+   "type": "Part",
+   "label": "叶片（刺吸汁液）"
+  },
+  {
+   "id": "Stage::苗期至返青期（秋末与早春，3-4 月）",
+   "type": "Stage",
+   "label": "苗期至返青期（秋末与早春，3-4 月）"
+  },
+  {
+   "id": "Measure::清除田边杂草减少越夏虫源；适时镇压、浇水增湿抑制；保护捕食性天敌；合理轮作。",
+   "type": "Measure",
+   "label": "清除田边杂草减少越夏虫源；适时镇压、浇水增湿抑制"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦红蜘蛛（麦蜘蛛）防控技术意见》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦红蜘蛛（麦蜘蛛）防控技术意见》"
+  },
+  {
+   "id": "Chemical::咯菌·嘧菌酯悬浮种衣剂",
+   "type": "Chemical",
+   "label": "咯菌·嘧菌酯悬浮种衣剂",
+   "product": "27% 咯菌·嘧菌酯悬浮种衣剂"
+  },
+  {
+   "id": "Symptom::苗期根腐死苗；成株期茎基部 1-2 节变褐腐烂，叶鞘内有褐色霉层，植株提前枯死形成'白穗'；剖开茎基可见褐变，与全蚀病区别在于无黑色膏药状菌膜。",
+   "type": "Symptom",
+   "label": "苗期根腐死苗；成株期茎基部 1-2 节变褐腐烂，叶鞘内有"
+  },
+  {
+   "id": "Pathogen::假禾谷镰刀菌（Fusarium pseudograminearum）等多种镰刀菌，土传与种传",
+   "type": "Pathogen",
+   "label": "假禾谷镰刀菌（Fusarium pseudogramin"
+  },
+  {
+   "id": "Condition::连作、秸秆还田量大、早播、偏施氮肥、土壤干旱与暖冬利于发生；黄淮流域近年上升快。",
+   "type": "Condition",
+   "label": "连作、秸秆还田量大、早播、偏施氮肥、土壤干旱与暖"
+  },
+  {
+   "id": "Part::茎基部、根",
+   "type": "Part",
+   "label": "茎基部、根"
+  },
+  {
+   "id": "Stage::苗期与抽穗—灌浆期（白穗期显症）",
+   "type": "Stage",
+   "label": "苗期与抽穗—灌浆期（白穗期显症）"
+  },
+  {
+   "id": "Measure::与玉米、大豆等非寄主轮作；深翻灭茬；增施磷钾肥；适期晚播避开暖冬旺长；种子包衣。",
+   "type": "Measure",
+   "label": "与玉米、大豆等非寄主轮作；深翻灭茬；增施磷钾肥；"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦茎基腐病等土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦茎基腐病等土传病害防控技术意见"
+  },
+  {
+   "id": "Symptom::叶片、茎秆和穗部色泽正常，无粉状物、锈斑、褐斑或霉层，植株生长整齐健壮，分蘖适中、叶色绿而不旺。",
+   "type": "Symptom",
+   "label": "叶片、茎秆和穗部色泽正常，无粉状物、锈斑、褐斑或霉层，植"
+  },
+  {
+   "id": "Pathogen::无",
+   "type": "Pathogen",
+   "label": "无"
+  },
+  {
+   "id": "Condition::—",
+   "type": "Condition",
+   "label": "—"
+  },
+  {
+   "id": "Part::—",
+   "type": "Part",
+   "label": "—"
+  },
+  {
+   "id": "Stage::—",
+   "type": "Stage",
+   "label": "—"
+  },
+  {
+   "id": "Measure::坚持'预防为主、综合防治'，每 5-7 天巡田一次，结合气象预警在发病窗口到来前做好保护性施药与健身栽培。",
+   "type": "Measure",
+   "label": "坚持'预防为主、综合防治'，每 5-7 天巡田一"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦“一喷三防”技术指导意见》；农业行业标准 NY/T 小麦栽培与防治技术规程",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦“一喷三防”技术指导意见》；农"
+  },
+  {
+   "id": "Symptom::共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。",
+   "type": "Symptom",
+   "label": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂"
+  },
+  {
+   "id": "Pathogen::小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）、禾柄锈菌（秆锈），均为空气传播的活体营养真菌，靠夏孢子反复再侵染、远距离气流扩散。",
+   "type": "Pathogen",
+   "label": "小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）"
+  },
+  {
+   "id": "Condition::喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈 18—25℃，相对湿度高或结露利于流行。",
+   "type": "Condition",
+   "label": "喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈"
+  },
+  {
+   "id": "Part::主要危害叶片，亦侵染叶鞘、茎秆与穗部",
+   "type": "Part",
+   "label": "主要危害叶片，亦侵染叶鞘、茎秆与穗部"
+  },
+  {
+   "id": "Stage::返青期—灌浆期（3—5 月），因种类与区域而异",
+   "type": "Stage",
+   "label": "返青期—灌浆期（3—5 月），因种类与区域而异"
+  },
+  {
+   "id": "Measure::选用抗（耐）锈病品种；适期播种避免冬前旺长；清除转主寄主（小檗等）；药剂拌种压低初始菌源。",
+   "type": "Measure",
+   "label": "选用抗（耐）锈病品种；适期播种避免冬前旺长；清除"
+  },
+  {
+   "id": "Variety::（抗病品种须合理布局",
+   "type": "Variety",
+   "label": "（抗病品种须合理布局"
+  },
+  {
+   "id": "Variety::定期轮换",
+   "type": "Variety",
+   "label": "定期轮换"
+  },
+  {
+   "id": "Variety::长武 131",
+   "type": "Variety",
+   "label": "长武 131"
+  },
+  {
+   "id": "Variety::陕 229",
+   "type": "Variety",
+   "label": "陕 229"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案"
+  },
+  {
+   "id": "Symptom::叶片出现椭圆形或梭形褐色病斑，边缘常具黄晕、中央灰白或浅褐，严重时病斑愈合成片致叶枯；与叶枯病相似但叶斑多具明显褐色边缘。",
+   "type": "Symptom",
+   "label": "叶片出现椭圆形或梭形褐色病斑，边缘常具黄晕、中央灰白或浅"
+  },
+  {
+   "id": "Pathogen::多由德氏霉（Drechslera tritici-repentis 等）及链格孢属真菌引起，分生孢子借风雨飞溅传播。",
+   "type": "Pathogen",
+   "label": "多由德氏霉（Drechslera tritici-rep"
+  },
+  {
+   "id": "Condition::温暖多湿、连作、密植、偏施氮肥、秸秆还田量大田块发病重，靠雨水飞溅传播。",
+   "type": "Condition",
+   "label": "温暖多湿、连作、密植、偏施氮肥、秸秆还田量大田块"
+  },
+  {
+   "id": "Part::叶片、叶鞘",
+   "type": "Part",
+   "label": "叶片、叶鞘"
+  },
+  {
+   "id": "Stage::拔节—灌浆期（4—5 月）",
+   "type": "Stage",
+   "label": "拔节—灌浆期（4—5 月）"
+  },
+  {
+   "id": "Measure::轮作倒茬 2—3 年；清除病残体深翻；选用耐病品种；控氮增钾，改善群体通风透光。",
+   "type": "Measure",
+   "label": "轮作倒茬 2—3 年；清除病残体深翻；选用耐病品"
+  },
+  {
+   "id": "Variety::（黄斑叶枯病",
+   "type": "Variety",
+   "label": "（黄斑叶枯病"
+  },
+  {
+   "id": "Variety::小麦德氏霉）选用抗",
+   "type": "Variety",
+   "label": "小麦德氏霉）选用抗"
+  },
+  {
+   "id": "Variety::耐病品种",
+   "type": "Variety",
+   "label": "耐病品种"
+  },
+  {
+   "id": "Variety::可驱避地下害虫",
+   "type": "Variety",
+   "label": "可驱避地下害虫"
+  },
+  {
+   "id": "Chemical::灭蝇胺可溶粉剂",
+   "type": "Chemical",
+   "label": "灭蝇胺可溶粉剂",
+   "product": "50% 灭蝇胺可溶粉剂"
+  },
+  {
+   "id": "Symptom::幼虫在叶片表皮间潜食，形成弯曲的白色或灰白色虫道（虫斑），严重时整叶发白、枯死，影响光合；成虫小型，产卵于叶表。",
+   "type": "Symptom",
+   "label": "幼虫在叶片表皮间潜食，形成弯曲的白色或灰白色虫道（虫斑）"
+  },
+  {
+   "id": "Pathogen::小麦潜叶蝇等双翅目潜蝇科害虫，幼虫潜食叶肉形成虫道。",
+   "type": "Pathogen",
+   "label": "小麦潜叶蝇等双翅目潜蝇科害虫，幼虫潜食叶肉形成虫道。"
+  },
+  {
+   "id": "Condition::早播、杂草多、温暖湿润田块发生重；与播期和品种相关。",
+   "type": "Condition",
+   "label": "早播、杂草多、温暖湿润田块发生重；与播期和品种相"
+  },
+  {
+   "id": "Part::叶片（幼虫在叶内潜食）",
+   "type": "Part",
+   "label": "叶片（幼虫在叶内潜食）"
+  },
+  {
+   "id": "Stage::苗期至返青期（秋末与早春），穗期偶发",
+   "type": "Stage",
+   "label": "苗期至返青期（秋末与早春），穗期偶发"
+  },
+  {
+   "id": "Measure::清除田边杂草减少虫源；适期播种；轮作；保护寄生蜂等天敌。",
+   "type": "Measure",
+   "label": "清除田边杂草减少虫源；适期播种；轮作；保护寄生蜂"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦虫害防控技术方案》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦虫害防控技术方案》；中国农药信"
+  },
+  {
+   "id": "Symptom::穗部最典型：小穗或穗颈出现暗褐色水渍状病斑，迅速扩展致整穗枯死呈白穗，病部可见灰绿色霉层；叶片上形成梭形褐色病斑，中央灰白、边缘褐。暴发时造成严重穗腐与白穗。",
+   "type": "Symptom",
+   "label": "穗部最典型：小穗或穗颈出现暗褐色水渍状病斑，迅速扩展致整"
+  },
+  {
+   "id": "Pathogen::稻瘟病菌小麦变种（Magnaporthe oryzae pathotype Triticum），气传真菌，与水稻稻瘟同源。",
+   "type": "Pathogen",
+   "label": "稻瘟病菌小麦变种（Magnaporthe oryzae "
+  },
+  {
+   "id": "Condition::高温高湿（25—30℃、相对湿度>90%）、抽穗期连续阴雨、偏施氮肥、密植郁闭田块极易流行；为重大新发威胁。",
+   "type": "Condition",
+   "label": "高温高湿（25—30℃、相对湿度>90%）、抽穗"
+  },
+  {
+   "id": "Part::穗部、穗颈、小穗，也可侵染叶片和叶鞘",
+   "type": "Part",
+   "label": "穗部、穗颈、小穗，也可侵染叶片和叶鞘"
+  },
+  {
+   "id": "Stage::抽穗扬花期（关键窗口），暖湿年份重发",
+   "type": "Stage",
+   "label": "抽穗扬花期（关键窗口），暖湿年份重发"
+  },
+  {
+   "id": "Measure::选用抗病品种；适期播种使抽穗避开高温高湿；平衡施肥控旺长；清除病残体；与水稻等轮作注意隔离。",
+   "type": "Measure",
+   "label": "选用抗病品种；适期播种使抽穗避开高温高湿；平衡施"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心新发病害监测；FAO 小麦瘟病防控指南；《中国小麦病害》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心新发病害监测；FAO 小麦瘟病防控指"
+  },
+  {
+   "id": "Chemical::阿维菌素微囊（种衣）",
+   "type": "Chemical",
+   "label": "阿维菌素微囊（种衣）",
+   "product": "5% 阿维菌素微囊悬浮剂（种衣）"
+  },
+  {
+   "id": "Chemical::噻唑膦",
+   "type": "Chemical",
+   "label": "噻唑膦",
+   "product": "10% 噻唑膦颗粒剂"
+  },
+  {
+   "id": "Symptom::苗期至拔节期根系形成白色—金黄色小胞囊（雌虫体），根量少、根腐发黄，植株矮缩、分蘖减少、穗小粒瘪，似缺肥发黄；拔起可见根上白色小颗粒（胞囊）。",
+   "type": "Symptom",
+   "label": "苗期至拔节期根系形成白色—金黄色小胞囊（雌虫体），根量少"
+  },
+  {
+   "id": "Pathogen::燕麦胞囊线虫（Heterodera avenae）等胞囊线虫，严格土传线虫。",
+   "type": "Pathogen",
+   "label": "燕麦胞囊线虫（Heterodera avenae）等胞囊"
+  },
+  {
+   "id": "Condition::连作、沙壤土、偏旱与暖冬利于发生；常与根腐、全蚀等土传病害复合发生。",
+   "type": "Condition",
+   "label": "连作、沙壤土、偏旱与暖冬利于发生；常与根腐、全蚀"
+  },
+  {
+   "id": "Part::根部（寄生根系）",
+   "type": "Part",
+   "label": "根部（寄生根系）"
+  },
+  {
+   "id": "Stage::苗期—拔节期显症",
+   "type": "Stage",
+   "label": "苗期—拔节期显症"
+  },
+  {
+   "id": "Measure::与玉米、豆类等非寄主轮作 2—3 年；选用耐病品种；深翻灭茬；增施磷钾壮根；种子包衣。",
+   "type": "Measure",
+   "label": "与玉米、豆类等非寄主轮作 2—3 年；选用耐病品"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦线虫病害防控意见》；中国农药信息网(icama.org.cn)；《植物线虫学》(农业出版社)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦线虫病害防控意见》；中国农药信"
+  },
+  {
+   "id": "Chemical::高效氯氟氰菊酯",
+   "type": "Chemical",
+   "label": "高效氯氟氰菊酯",
+   "product": "2.5% 高效氯氟氰菊酯乳油"
+  },
+  {
+   "id": "Chemical::辛硫磷（拌种）",
+   "type": "Chemical",
+   "label": "辛硫磷（拌种）",
+   "product": "40% 辛硫磷乳油（拌种）"
+  },
+  {
+   "id": "Symptom::成虫产卵于茎壁，幼虫孵化后向下蛀食茎髓，致茎秆中空易折断倒伏，形成白穗或枯心；穗部灌浆受阻、籽粒干瘪；茎秆易在虫孔处折断。",
+   "type": "Symptom",
+   "label": "成虫产卵于茎壁，幼虫孵化后向下蛀食茎髓，致茎秆中空易折断"
+  },
+  {
+   "id": "Pathogen::麦茎蜂（Cephus spp.）等膜翅目茎蜂科害虫，幼虫蛀茎。",
+   "type": "Pathogen",
+   "label": "麦茎蜂（Cephus spp.）等膜翅目茎蜂科害虫，幼虫"
+  },
+  {
+   "id": "Condition::早播、密植、秸秆还田、田边杂草多的田块虫源多；局部暴发。",
+   "type": "Condition",
+   "label": "早播、密植、秸秆还田、田边杂草多的田块虫源多；局"
+  },
+  {
+   "id": "Part::茎秆（幼虫蛀食茎髓）",
+   "type": "Part",
+   "label": "茎秆（幼虫蛀食茎髓）"
+  },
+  {
+   "id": "Stage::抽穗—灌浆期幼虫危害，成虫产卵在拔节—抽穗期",
+   "type": "Stage",
+   "label": "抽穗—灌浆期幼虫危害，成虫产卵在拔节—抽穗期"
+  },
+  {
+   "id": "Measure::选用抗虫（茎秆坚硬）品种；适期播种；轮作；清除田边杂草；收获后耕翻灭茬。",
+   "type": "Measure",
+   "label": "选用抗虫（茎秆坚硬）品种；适期播种；轮作；清除田"
+  },
+  {
+   "id": "Symptom::冬前一般不显症，春季返青后在新叶上出现褪绿条纹，少数心叶扭曲畸形；条纹联合成梭状、长短宽窄不一的不规则条斑，老叶渐变黄枯死。病株分蘖少、萎缩、根系发育不良，重病株明显矮化。与黄矮病（全叶均匀黄化）不同：本病是“条纹/条斑”，而非整片均匀发黄。",
+   "type": "Symptom",
+   "label": "冬前一般不显症，春季返青后在新叶上出现褪绿条纹，少数心叶"
+  },
+  {
+   "id": "Pathogen::小麦梭条斑花叶病毒（WSSMV）等，由土壤中的禾谷多黏菌（Polymyxa graminis）传播，属土传病毒病害。",
+   "type": "Pathogen",
+   "label": "小麦梭条斑花叶病毒（WSSMV）等，由土壤中的禾谷多黏菌"
+  },
+  {
+   "id": "Condition::多年连作、早播、秋季温暖多雨年份重发；由土壤中的禾谷多黏菌传毒，低洼潮湿田块菌源多。",
+   "type": "Condition",
+   "label": "多年连作、早播、秋季温暖多雨年份重发；由土壤中的"
+  },
+  {
+   "id": "Part::叶片（系统性花叶）",
+   "type": "Part",
+   "label": "叶片（系统性花叶）"
+  },
+  {
+   "id": "Stage::返青期—拔节期（3—4 月显症）",
+   "type": "Stage",
+   "label": "返青期—拔节期（3—4 月显症）"
+  },
+  {
+   "id": "Measure::轮作倒茬，与非寄主作物（油菜、大麦等）多年轮作可显著减轻发病；冬麦适时迟播，避开传毒介体最适侵染期；增施基肥，提高苗期抗病能力；加强管理，避免通过带病残体、病土等途径传播。",
+   "type": "Measure",
+   "label": "轮作倒茬，与非寄主作物（油菜、大麦等）多年轮作可"
+  },
+  {
+   "id": "Variety::（常年发病地区应选用抗",
+   "type": "Variety",
+   "label": "（常年发病地区应选用抗"
+  },
+  {
+   "id": "Variety::耐病品种）繁 6",
+   "type": "Variety",
+   "label": "耐病品种）繁 6"
+  },
+  {
+   "id": "Variety::8165",
+   "type": "Variety",
+   "label": "8165"
+  },
+  {
+   "id": "Variety::80",
+   "type": "Variety",
+   "label": "80"
+  },
+  {
+   "id": "Reference::全国农技中心病毒病防控意见/《植物病毒学》/《中国小麦病害》（农业出版社）",
+   "type": "Reference",
+   "label": "全国农技中心病毒病防控意见/《植物病毒学》/《中国小麦病害》"
+  },
+  {
+   "id": "Chemical::多菌灵超微粉剂",
+   "type": "Chemical",
+   "label": "多菌灵超微粉剂",
+   "product": "80% 多菌灵超微粉剂"
+  },
+  {
+   "id": "Chemical::甲基硫菌灵",
+   "type": "Chemical",
+   "label": "甲基硫菌灵",
+   "product": "36% 甲基硫菌灵悬浮剂"
+  },
+  {
+   "id": "Symptom::从发芽到成熟前均可发病，造成芽腐、苗枯、鞘腐、叶枯、穗腐。叶枯最重要：病斑初期水渍状，后变褐色椭圆形或梭形，边缘暗褐、中央灰白，湿度大时病部生粉红色或灰白色霉层；穗部受害变褐枯死。常发生在积雪覆盖、低温潮湿的麦田。",
+   "type": "Symptom",
+   "label": "从发芽到成熟前均可发病，造成芽腐、苗枯、鞘腐、叶枯、穗腐"
+  },
+  {
+   "id": "Pathogen::雪腐捷氏霉（Gerlachia nivalis，无性态雪腐镰刀菌等），低温高湿真菌。",
+   "type": "Pathogen",
+   "label": "雪腐捷氏霉（Gerlachia nivalis，无性态雪"
+  },
+  {
+   "id": "Condition::冬季积雪时间长、早春雪融后低温高湿、播种过深、密度过大、低洼潮湿田块重发；靠病残体与土壤传播。",
+   "type": "Condition",
+   "label": "冬季积雪时间长、早春雪融后低温高湿、播种过深、密"
+  },
+  {
+   "id": "Part::全株（芽、苗、叶、鞘、穗均可受害），以叶枯、鞘腐最重要",
+   "type": "Part",
+   "label": "全株（芽、苗、叶、鞘、穗均可受害），以叶枯、鞘腐最重要"
+  },
+  {
+   "id": "Stage::苗期—越冬期与春季雪融后（低温潮湿时）",
+   "type": "Stage",
+   "label": "苗期—越冬期与春季雪融后（低温潮湿时）"
+  },
+  {
+   "id": "Measure::选用抗病品种和无病种子（郑州 3 号、花培 28、小偃 6 号、周麦 10 号、阿勃、西农 88、西农 881、丰产 3 号、秦麦 12 号等较抗病）；适时播种、合理密植；避免偏施、过施氮肥；冬季灌饱、春季少灌；早春耙耱保墒，严禁连灌与大水漫灌。",
+   "type": "Measure",
+   "label": "选用抗病品种和无病种子（郑州 3 号、花培 28"
+  },
+  {
+   "id": "Variety::（应从未发病种子田留种",
+   "type": "Variety",
+   "label": "（应从未发病种子田留种"
+  },
+  {
+   "id": "Variety::以下为较抗病品种示例",
+   "type": "Variety",
+   "label": "以下为较抗病品种示例"
+  },
+  {
+   "id": "Variety::花培 28",
+   "type": "Variety",
+   "label": "花培 28"
+  },
+  {
+   "id": "Variety::小偃 6 号",
+   "type": "Variety",
+   "label": "小偃 6 号"
+  },
+  {
+   "id": "Reference::全国农技中心小麦病害防控方案/《中国小麦病害》（农业出版社）",
+   "type": "Reference",
+   "label": "全国农技中心小麦病害防控方案/《中国小麦病害》（农业出版社）"
+  },
+  {
+   "id": "Chemical::辛硫磷/毒死蜱",
+   "type": "Chemical",
+   "label": "辛硫磷/毒死蜱",
+   "product": "辛硫磷/毒死蜱颗粒剂"
+  },
+  {
+   "id": "Symptom::幼虫咬食种子导致不能出苗，或咬断幼苗根茎造成枯心死苗；受害部位断口通常较整齐。虫体坚硬，呈黄色或褐色，有光泽。受土壤温度和湿度影响较大，多在春季和秋季为害较重，藏在土中不易发现。",
+   "type": "Symptom",
+   "label": "幼虫咬食种子导致不能出苗，或咬断幼苗根茎造成枯心死苗；受"
+  },
+  {
+   "id": "Pathogen::叩头甲幼虫（沟金针虫、细胸金针虫等），地下害虫。",
+   "type": "Pathogen",
+   "label": "叩头甲幼虫（沟金针虫、细胸金针虫等），地下害虫。"
+  },
+  {
+   "id": "Condition::旱地、黏土、连作、秸秆还田少的田块多发；春季 10cm 地温约 10℃ 时活动最盛，土壤过干或过湿均影响其活动。",
+   "type": "Condition",
+   "label": "旱地、黏土、连作、秸秆还田少的田块多发；春季 1"
+  },
+  {
+   "id": "Part::种子、胚芽、根茎（地下危害）",
+   "type": "Part",
+   "label": "种子、胚芽、根茎（地下危害）"
+  },
+  {
+   "id": "Stage::春秋两季（幼虫在土中为害）",
+   "type": "Stage",
+   "label": "春秋两季（幼虫在土中为害）"
+  },
+  {
+   "id": "Measure::实行轮作倒茬；深耕细耙，将幼虫翻出地表或深埋，减少虫口基数；适时灌水改变土温，抑制其活动；选用包衣种子。",
+   "type": "Measure",
+   "label": "实行轮作倒茬；深耕细耙，将幼虫翻出地表或深埋，减"
+  },
+  {
+   "id": "Reference::全国农技中心地下害虫防控方案/《农业昆虫学》",
+   "type": "Reference",
+   "label": "全国农技中心地下害虫防控方案/《农业昆虫学》"
+  },
+  {
+   "id": "Chemical::甲维盐",
+   "type": "Chemical",
+   "label": "甲维盐",
+   "product": "5% 甲维盐微乳剂"
+  },
+  {
+   "id": "Chemical::氯虫苯甲酰胺",
+   "type": "Chemical",
+   "label": "氯虫苯甲酰胺",
+   "product": "20% 氯虫苯甲酰胺悬浮剂"
+  },
+  {
+   "id": "Symptom::幼虫啃食麦叶。1—2 龄仅啃食叶肉留下表皮；3 龄后形成缺刻；4—6 龄进入暴食期，可将麦叶全部吃光，甚至咬断穗颈，导致大面积减产。具有成群迁移习性，受惊扰时吐丝下垂或缩成环状假死。",
+   "type": "Symptom",
+   "label": "幼虫啃食麦叶。1—2 龄仅啃食叶肉留下表皮；3 龄后形成"
+  },
+  {
+   "id": "Pathogen::粘虫（Mythimna separata）鳞翅目夜蛾科，迁飞性、暴食性害虫。",
+   "type": "Pathogen",
+   "label": "粘虫（Mythimna separata）鳞翅目夜蛾科，"
+  },
+  {
+   "id": "Condition::降雨偏多、蜜源植物多、气候适宜年份大发生；迁飞性害虫，发生常具突发、暴发性。",
+   "type": "Condition",
+   "label": "降雨偏多、蜜源植物多、气候适宜年份大发生；迁飞性"
+  },
+  {
+   "id": "Part::叶片（幼虫暴食），穗期可咬断穗颈",
+   "type": "Part",
+   "label": "叶片（幼虫暴食），穗期可咬断穗颈"
+  },
+  {
+   "id": "Stage::穗期—灌浆期（幼虫暴食），4—6 龄危害最猛",
+   "type": "Stage",
+   "label": "穗期—灌浆期（幼虫暴食），4—6 龄危害最猛"
+  },
+  {
+   "id": "Measure::诱杀成虫（糖醋液、杨树枝把、黑光灯）；及时清除田间杂草，减少产卵场所和幼虫食源；保护天敌（寄生蜂、瓢虫）。",
+   "type": "Measure",
+   "label": "诱杀成虫（糖醋液、杨树枝把、黑光灯）；及时清除田"
+  },
+  {
+   "id": "Reference::全国农技中心粘虫防控方案/《农业昆虫学》",
+   "type": "Reference",
+   "label": "全国农技中心粘虫防控方案/《农业昆虫学》"
+  },
+  {
+   "id": "Chemical::辛硫磷（毒土）",
+   "type": "Chemical",
+   "label": "辛硫磷（毒土）",
+   "product": "3% 辛硫磷颗粒剂（毒土）"
+  },
+  {
+   "id": "Chemical::毒死蜱（毒土）",
+   "type": "Chemical",
+   "label": "毒死蜱（毒土）",
+   "product": "5% 毒死蜱颗粒剂（毒土）"
+  },
+  {
+   "id": "Symptom::成虫在麦穗上产卵，幼虫吸食正在灌浆的麦粒汁液，被害籽粒皱缩、秕瘦，颖壳由绿变浅褐；扒开麦穗或轻拍穗部可见橙红色至橙黄色小蛆（幼虫）。虫口大时麦穗轻、籽粒瘪，严重减产。",
+   "type": "Symptom",
+   "label": "成虫在麦穗上产卵，幼虫吸食正在灌浆的麦粒汁液，被害籽粒皱"
+  },
+  {
+   "id": "Pathogen::麦红吸浆虫（Sitodiplosis mosellana）等双翅目瘿蚊科害虫，幼虫在土壤中越夏越冬",
+   "type": "Pathogen",
+   "label": "麦红吸浆虫（Sitodiplosis mosellana"
+  },
+  {
+   "id": "Condition::抽穗期前后土壤湿润或降雨多的年份重发；老虫源地、连作麦田、稻茬麦田、水浇地虫口密度高。幼虫在土中越夏越冬，两年发生一个世代。",
+   "type": "Condition",
+   "label": "抽穗期前后土壤湿润或降雨多的年份重发；老虫源地、"
+  },
+  {
+   "id": "Part::花器与正在灌浆的籽粒",
+   "type": "Part",
+   "label": "花器与正在灌浆的籽粒"
+  },
+  {
+   "id": "Stage::抽穗—灌浆期（成虫羽化产卵期，与抽穗期高度吻合，是防控唯一窗口）",
+   "type": "Stage",
+   "label": "抽穗—灌浆期（成虫羽化产卵期，与抽穗期高度吻合，"
+  },
+  {
+   "id": "Measure::选用颖壳紧密的抗虫品种；轮作换茬；深耕曝晒压低虫口基数；春灌与旋耕破坏越冬幼虫；重点防治老虫源地和稻茬麦田。",
+   "type": "Measure",
+   "label": "选用颖壳紧密的抗虫品种；轮作换茬；深耕曝晒压低虫"
+  },
+  {
+   "id": "Reference::全国农技中心《小麦重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)登记信息；NY/T 小麦病虫害防治技术规程；《中国小麦病害》(中国农业出版社)",
+   "type": "Reference",
+   "label": "全国农技中心《小麦重大病虫害防控技术方案》；中国农药信息网("
+  },
+  {
+   "id": "Chemical::噻虫嗪（喷蚜）",
+   "type": "Chemical",
+   "label": "噻虫嗪（喷蚜）",
+   "product": "25% 噻虫嗪水分散粒剂（喷蚜）"
+  },
+  {
+   "id": "Chemical::磷酸二氢钾 + 芸苔素内酯",
+   "type": "Chemical",
+   "label": "磷酸二氢钾 + 芸苔素内酯",
+   "product": "磷酸二氢钾 + 芸苔素内酯"
+  },
+  {
+   "id": "Symptom::病株叶片自叶尖开始出现金黄色至橙黄色的均匀褪绿（叶脉仍绿），与梭条斑花叶病的「条纹/条斑」不同；植株明显矮化、节间缩短、分蘖减少，重病株不能抽穗或穗小粒少、空秕率高。",
+   "type": "Symptom",
+   "label": "病株叶片自叶尖开始出现金黄色至橙黄色的均匀褪绿（叶脉仍绿"
+  },
+  {
+   "id": "Pathogen::大麦黄矮病毒（Barley Yellow Dwarf Virus, BYDV），由麦蚜（麦二叉蚜、麦长管蚜、禾谷缢管蚜等）以持久性方式传播",
+   "type": "Pathogen",
+   "label": "大麦黄矮病毒（Barley Yellow Dwarf V"
+  },
+  {
+   "id": "Condition::蚜虫（传毒媒介）发生量大、秋季温暖干燥、春季升温快的年份重发；早播麦田、田边地头蚜源多的地块发病重。",
+   "type": "Condition",
+   "label": "蚜虫（传毒媒介）发生量大、秋季温暖干燥、春季升温"
+  },
+  {
+   "id": "Part::叶片与整株",
+   "type": "Part",
+   "label": "叶片与整株"
+  },
+  {
+   "id": "Stage::苗期（秋苗感病越冬）与拔节—抽穗期（春季显症、为害加重）",
+   "type": "Stage",
+   "label": "苗期（秋苗感病越冬）与拔节—抽穗期（春季显症、为"
+  },
+  {
+   "id": "Measure::选用抗（耐）病品种；适期晚播避开蚜虫迁飞高峰；及时清除田边杂草减少蚜源；结合「一喷三防」同步控制麦蚜；加强肥水管理增强植株抗逆性。",
+   "type": "Measure",
+   "label": "选用抗（耐）病品种；适期晚播避开蚜虫迁飞高峰；及"
+  },
+  {
+   "id": "Chemical::溴氰菊酯",
+   "type": "Chemical",
+   "label": "溴氰菊酯",
+   "product": "2.5% 溴氰菊酯乳油"
+  },
+  {
+   "id": "Symptom::幼虫形似家蚕、体绿色、常蜷曲，多从叶缘向内啃食，造成整齐的缺刻；大发生时可将叶片吃光仅剩主脉。幼虫有假死性，受惊即蜷缩坠落地面。",
+   "type": "Symptom",
+   "label": "幼虫形似家蚕、体绿色、常蜷曲，多从叶缘向内啃食，造成整齐"
+  },
+  {
+   "id": "Pathogen::麦叶蜂（Dolerus tritici）等膜翅目叶蜂科害虫，幼虫在土中越冬",
+   "type": "Pathogen",
+   "label": "麦叶蜂（Dolerus tritici）等膜翅目叶蜂科害"
+  },
+  {
+   "id": "Condition::冬季温暖、春季雨少、土壤湿润疏松的麦田发生较重；连作麦田、早播麦田虫口偏多。",
+   "type": "Condition",
+   "label": "冬季温暖、春季雨少、土壤湿润疏松的麦田发生较重；"
+  },
+  {
+   "id": "Part::叶片",
+   "type": "Part",
+   "label": "叶片"
+  },
+  {
+   "id": "Stage::拔节—抽穗期（幼虫为害盛期，3—4 月）",
+   "type": "Stage",
+   "label": "拔节—抽穗期（幼虫为害盛期，3—4 月）"
+  },
+  {
+   "id": "Measure::深耕灭茬，破坏幼虫越冬场所；适期播种；水旱轮作压低虫口；清除田边杂草。",
+   "type": "Measure",
+   "label": "深耕灭茬，破坏幼虫越冬场所；适期播种；水旱轮作压"
+  },
+  {
+   "id": "Symptom::抽穗后病株略矮、颖壳外张，籽粒被破坏成黑褐色菌瘿，内含大量黑粉并带明显鱼腥味；碾碎菌瘿散出腥臭黑粉，仅剩穗轴与颖壳。与散黑穗病不同，菌瘿包裹在颖壳内、不整穗散落。",
+   "type": "Symptom",
+   "label": "抽穗后病株略矮、颖壳外张，籽粒被破坏成黑褐色菌瘿，内含大"
+  },
+  {
+   "id": "Pathogen::小麦网腥黑粉菌（Tilletia caries）与光腥黑粉菌（Tilletia foetida），种传兼土传",
+   "type": "Pathogen",
+   "label": "小麦网腥黑粉菌（Tilletia caries）与光腥黑"
+  },
+  {
+   "id": "Condition::种子带菌与土壤带菌是主要初侵染源；播种期土温 5-15℃、土壤湿度大、播种偏晚偏深、出苗慢的低洼“冷浆田”侵染重。",
+   "type": "Condition",
+   "label": "种子带菌与土壤带菌是主要初侵染源；播种期土温 5"
+  },
+  {
+   "id": "Part::穗部（籽粒被病菌瘿取代）",
+   "type": "Part",
+   "label": "穗部（籽粒被病菌瘿取代）"
+  },
+  {
+   "id": "Stage::抽穗—灌浆期显症（苗期侵染）",
+   "type": "Stage",
+   "label": "抽穗—灌浆期显症（苗期侵染）"
+  },
+  {
+   "id": "Measure::严格检疫与统一供种；与非寄主作物轮作倒茬；适期适量播种、避免深播晚播；有机肥充分腐熟后施用；拔除病株并带出田外销毁。",
+   "type": "Measure",
+   "label": "严格检疫与统一供种；与非寄主作物轮作倒茬；适期适"
+  },
+  {
+   "id": "Variety::不种植来源不明的自留种。",
+   "type": "Variety",
+   "label": "不种植来源不明的自留种。"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦种传病害防控技术意见》；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦种传病害防控技术意见》；《中国"
+  },
+  {
+   "id": "Symptom::苗期至拔节后，叶片、叶鞘和茎秆上沿叶脉出现灰白色至黑褐色条状隆起，破裂后散出黑粉；病株矮化、扭曲，多数不能抽穗或抽穗而不结实。",
+   "type": "Symptom",
+   "label": "苗期至拔节后，叶片、叶鞘和茎秆上沿叶脉出现灰白色至黑褐色"
+  },
+  {
+   "id": "Pathogen::小麦条黑粉菌（Urocystis tritici），以土传为主、兼可种传",
+   "type": "Pathogen",
+   "label": "小麦条黑粉菌（Urocystis tritici），以土"
+  },
+  {
+   "id": "Condition::土壤带菌为主，土温 14-20℃、土壤干燥少雨、连作田块发病重；播种过深、出苗缓慢加重侵染。",
+   "type": "Condition",
+   "label": "土壤带菌为主，土温 14-20℃、土壤干燥少雨、"
+  },
+  {
+   "id": "Part::茎秆、叶鞘、叶脉（形成平行灰黑条斑）",
+   "type": "Part",
+   "label": "茎秆、叶鞘、叶脉（形成平行灰黑条斑）"
+  },
+  {
+   "id": "Stage::苗期至拔节期显症",
+   "type": "Stage",
+   "label": "苗期至拔节期显症"
+  },
+  {
+   "id": "Measure::轮作倒茬 2-3 年；深翻改土、增施有机肥；清除病残体；适期播种、避免深播。",
+   "type": "Measure",
+   "label": "轮作倒茬 2-3 年；深翻改土、增施有机肥；清除"
+  },
+  {
+   "id": "Variety::选用抗（耐）病品种",
+   "type": "Variety",
+   "label": "选用抗（耐）病品种"
+  },
+  {
+   "id": "Reference::《中国小麦病害》(农业出版社)；全国农业技术推广服务中心《小麦种传病害防控技术意见》；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "《中国小麦病害》(农业出版社)；全国农业技术推广服务中心《小"
+  },
+  {
+   "id": "Chemical::丙硫菌唑",
+   "type": "Chemical",
+   "label": "丙硫菌唑",
+   "product": "30% 丙硫菌唑悬浮剂"
+  },
+  {
+   "id": "Symptom::穗部颖壳上出现暗褐色至黑褐色不规则病斑，病斑中央灰白、边缘深褐，严重时整片颖壳变黑、籽粒秕瘦；叶片上为褐色近圆形病斑，与壳针孢叶枯病相似。",
+   "type": "Symptom",
+   "label": "穗部颖壳上出现暗褐色至黑褐色不规则病斑，病斑中央灰白、边"
+  },
+  {
+   "id": "Pathogen::颖枯壳针孢（Parastagonospora nodorum），病残体与种子传播",
+   "type": "Pathogen",
+   "label": "颖枯壳针孢（Parastagonospora nodor"
+  },
+  {
+   "id": "Condition::抽穗灌浆期高温高湿、多雨多雾利于流行；田间病残体多、密植郁闭、偏施氮肥发病重。",
+   "type": "Condition",
+   "label": "抽穗灌浆期高温高湿、多雨多雾利于流行；田间病残体"
+  },
+  {
+   "id": "Part::穗部颖壳、叶片、叶鞘",
+   "type": "Part",
+   "label": "穗部颖壳、叶片、叶鞘"
+  },
+  {
+   "id": "Stage::抽穗—灌浆期（多雨时流行）",
+   "type": "Stage",
+   "label": "抽穗—灌浆期（多雨时流行）"
+  },
+  {
+   "id": "Measure::清除病残体并深翻；合理密植、改善通风透光；平衡施肥不偏施氮肥；选用抗（耐）病品种。",
+   "type": "Measure",
+   "label": "清除病残体并深翻；合理密植、改善通风透光；平衡施"
+  },
+  {
+   "id": "Variety::选用抗（耐）颖枯病品种",
+   "type": "Variety",
+   "label": "选用抗（耐）颖枯病品种"
+  },
+  {
+   "id": "Variety::穗型紧凑",
+   "type": "Variety",
+   "label": "穗型紧凑"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；《中"
+  },
+  {
+   "id": "Symptom::病株明显矮化、分蘖大量增多呈草丛状，节间缩短，叶片细碎、新叶黄绿相间呈条纹状；苗期感病多不能抽穗，能抽穗的穗小、籽粒秕瘦。",
+   "type": "Symptom",
+   "label": "病株明显矮化、分蘖大量增多呈草丛状，节间缩短，叶片细碎、"
+  },
+  {
+   "id": "Pathogen::小麦丛矮病毒（WRSV），由灰飞虱持久性传播",
+   "type": "Pathogen",
+   "label": "小麦丛矮病毒（WRSV），由灰飞虱持久性传播"
+  },
+  {
+   "id": "Condition::灰飞虱带毒传播；麦田与杂草（尤其稗草）交界、稻麦轮作区、秋苗期气温偏高利于灰飞虱活动时发病重。",
+   "type": "Condition",
+   "label": "灰飞虱带毒传播；麦田与杂草（尤其稗草）交界、稻麦"
+  },
+  {
+   "id": "Part::全株（分蘖异常增多、矮化丛生）",
+   "type": "Part",
+   "label": "全株（分蘖异常增多、矮化丛生）"
+  },
+  {
+   "id": "Stage::苗期至返青拔节期",
+   "type": "Stage",
+   "label": "苗期至返青拔节期"
+  },
+  {
+   "id": "Measure::清除田边、沟渠杂草（稗草等传毒桥梁）；避免麦田紧邻稻田布局；适期晚播避开灰飞虱迁飞高峰；及早拔除病株并带出田外。",
+   "type": "Measure",
+   "label": "清除田边、沟渠杂草（稗草等传毒桥梁）；避免麦田紧"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《中国小麦病害》(农业出版社)；《农业昆虫学》(高等农业院校教材)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦病虫害防控技术方案》；《中国小"
+  },
+  {
+   "id": "Chemical::氨基寡糖素水剂",
+   "type": "Chemical",
+   "label": "氨基寡糖素水剂",
+   "product": "5% 氨基寡糖素水剂"
+  },
+  {
+   "id": "Chemical::芸苔素内酯",
+   "type": "Chemical",
+   "label": "芸苔素内酯",
+   "product": "0.01% 芸苔素内酯可溶液剂"
+  },
+  {
+   "id": "Symptom::返青后叶片出现黄绿相间的花叶斑纹，多沿叶脉呈短线状或条状，病株矮化、分蘖减少；春季气温回升后症状部分隐退，但植株长势弱、穗小粒秕。",
+   "type": "Symptom",
+   "label": "返青后叶片出现黄绿相间的花叶斑纹，多沿叶脉呈短线状或条状"
+  },
+  {
+   "id": "Pathogen::小麦土传花叶病毒（SBWMV），由禾谷多黏菌（Polymyxa graminis）在土壤中传播",
+   "type": "Pathogen",
+   "label": "小麦土传花叶病毒（SBWMV），由禾谷多黏菌（Polym"
+  },
+  {
+   "id": "Condition::土壤带毒，禾谷多黏菌休眠体可在土中存活多年；土温 5-15℃、土壤湿度大（稻茬麦、低洼潮湿田）时发病重。",
+   "type": "Condition",
+   "label": "土壤带毒，禾谷多黏菌休眠体可在土中存活多年；土温"
+  },
+  {
+   "id": "Part::叶片（黄绿花叶）、全株矮化",
+   "type": "Part",
+   "label": "叶片（黄绿花叶）、全株矮化"
+  },
+  {
+   "id": "Stage::返青—拔节期显症",
+   "type": "Stage",
+   "label": "返青—拔节期显症"
+  },
+  {
+   "id": "Measure::与非寄主作物轮作换茬；选用抗耐病品种；增施有机肥与磷钾肥；低洼田开沟排水；收获后深翻土壤。",
+   "type": "Measure",
+   "label": "与非寄主作物轮作换茬；选用抗耐病品种；增施有机肥"
+  },
+  {
+   "id": "Variety::是最经济有效的措施。",
+   "type": "Variety",
+   "label": "是最经济有效的措施。"
+  },
+  {
+   "id": "Reference::《中国小麦病害》(农业出版社)；全国农业技术推广服务中心；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "《中国小麦病害》(农业出版社)；全国农业技术推广服务中心；中"
+  },
+  {
+   "id": "Symptom::根系上形成大小不等的根结（瘤状突起），须根减少、根系畸形，地上部矮化、叶片发黄、分蘖减少，酷似缺肥，干旱时中午萎蔫、早晚恢复。",
+   "type": "Symptom",
+   "label": "根系上形成大小不等的根结（瘤状突起），须根减少、根系畸形"
+  },
+  {
+   "id": "Pathogen::南方根结线虫等（Meloidogyne spp.）",
+   "type": "Pathogen",
+   "label": "南方根结线虫等（Meloidogyne spp.）"
+  },
+  {
+   "id": "Condition::沙壤土、连作田、土温较高（20-30℃）时发生重；病残体与土壤传播，农事操作、流水与带病种苗可扩散。",
+   "type": "Condition",
+   "label": "沙壤土、连作田、土温较高（20-30℃）时发生重"
+  },
+  {
+   "id": "Part::根部（形成根结/瘤状物）",
+   "type": "Part",
+   "label": "根部（形成根结/瘤状物）"
+  },
+  {
+   "id": "Stage::苗期至拔节期根部显症，全生育期均可受害",
+   "type": "Stage",
+   "label": "苗期至拔节期根部显症，全生育期均可受害"
+  },
+  {
+   "id": "Measure::轮作换茬（葱蒜类、豆类等非寄主作物）；使用腐熟有机肥与生物菌剂；清除病根与病土；深翻暴晒土壤。",
+   "type": "Measure",
+   "label": "轮作换茬（葱蒜类、豆类等非寄主作物）；使用腐熟有"
+  },
+  {
+   "id": "Variety::选用耐（抗）线虫品种",
+   "type": "Variety",
+   "label": "选用耐（抗）线虫品种"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心；《中国小麦病害》(农业出版社)；中"
+  },
+  {
+   "id": "Chemical::噻菌铜",
+   "type": "Chemical",
+   "label": "噻菌铜",
+   "product": "20% 噻菌铜悬浮剂"
+  },
+  {
+   "id": "Chemical::氢氧化铜",
+   "type": "Chemical",
+   "label": "氢氧化铜",
+   "product": "46% 氢氧化铜水分散粒剂"
+  },
+  {
+   "id": "Symptom::叶片上出现水渍状半透明小点，后沿叶脉扩展成黄褐至黑褐色半透明条斑，潮湿时病部溢出黄色菌脓（干后呈黄色薄膜）；穗部颖壳受害变黑（黑颖），籽粒秕瘦。",
+   "type": "Symptom",
+   "label": "叶片上出现水渍状半透明小点，后沿叶脉扩展成黄褐至黑褐色半"
+  },
+  {
+   "id": "Pathogen::油菜黄单胞菌小麦致病变种（Xanthomonas translucens pv. undulosa）等细菌",
+   "type": "Pathogen",
+   "label": "油菜黄单胞菌小麦致病变种（Xanthomonas tra"
+  },
+  {
+   "id": "Condition::风雨、露水及昆虫传播、伤口侵入；高温高湿、多风雨、密植郁闭与偏施氮肥发病重；带菌种子是主要初侵染源。",
+   "type": "Condition",
+   "label": "风雨、露水及昆虫传播、伤口侵入；高温高湿、多风雨"
+  },
+  {
+   "id": "Part::叶片、叶鞘、颖壳",
+   "type": "Part",
+   "label": "叶片、叶鞘、颖壳"
+  },
+  {
+   "id": "Stage::拔节—抽穗期（多风雨时）",
+   "type": "Stage",
+   "label": "拔节—抽穗期（多风雨时）"
+  },
+  {
+   "id": "Measure::选用无病种子并做种子处理；清除病残体；避免大水漫灌与偏施氮肥；合理密植改善通风；平衡施肥增强抗性。",
+   "type": "Measure",
+   "label": "选用无病种子并做种子处理；清除病残体；避免大水漫"
+  },
+  {
+   "id": "Variety::选用较抗病的品种",
+   "type": "Variety",
+   "label": "选用较抗病的品种"
+  },
+  {
+   "id": "Chemical::辛硫磷",
+   "type": "Chemical",
+   "label": "辛硫磷",
+   "product": "3% 辛硫磷颗粒剂"
+  },
+  {
+   "id": "Symptom::咬食刚播下的种子和幼苗根系、茎基部，造成缺苗断垄、幼苗枯死（枯心苗）；麦苗成片发黄枯死且易拔起，根茎部有咬痕，秋季麦苗受害尤为明显。",
+   "type": "Symptom",
+   "label": "咬食刚播下的种子和幼苗根系、茎基部，造成缺苗断垄、幼苗枯"
+  },
+  {
+   "id": "Pathogen::金龟甲（金龟子）的幼虫，常见暗黑鳃金龟、铜绿丽金龟等",
+   "type": "Pathogen",
+   "label": "金龟甲（金龟子）的幼虫，常见暗黑鳃金龟、铜绿丽金龟等"
+  },
+  {
+   "id": "Condition::壤土或沙壤土、有机质丰富、施用未腐熟有机肥的田块发生重；连作及前茬为大豆、玉米等旱作田块虫口基数大；土壤湿度适中时活动旺盛。",
+   "type": "Condition",
+   "label": "壤土或沙壤土、有机质丰富、施用未腐熟有机肥的田块"
+  },
+  {
+   "id": "Part::地下部分：种子、幼根、茎基部（咬食）",
+   "type": "Part",
+   "label": "地下部分：种子、幼根、茎基部（咬食）"
+  },
+  {
+   "id": "Stage::秋播苗期与春季返青期（土温适宜时活动为害）",
+   "type": "Stage",
+   "label": "秋播苗期与春季返青期（土温适宜时活动为害）"
+  },
+  {
+   "id": "Measure::施用充分腐熟的有机肥；秋播前深翻晒垡压低虫口；清除田边杂草减少成虫产卵；轮作换茬；人工捡拾幼虫。",
+   "type": "Measure",
+   "label": "施用充分腐熟的有机肥；秋播前深翻晒垡压低虫口；清"
+  },
+  {
+   "id": "Variety::选用根系发达",
+   "type": "Variety",
+   "label": "选用根系发达"
+  },
+  {
+   "id": "Variety::分蘖力强的品种",
+   "type": "Variety",
+   "label": "分蘖力强的品种"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦地下害虫防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦地下害虫防控技术方案》；《农业"
+  },
+  {
+   "id": "Symptom::成若虫在土中开掘隧道，咬食种子、幼根与嫩茎，造成缺苗断垄；地表可见串通的隧道拱起，麦苗根系与土壤脱离、成片枯死（吊根），是典型的“乱垄”症状。",
+   "type": "Symptom",
+   "label": "成若虫在土中开掘隧道，咬食种子、幼根与嫩茎，造成缺苗断垄"
+  },
+  {
+   "id": "Pathogen::非洲蝼蛄（Gryllotalpa africana）、华北蝼蛄（G. unispina）等",
+   "type": "Pathogen",
+   "label": "非洲蝼蛄（Gryllotalpa africana）、华"
+  },
+  {
+   "id": "Condition::壤土、沙壤土、低洼潮湿与有机质丰富的田块发生重；施用未腐熟有机肥、盐碱地发生多；春秋两季土温适宜时活动旺盛。",
+   "type": "Condition",
+   "label": "壤土、沙壤土、低洼潮湿与有机质丰富的田块发生重；"
+  },
+  {
+   "id": "Part::地下：种子、幼根、嫩茎（咬食并开掘隧道）",
+   "type": "Part",
+   "label": "地下：种子、幼根、嫩茎（咬食并开掘隧道）"
+  },
+  {
+   "id": "Stage::秋播苗期与春季返青期活动为害最盛（夜间活动）",
+   "type": "Stage",
+   "label": "秋播苗期与春季返青期活动为害最盛（夜间活动）"
+  },
+  {
+   "id": "Measure::施用充分腐熟的有机肥；秋播前深翻晒垡；黑光灯诱杀成虫；平整土地、清除田间残茬；有灌溉条件时结合灌水淹杀。",
+   "type": "Measure",
+   "label": "施用充分腐熟的有机肥；秋播前深翻晒垡；黑光灯诱杀"
+  },
+  {
+   "id": "Variety::选用分蘖力强",
+   "type": "Variety",
+   "label": "选用分蘖力强"
+  },
+  {
+   "id": "Variety::耐缺苗的品种可减轻损失。",
+   "type": "Variety",
+   "label": "耐缺苗的品种可减轻损失。"
+  },
+  {
+   "id": "Symptom::成虫、若虫群集在麦株茎基部与叶鞘刺吸汁液，导致叶片发黄、植株矮弱；更重要的是传播小麦丛矮病毒（WRSV），造成全田矮化丛生，损失远大于直接刺吸为害。",
+   "type": "Symptom",
+   "label": "成虫、若虫群集在麦株茎基部与叶鞘刺吸汁液，导致叶片发黄、"
+  },
+  {
+   "id": "Pathogen::灰飞虱（Laodelphax striatellus），刺吸为害并传播丛矮病毒等",
+   "type": "Pathogen",
+   "label": "灰飞虱（Laodelphax striatellus），"
+  },
+  {
+   "id": "Condition::稻麦轮作区、麦田紧邻稻田或杂草（稗草）地发生重；秋苗期气温偏高、降水适宜利于迁入繁殖；密植郁闭、偏施氮肥田块虫量大。",
+   "type": "Condition",
+   "label": "稻麦轮作区、麦田紧邻稻田或杂草（稗草）地发生重；"
+  },
+  {
+   "id": "Part::叶片、叶鞘（刺吸汁液，并在茎基部产卵）",
+   "type": "Part",
+   "label": "叶片、叶鞘（刺吸汁液，并在茎基部产卵）"
+  },
+  {
+   "id": "Stage::秋苗期与春季返青—拔节期（迁入与繁殖高峰）",
+   "type": "Stage",
+   "label": "秋苗期与春季返青—拔节期（迁入与繁殖高峰）"
+  },
+  {
+   "id": "Measure::清除田边、沟渠稗草等传毒杂草；避免麦田紧邻稻田布局；适期晚播避开迁飞高峰；种子包衣压低苗期基数。",
+   "type": "Measure",
+   "label": "清除田边、沟渠稗草等传毒杂草；避免麦田紧邻稻田布"
+  },
+  {
+   "id": "Variety::配合治虫防病。",
+   "type": "Variety",
+   "label": "配合治虫防病。"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦病虫害防控技术方案》；《农业昆"
+  },
+  {
+   "id": "Chemical::乙基多杀菌素",
+   "type": "Chemical",
+   "label": "乙基多杀菌素",
+   "product": "60 克/升乙基多杀菌素悬浮剂"
+  },
+  {
+   "id": "Symptom::锉吸叶片与小穗汁液，叶片出现银白色褪绿斑点、卷曲，穗部受害后小穗发育不良、籽粒秕瘦；抽穗扬花期受害可致部分空秕粒。",
+   "type": "Symptom",
+   "label": "锉吸叶片与小穗汁液，叶片出现银白色褪绿斑点、卷曲，穗部受"
+  },
+  {
+   "id": "Pathogen::烟蓟马、禾蓟马等锉吸式口器害虫",
+   "type": "Pathogen",
+   "label": "烟蓟马、禾蓟马等锉吸式口器害虫"
+  },
+  {
+   "id": "Condition::干旱少雨、气温偏高时发生重；密植郁闭、与葱蒜/蔬菜地相邻的麦田虫源多；抽穗扬花期最易受害。",
+   "type": "Condition",
+   "label": "干旱少雨、气温偏高时发生重；密植郁闭、与葱蒜/蔬"
+  },
+  {
+   "id": "Part::叶片、小穗、花器（锉吸汁液）",
+   "type": "Part",
+   "label": "叶片、小穗、花器（锉吸汁液）"
+  },
+  {
+   "id": "Stage::拔节—抽穗扬花期（花器受害最重）",
+   "type": "Stage",
+   "label": "拔节—抽穗扬花期（花器受害最重）"
+  },
+  {
+   "id": "Measure::清除田边葱蒜类作物与杂草虫源；合理密植、改善通风；适期灌水减轻干旱；保护天敌（小花蝽等）。",
+   "type": "Measure",
+   "label": "清除田边葱蒜类作物与杂草虫源；合理密植、改善通风"
+  },
+  {
+   "id": "Variety::选用穗型紧凑",
+   "type": "Variety",
+   "label": "选用穗型紧凑"
+  },
+  {
+   "id": "Variety::抽穗整齐的品种",
+   "type": "Variety",
+   "label": "抽穗整齐的品种"
+  },
+  {
+   "id": "Variety::便于统一施药兼治。",
+   "type": "Variety",
+   "label": "便于统一施药兼治。"
+  },
+  {
+   "id": "Symptom::成虫、若虫栖息在叶片与叶鞘上刺吸汁液，受害叶片出现白色小点、发黄早枯；条沙叶蝉还可传播小麦红矮病，造成植株矮化、叶色深绿或发红、分蘖减少。",
+   "type": "Symptom",
+   "label": "成虫、若虫栖息在叶片与叶鞘上刺吸汁液，受害叶片出现白色小"
+  },
+  {
+   "id": "Pathogen::条沙叶蝉、大青叶蝉等刺吸式害虫",
+   "type": "Pathogen",
+   "label": "条沙叶蝉、大青叶蝉等刺吸式害虫"
+  },
+  {
+   "id": "Condition::干旱少雨、气温偏高、田边杂草多的麦田发生重；与杂草、秋作物相邻的麦田虫源多。",
+   "type": "Condition",
+   "label": "干旱少雨、气温偏高、田边杂草多的麦田发生重；与杂"
+  },
+  {
+   "id": "Part::叶片、叶鞘（刺吸汁液，部分种类可传毒）",
+   "type": "Part",
+   "label": "叶片、叶鞘（刺吸汁液，部分种类可传毒）"
+  },
+  {
+   "id": "Stage::苗期至拔节期（条沙叶蝉传毒期）",
+   "type": "Stage",
+   "label": "苗期至拔节期（条沙叶蝉传毒期）"
+  },
+  {
+   "id": "Measure::清除田边沟渠杂草，减少越冬和栖息虫源；合理灌溉、避免长期干旱；与灰飞虱防治统筹进行。",
+   "type": "Measure",
+   "label": "清除田边沟渠杂草，减少越冬和栖息虫源；合理灌溉、"
+  },
+  {
+   "id": "Chemical::肟菌·戊唑醇",
+   "type": "Chemical",
+   "label": "肟菌·戊唑醇",
+   "product": "30% 肟菌·戊唑醇悬浮剂"
+  },
+  {
+   "id": "Symptom::成株期叶片上夏孢子堆鲜黄色、细小椭圆形，沿叶脉排列成整齐的虚线状条带，'条锈成行'是最典型特征；后期产生黑色冬孢子堆。与叶锈病'孢子堆圆、散生'、秆锈病'孢子堆大、长圆形、撕破表皮'明显不同。",
+   "type": "Symptom",
+   "label": "成株期叶片上夏孢子堆鲜黄色、细小椭圆形，沿叶脉排列成整齐"
+  },
+  {
+   "id": "Pathogen::条形柄锈菌（Puccinia striiformis f. sp. tritici），专性寄生真菌，靠气流远距离传播",
+   "type": "Pathogen",
+   "label": "条形柄锈菌（Puccinia striiformis f"
+  },
+  {
+   "id": "Condition::喜凉怕热：日均温 7-12℃、有结露或降雨、相对湿度 90% 以上最利侵染；春季气温回升早、雨露多的年份大流行；感病品种连片种植是暴发基础。",
+   "type": "Condition",
+   "label": "喜凉怕热：日均温 7-12℃、有结露或降雨、相对"
+  },
+  {
+   "id": "Part::主要为害叶片，也可侵染叶鞘、茎秆和穗部",
+   "type": "Part",
+   "label": "主要为害叶片，也可侵染叶鞘、茎秆和穗部"
+  },
+  {
+   "id": "Stage::拔节期—灌浆期，春季 3-5 月为流行盛期",
+   "type": "Stage",
+   "label": "拔节期—灌浆期，春季 3-5 月为流行盛期"
+  },
+  {
+   "id": "Measure::因地制宜种植抗病品种并合理布局，避免单一品种连年连片；适期晚播、合理密植、控制氮肥；陇南等越夏菌源区推行退麦改种、秋苗药剂拌种压源。",
+   "type": "Measure",
+   "label": "因地制宜种植抗病品种并合理布局，避免单一品种连年"
+  },
+  {
+   "id": "Variety::繁 6",
+   "type": "Variety",
+   "label": "繁 6"
+  },
+  {
+   "id": "Symptom::夏孢子堆橙褐色、圆形至椭圆形，在叶正面散生、不排列成行，'叶锈乱'；表皮破裂不明显。后期叶背生黑色冬孢子堆。与条锈的'成行条带'、秆锈的'大疱撕裂'相区别。",
+   "type": "Symptom",
+   "label": "夏孢子堆橙褐色、圆形至椭圆形，在叶正面散生、不排列成行，"
+  },
+  {
+   "id": "Pathogen::隐匿柄锈菌（Puccinia triticina），专性寄生真菌",
+   "type": "Pathogen",
+   "label": "隐匿柄锈菌（Puccinia triticina），专性"
+  },
+  {
+   "id": "Condition::日均温 15-22℃、叶面有结露或短时降雨即可侵染，对温度适应范围比条锈宽；晚播、群体郁闭、氮肥偏多的田块发病重。",
+   "type": "Condition",
+   "label": "日均温 15-22℃、叶面有结露或短时降雨即可侵"
+  },
+  {
+   "id": "Part::主要为害叶片，叶鞘和穗部少见",
+   "type": "Part",
+   "label": "主要为害叶片，叶鞘和穗部少见"
+  },
+  {
+   "id": "Stage::抽穗期—灌浆期（4 月下旬—5 月）",
+   "type": "Stage",
+   "label": "抽穗期—灌浆期（4 月下旬—5 月）"
+  },
+  {
+   "id": "Measure::选用抗叶锈品种；适期播种、合理密植；平衡施肥防贪青晚熟；清除自生麦苗减少过渡寄主。",
+   "type": "Measure",
+   "label": "选用抗叶锈品种；适期播种、合理密植；平衡施肥防贪"
+  },
+  {
+   "id": "Symptom::夏孢子堆红褐色、长圆形至椭圆形，个大量大，散生或聚生，周围表皮明显开裂外翻，'秆锈是个大红斑'；后期转黑色冬孢子堆。多发生在茎秆和叶鞘，有别于条锈、叶锈以叶为主。",
+   "type": "Symptom",
+   "label": "夏孢子堆红褐色、长圆形至椭圆形，个大量大，散生或聚生，周"
+  },
+  {
+   "id": "Pathogen::禾柄锈菌（Puccinia graminis f. sp. tritici），专性寄生真菌，生理小种分化多",
+   "type": "Pathogen",
+   "label": "禾柄锈菌（Puccinia graminis f. sp"
+  },
+  {
+   "id": "Condition::三种锈病中最喜高温：日均温 18-25℃、夜间结露时长 6-8 小时最利侵染；晚熟麦田、贪青田块受害重；春雨多、回温快的年份流行。",
+   "type": "Condition",
+   "label": "三种锈病中最喜高温：日均温 18-25℃、夜间结"
+  },
+  {
+   "id": "Part::茎秆、叶鞘为主，叶片和穗部也可受害",
+   "type": "Part",
+   "label": "茎秆、叶鞘为主，叶片和穗部也可受害"
+  },
+  {
+   "id": "Stage::抽穗期—乳熟期（5 月）",
+   "type": "Stage",
+   "label": "抽穗期—乳熟期（5 月）"
+  },
+  {
+   "id": "Measure::种植抗病品种；适期早播促早熟、避开盛发期；控制氮肥防贪青；东北等流行区注意铲除小檗等转主寄主（依当地植保意见）。",
+   "type": "Measure",
+   "label": "种植抗病品种；适期早播促早熟、避开盛发期；控制氮"
+  },
+  {
+   "id": "Chemical::苯醚甲环唑悬浮种衣剂",
+   "type": "Chemical",
+   "label": "苯醚甲环唑悬浮种衣剂",
+   "product": "3% 苯醚甲环唑悬浮种衣剂"
+  },
+  {
+   "id": "Symptom::病穗抽出时籽粒和颖壳已全部变成黑粉（厚垣孢子），外被灰白色薄膜，膜易破裂散出黑粉，最后只剩裸露的穗轴；病株一般分蘖穗全部发病，田间散生。与腥黑穗病'籽粒变菌瘿、有鱼腥味'、秆黑粉病'茎叶上生黑粉疱'不同。",
+   "type": "Symptom",
+   "label": "病穗抽出时籽粒和颖壳已全部变成黑粉（厚垣孢子），外被灰白"
+  },
+  {
+   "id": "Pathogen::小麦散黑粉菌（Ustilago tritici），花期侵入、种子内部带菌，系统侵染",
+   "type": "Pathogen",
+   "label": "小麦散黑粉菌（Ustilago tritici），花期侵"
+  },
+  {
+   "id": "Condition::扬花期遇多雾、细雨或高湿，孢子易侵入花器；种子带菌率高、未行种子处理是发病主因；温凉湿润花期发病重。",
+   "type": "Condition",
+   "label": "扬花期遇多雾、细雨或高湿，孢子易侵入花器；种子带"
+  },
+  {
+   "id": "Part::穗部",
+   "type": "Part",
+   "label": "穗部"
+  },
+  {
+   "id": "Stage::抽穗期—扬花期显症",
+   "type": "Stage",
+   "label": "抽穗期—扬花期显症"
+  },
+  {
+   "id": "Measure::建立无病留种田；选用抗病品种；避免在病田留种；播前精选种子。",
+   "type": "Measure",
+   "label": "建立无病留种田；选用抗病品种；避免在病田留种；播"
+  },
+  {
+   "id": "Symptom::初为黄褐色小点，扩大成菱形或椭圆形褐斑，中央色浅、外围有黄色晕圈，多斑连片致叶片枯死；潮湿时病斑上生淡黑色霉层。与壳针孢叶枯病'斑内有黑色分生孢子器成行排列'有别。",
+   "type": "Symptom",
+   "label": "初为黄褐色小点，扩大成菱形或椭圆形褐斑，中央色浅、外围有"
+  },
+  {
+   "id": "Pathogen::小麦黄斑叶枯病菌（Pyrenophora tritici-repentis，无性态 Drechslera tritici-repentis），病残体越冬越夏",
+   "type": "Pathogen",
+   "label": "小麦黄斑叶枯病菌（Pyrenophora tritici"
+  },
+  {
+   "id": "Condition::秸秆还田量大、表土病残体多的田块菌源足；气温 18-22℃、持续高湿或叶面结露时间长发病重；连作麦田重于轮作田。",
+   "type": "Condition",
+   "label": "秸秆还田量大、表土病残体多的田块菌源足；气温 1"
+  },
+  {
+   "id": "Part::叶片为主，叶鞘、颖壳也可受害",
+   "type": "Part",
+   "label": "叶片为主，叶鞘、颖壳也可受害"
+  },
+  {
+   "id": "Stage::拔节期—灌浆期（4 月—5 月）",
+   "type": "Stage",
+   "label": "拔节期—灌浆期（4 月—5 月）"
+  },
+  {
+   "id": "Measure::病田秸秆深翻埋压或离田处理；与豆科、玉米等轮作；适期播种、合理密植；增施钾肥提高抗病性。",
+   "type": "Measure",
+   "label": "病田秸秆深翻埋压或离田处理；与豆科、玉米等轮作；"
+  },
+  {
+   "id": "Symptom::叶片上生椭圆形至不规则形褐色病斑，具同心轮纹，湿度大时病斑上生黑褐色霉层；穗部受害颖壳变褐、籽粒皱缩发黑，形成'黑胚'。与黄斑叶枯病的黄晕菱形斑不同。",
+   "type": "Symptom",
+   "label": "叶片上生椭圆形至不规则形褐色病斑，具同心轮纹，湿度大时病"
+  },
+  {
+   "id": "Pathogen::小麦链格孢（Alternaria triticina）等链格孢属真菌，种子和病残体带菌",
+   "type": "Pathogen",
+   "label": "小麦链格孢（Alternaria triticina）等"
+  },
+  {
+   "id": "Condition::气温 20-25℃、多雨高湿发病重；生育后期衰弱、缺钾、早衰的麦田易感；种子带菌率高的田块苗期即可发病。",
+   "type": "Condition",
+   "label": "气温 20-25℃、多雨高湿发病重；生育后期衰弱"
+  },
+  {
+   "id": "Part::叶片、颖壳和籽粒",
+   "type": "Part",
+   "label": "叶片、颖壳和籽粒"
+  },
+  {
+   "id": "Stage::抽穗期—灌浆成熟期（5 月）",
+   "type": "Stage",
+   "label": "抽穗期—灌浆成熟期（5 月）"
+  },
+  {
+   "id": "Measure::选用无病种子并播前处理；增施钾肥防早衰；合理密植防郁闭；收获后清除病残体。",
+   "type": "Measure",
+   "label": "选用无病种子并播前处理；增施钾肥防早衰；合理密植"
+  },
+  {
+   "id": "Chemical::烯酰吗啉",
+   "type": "Chemical",
+   "label": "烯酰吗啉",
+   "product": "50% 烯酰吗啉可湿性粉剂"
+  },
+  {
+   "id": "Chemical::霜脲·锰锌",
+   "type": "Chemical",
+   "label": "霜脲·锰锌",
+   "product": "72% 霜脲·锰锌可湿性粉剂"
+  },
+  {
+   "id": "Symptom::病株矮化、分蘖增多，叶片淡绿至黄绿色条纹、肥厚皱缩，叶背生灰白色霜霉状物；重病株穗畸形呈'龙头穗'、不结实。与病毒病黄化区别：霜霉病叶背有霜状霉层且伴组织畸形。",
+   "type": "Symptom",
+   "label": "病株矮化、分蘖增多，叶片淡绿至黄绿色条纹、肥厚皱缩，叶背"
+  },
+  {
+   "id": "Pathogen::大孢指疫霉（Sclerophthora macrospora），卵菌，土壤和病残体中卵孢子越冬",
+   "type": "Pathogen",
+   "label": "大孢指疫霉（Sclerophthora macrospo"
+  },
+  {
+   "id": "Condition::低洼积水、土壤黏重、播后长期阴雨田的田块发病重；地势高燥、排水良好的田块极少发生；冬灌过大或春灌后积渍会加重。",
+   "type": "Condition",
+   "label": "低洼积水、土壤黏重、播后长期阴雨田的田块发病重；"
+  },
+  {
+   "id": "Part::全株，典型表现为叶片和穗部畸形",
+   "type": "Part",
+   "label": "全株，典型表现为叶片和穗部畸形"
+  },
+  {
+   "id": "Stage::苗期—拔节期显症，穗期可见畸形穗",
+   "type": "Stage",
+   "label": "苗期—拔节期显症，穗期可见畸形穗"
+  },
+  {
+   "id": "Measure::开好田间排水沟、避免长期积水；低洼地起垄或抬田种植；重病田与非禾本科作物轮作；病株残体离田。",
+   "type": "Measure",
+   "label": "开好田间排水沟、避免长期积水；低洼地起垄或抬田种"
+  },
+  {
+   "id": "Chemical::咪鲜胺",
+   "type": "Chemical",
+   "label": "咪鲜胺",
+   "product": "25% 咪鲜胺乳油"
+  },
+  {
+   "id": "Symptom::茎基部和叶鞘上出现椭圆形至梭形褐色病斑，中央灰白、边缘深褐，潮湿时病斑上生黑色小点（分生孢子盘）和粉红色黏质物；叶片病斑不规则形、褐色；穗部受害颖壳褐变、籽粒秕瘦。",
+   "type": "Symptom",
+   "label": "茎基部和叶鞘上出现椭圆形至梭形褐色病斑，中央灰白、边缘深"
+  },
+  {
+   "id": "Pathogen::禾生炭疽菌（Colletotrichum graminicola）等炭疽菌属真菌，病残体和种子带菌",
+   "type": "Pathogen",
+   "label": "禾生炭疽菌（Colletotrichum gramini"
+  },
+  {
+   "id": "Condition::高温高湿（25-28℃、多雨）利发病；连作、秸秆还田量大、群体郁闭、后期早衰田块受害重。",
+   "type": "Condition",
+   "label": "高温高湿（25-28℃、多雨）利发病；连作、秸秆"
+  },
+  {
+   "id": "Part::茎基部、叶鞘、叶片，严重时侵染穗部",
+   "type": "Part",
+   "label": "茎基部、叶鞘、叶片，严重时侵染穗部"
+  },
+  {
+   "id": "Measure::病田与非禾本科作物轮作；秸秆深翻或离田；适期播种、合理密植；增施钾肥防早衰。",
+   "type": "Measure",
+   "label": "病田与非禾本科作物轮作；秸秆深翻或离田；适期播种"
+  },
+  {
+   "id": "Symptom::茎基部叶鞘上生眼状病斑：中央灰白色至淡褐色、边缘深褐色，形似眼睛，斑内可见黑色小点；重病斑环绕茎秆致基部软化，后期易倒伏、形成白穗。位置低（基部 1-2 节）是与纹枯病云纹斑的重要区别。",
+   "type": "Symptom",
+   "label": "茎基部叶鞘上生眼状病斑：中央灰白色至淡褐色、边缘深褐色，"
+  },
+  {
+   "id": "Pathogen::眼斑病菌（Oculimacula yallundae / O. acuformis），病残体上子囊壳和菌丝越冬",
+   "type": "Pathogen",
+   "label": "眼斑病菌（Oculimacula yallundae /"
+  },
+  {
+   "id": "Condition::冷凉湿润（10-15℃、多雨）利发病；早播、密植、连作、氮肥偏多田块发病重；沙质土和酸性土壤偏重。",
+   "type": "Condition",
+   "label": "冷凉湿润（10-15℃、多雨）利发病；早播、密植"
+  },
+  {
+   "id": "Part::茎秆基部第 1-2 节和叶鞘",
+   "type": "Part",
+   "label": "茎秆基部第 1-2 节和叶鞘"
+  },
+  {
+   "id": "Stage::拔节期—抽穗期（3 月下旬—4 月）",
+   "type": "Stage",
+   "label": "拔节期—抽穗期（3 月下旬—4 月）"
+  },
+  {
+   "id": "Measure::轮作倒茬；适期晚播、降低密度；控制氮肥、增施钾肥；高产品种注意配套化控防倒。",
+   "type": "Measure",
+   "label": "轮作倒茬；适期晚播、降低密度；控制氮肥、增施钾肥"
+  },
+  {
+   "id": "Chemical::嘧霉胺",
+   "type": "Chemical",
+   "label": "嘧霉胺",
+   "product": "40% 嘧霉胺悬浮剂"
+  },
+  {
+   "id": "Chemical::腐霉利",
+   "type": "Chemical",
+   "label": "腐霉利",
+   "product": "50% 腐霉利可湿性粉剂"
+  },
+  {
+   "id": "Chemical::异菌脲",
+   "type": "Chemical",
+   "label": "异菌脲",
+   "product": "50% 异菌脲悬浮剂"
+  },
+  {
+   "id": "Symptom::多从穗部个别小穗开始，颖壳出现水渍状褐斑，湿度大时病部长出灰色至灰褐色霉层，籽粒皱缩；叶尖和茎秆病部也可生灰霉。与赤霉病的粉红色霉层、链格孢的黑霉明显不同。",
+   "type": "Symptom",
+   "label": "多从穗部个别小穗开始，颖壳出现水渍状褐斑，湿度大时病部长"
+  },
+  {
+   "id": "Pathogen::灰葡萄孢（Botrytis cinerea），腐生性强、寄主广泛，菌核在土壤和病残体越冬",
+   "type": "Pathogen",
+   "label": "灰葡萄孢（Botrytis cinerea），腐生性强、"
+  },
+  {
+   "id": "Condition::扬花灌浆期遇连阴雨、低温高湿（15-20℃、相对湿度 90% 以上）利发病；密度过大、倒伏田、后期贪青田发病重。",
+   "type": "Condition",
+   "label": "扬花灌浆期遇连阴雨、低温高湿（15-20℃、相对"
+  },
+  {
+   "id": "Part::穗部、颖壳，也可为害叶尖和茎秆",
+   "type": "Part",
+   "label": "穗部、颖壳，也可为害叶尖和茎秆"
+  },
+  {
+   "id": "Stage::扬花期—灌浆期（5 月）",
+   "type": "Stage",
+   "label": "扬花期—灌浆期（5 月）"
+  },
+  {
+   "id": "Measure::合理密植、控氮防贪青；清沟排渍降湿；防倒伏；重病田轮作。",
+   "type": "Measure",
+   "label": "合理密植、控氮防贪青；清沟排渍降湿；防倒伏；重病"
+  },
+  {
+   "id": "Chemical::春雷霉素水剂",
+   "type": "Chemical",
+   "label": "春雷霉素水剂",
+   "product": "2% 春雷霉素水剂"
+  },
+  {
+   "id": "Chemical::中生菌素",
+   "type": "Chemical",
+   "label": "中生菌素",
+   "product": "3% 中生菌素可湿性粉剂"
+  },
+  {
+   "id": "Symptom::颖壳上出现褐色至黑褐色条纹或斑块，严重时整个颖壳发黑；叶片初生半透明水渍状条斑，后变黄褐色；潮湿时病部溢出黄色菌脓，干后成薄膜或颗粒。与颖枯病区别：黑颖病斑上有菌脓、无黑色小粒点。",
+   "type": "Symptom",
+   "label": "颖壳上出现褐色至黑褐色条纹或斑块，严重时整个颖壳发黑；叶"
+  },
+  {
+   "id": "Pathogen::半透明黄单胞菌小麦致病变种（Xanthomonas translucens pv. undulosa），细菌，种子和病残体带菌",
+   "type": "Pathogen",
+   "label": "半透明黄单胞菌小麦致病变种（Xanthomonas tr"
+  },
+  {
+   "id": "Condition::抽穗期多雨、大风、露重利细菌传播侵入；种子带菌是主要初侵染源；氮肥偏多、植株柔嫩时发病重。",
+   "type": "Condition",
+   "label": "抽穗期多雨、大风、露重利细菌传播侵入；种子带菌是"
+  },
+  {
+   "id": "Part::颖壳、叶片、茎秆和穗轴",
+   "type": "Part",
+   "label": "颖壳、叶片、茎秆和穗轴"
+  },
+  {
+   "id": "Stage::抽穗期—灌浆期（5 月）",
+   "type": "Stage",
+   "label": "抽穗期—灌浆期（5 月）"
+  },
+  {
+   "id": "Measure::选用无病种子；播前种子处理；与非禾本科作物轮作；避免偏施氮肥。",
+   "type": "Measure",
+   "label": "选用无病种子；播前种子处理；与非禾本科作物轮作；"
+  },
+  {
+   "id": "Chemical::叶枯唑",
+   "type": "Chemical",
+   "label": "叶枯唑",
+   "product": "20% 叶枯唑可湿性粉剂"
+  },
+  {
+   "id": "Symptom::叶片初生半透明水渍状小点或短条斑，沿叶脉扩展成长条斑，病斑黄绿至黄褐色，湿度大时溢出黄色菌脓，干后病部发亮、有菌膜；严重时叶片大面积枯死。与真菌性叶枯病的区别：病斑水渍状、有菌脓、无霉层和孢子器。",
+   "type": "Symptom",
+   "label": "叶片初生半透明水渍状小点或短条斑，沿叶脉扩展成长条斑，病"
+  },
+  {
+   "id": "Pathogen::半透明黄单胞菌（Xanthomonas translucens pv. undulosa）等，细菌，种子与病残体带菌",
+   "type": "Pathogen",
+   "label": "半透明黄单胞菌（Xanthomonas transluc"
+  },
+  {
+   "id": "Condition::温暖多雨、大风造成伤口、露水重的天气利发病；灌溉不当、田间郁闭、植株柔嫩时加重；种子带菌率高是发病基础。",
+   "type": "Condition",
+   "label": "温暖多雨、大风造成伤口、露水重的天气利发病；灌溉"
+  },
+  {
+   "id": "Part::叶片为主，可扩展至叶鞘和穗部",
+   "type": "Part",
+   "label": "叶片为主，可扩展至叶鞘和穗部"
+  },
+  {
+   "id": "Measure::选用无病种子并播前处理；合理密植防郁闭；平衡施肥；病田收获后清除病残体并轮作。",
+   "type": "Measure",
+   "label": "选用无病种子并播前处理；合理密植防郁闭；平衡施肥"
+  },
+  {
+   "id": "Chemical::啶虫脒",
+   "type": "Chemical",
+   "label": "啶虫脒",
+   "product": "5% 啶虫脒乳油"
+  },
+  {
+   "id": "Symptom::成虫、若虫群集穗部、旗叶和叶背刺吸汁液，分泌蜜露诱发煤污；穗期受害致籽粒秕瘦、千粒重下降；苗期危害可传播小麦黄矮病毒，造成矮化黄叶。是穗期最主要的蚜种。",
+   "type": "Symptom",
+   "label": "成虫、若虫群集穗部、旗叶和叶背刺吸汁液，分泌蜜露诱发煤污"
+  },
+  {
+   "id": "Pathogen::麦长管蚜（Sitobion avenae），同翅目蚜科，刺吸式口器，可传播黄矮病毒",
+   "type": "Pathogen",
+   "label": "麦长管蚜（Sitobion avenae），同翅目蚜科，"
+  },
+  {
+   "id": "Condition::气温 16-22℃、相对湿度 60%-75% 最适繁殖；干旱少雨、无大风的天气种群上升快；早播旺长麦田蚜量高。",
+   "type": "Condition",
+   "label": "气温 16-22℃、相对湿度 60%-75% 最"
+  },
+  {
+   "id": "Part::苗期害叶，穗期集中为害穗部和旗叶",
+   "type": "Part",
+   "label": "苗期害叶，穗期集中为害穗部和旗叶"
+  },
+  {
+   "id": "Stage::抽穗期—灌浆期（4 月下旬—5 月）为危害高峰",
+   "type": "Stage",
+   "label": "抽穗期—灌浆期（4 月下旬—5 月）为危害高峰"
+  },
+  {
+   "id": "Measure::保护利用瓢虫、草蛉、食蚜蝇、蚜茧蜂等天敌；适期播种避免旺长；黄矮病常发区播前用吡虫啉类种衣剂拌种兼防传毒蚜。",
+   "type": "Measure",
+   "label": "保护利用瓢虫、草蛉、食蚜蝇、蚜茧蜂等天敌；适期播"
+  },
+  {
+   "id": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "Reference",
+   "label": "全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业"
+  },
+  {
+   "id": "Symptom::体色深绿至墨绿、腹管基部常有红褐斑，群集中下部叶背和叶鞘刺吸；直接危害损失较小，但传播小麦黄矮病毒能力强，常致传毒危害远大于吸食危害。",
+   "type": "Symptom",
+   "label": "体色深绿至墨绿、腹管基部常有红褐斑，群集中下部叶背和叶鞘"
+  },
+  {
+   "id": "Pathogen::禾谷缢管蚜（Rhopalosiphum padi），同翅目蚜科，是黄矮病毒最主要传毒介体",
+   "type": "Pathogen",
+   "label": "禾谷缢管蚜（Rhopalosiphum padi），同翅"
+  },
+  {
+   "id": "Condition::喜凉，15-20℃繁殖快；早播麦田秋苗蚜量高、传毒风险大；冬前温暖年份越冬基数高。",
+   "type": "Condition",
+   "label": "喜凉，15-20℃繁殖快；早播麦田秋苗蚜量高、传"
+  },
+  {
+   "id": "Part::苗期至拔节期为害中下部叶片和叶鞘，喜荫蔽部位",
+   "type": "Part",
+   "label": "苗期至拔节期为害中下部叶片和叶鞘，喜荫蔽部位"
+  },
+  {
+   "id": "Stage::苗期—拔节期（秋苗期 10-11 月、返青期 3 月）",
+   "type": "Stage",
+   "label": "苗期—拔节期（秋苗期 10-11 月、返青期 3"
+  },
+  {
+   "id": "Measure::适期晚播压低秋苗蚜量；清除田边禾本科杂草减少中间寄主；保护天敌。",
+   "type": "Measure",
+   "label": "适期晚播压低秋苗蚜量；清除田边禾本科杂草减少中间"
+  },
+  {
+   "id": "Symptom::体淡黄绿色、腹管短，群集叶正面刺吸；唾液毒素致叶片出现黄色斑点和枯斑，严重时叶片发黄卷曲；也能传播黄矮病毒。与麦长管蚜'穗期上穗'、禾谷缢管蚜'深绿色喜下部'相区别。",
+   "type": "Symptom",
+   "label": "体淡黄绿色、腹管短，群集叶正面刺吸；唾液毒素致叶片出现黄"
+  },
+  {
+   "id": "Pathogen::麦二叉蚜（Schizaphis graminum），同翅目蚜科，刺吸并分泌致黄斑毒素",
+   "type": "Pathogen",
+   "label": "麦二叉蚜（Schizaphis graminum），同翅"
+  },
+  {
+   "id": "Condition::喜温暖干燥，20-24℃、少雨天气繁殖快；干旱年份和丘陵旱地麦田发生重。",
+   "type": "Condition",
+   "label": "喜温暖干燥，20-24℃、少雨天气繁殖快；干旱年"
+  },
+  {
+   "id": "Part::叶片正面和心叶，苗期至拔节期为主",
+   "type": "Part",
+   "label": "叶片正面和心叶，苗期至拔节期为主"
+  },
+  {
+   "id": "Stage::苗期—拔节期（3 月—4 月）",
+   "type": "Stage",
+   "label": "苗期—拔节期（3 月—4 月）"
+  },
+  {
+   "id": "Measure::保护瓢虫、草蛉等天敌；旱地麦田加强墒情管理；清除杂草寄主。",
+   "type": "Measure",
+   "label": "保护瓢虫、草蛉等天敌；旱地麦田加强墒情管理；清除"
+  },
+  {
+   "id": "Chemical::炔螨特",
+   "type": "Chemical",
+   "label": "炔螨特",
+   "product": "73% 炔螨特乳油"
+  },
+  {
+   "id": "Symptom::成螨、若螨群集叶正面刺吸，叶面出现黄白色细小斑点，严重时连片发黄、生长受阻；体小色红、足长，受惊爬行快，清晨和傍晚活动盛。干旱年份丘陵旱地常暴发。",
+   "type": "Symptom",
+   "label": "成螨、若螨群集叶正面刺吸，叶面出现黄白色细小斑点，严重时"
+  },
+  {
+   "id": "Pathogen::麦长腿蜘蛛（Petrobia latens），蛛形纲叶爪螨科，成螨体红褐色、足细长",
+   "type": "Pathogen",
+   "label": "麦长腿蜘蛛（Petrobia latens），蛛形纲叶爪"
+  },
+  {
+   "id": "Condition::喜干旱：气温 8-15℃、相对湿度低于 60% 繁殖快；丘陵旱地、壤沙土、墒情差的麦田发生重；连阴雨则种群受抑。",
+   "type": "Condition",
+   "label": "喜干旱：气温 8-15℃、相对湿度低于 60% "
+  },
+  {
+   "id": "Part::叶片正面刺吸，多在田块高处和干旱处",
+   "type": "Part",
+   "label": "叶片正面刺吸，多在田块高处和干旱处"
+  },
+  {
+   "id": "Stage::返青期—拔节期（3 月—4 月）",
+   "type": "Stage",
+   "label": "返青期—拔节期（3 月—4 月）"
+  },
+  {
+   "id": "Measure::轮作倒茬；秋深耕灭卵；旱地麦田耙耱保墒；灌溉田及时浇水抑螨。",
+   "type": "Measure",
+   "label": "轮作倒茬；秋深耕灭卵；旱地麦田耙耱保墒；灌溉田及"
+  },
+  {
+   "id": "Symptom::成螨体圆、深红褐色，群集叶背刺吸，叶面出现黄白色斑点，严重时叶片枯黄；与麦长腿蜘蛛'体椭圆足长、喜干旱高地'相反，麦圆蜘蛛喜低洼水肥地。清晨傍晚和阴天活动，中午潜伏。",
+   "type": "Symptom",
+   "label": "成螨体圆、深红褐色，群集叶背刺吸，叶面出现黄白色斑点，严"
+  },
+  {
+   "id": "Pathogen::麦圆蜘蛛（Penthaleus major），蛛形纲叶爪螨科，体近圆形、深红褐色",
+   "type": "Pathogen",
+   "label": "麦圆蜘蛛（Penthaleus major），蛛形纲叶爪"
+  },
+  {
+   "id": "Condition::喜阴凉湿润：8-15℃、湿度大水浇地、低洼黏土地、群体郁闭田发生重；干旱年份反而轻。",
+   "type": "Condition",
+   "label": "喜阴凉湿润：8-15℃、湿度大水浇地、低洼黏土地"
+  },
+  {
+   "id": "Part::叶片刺吸，多在低洼湿润麦田",
+   "type": "Part",
+   "label": "叶片刺吸，多在低洼湿润麦田"
+  },
+  {
+   "id": "Measure::轮作倒茬；深耕灭卵；低洼地清沟排渍；合理密植防郁闭。",
+   "type": "Measure",
+   "label": "轮作倒茬；深耕灭卵；低洼地清沟排渍；合理密植防郁"
+  },
+  {
+   "id": "Chemical::毒死蜱",
+   "type": "Chemical",
+   "label": "毒死蜱",
+   "product": "3% 毒死蜱颗粒剂"
+  },
+  {
+   "id": "Symptom::幼虫在颖壳内吸食浆液，被害籽粒秕瘦、千粒重下降，严重时籽粒只剩空壳；剥开颖壳可见橘红色小幼虫（约 2-2.5 毫米）。地上部症状隐蔽，常到收获才发现减产。",
+   "type": "Symptom",
+   "label": "幼虫在颖壳内吸食浆液，被害籽粒秕瘦、千粒重下降，严重时籽"
+  },
+  {
+   "id": "Pathogen::麦红吸浆虫（Sitodiplosis mosellana），双翅目瘿蚊科，幼虫在颖壳内吸食灌浆籽粒",
+   "type": "Pathogen",
+   "label": "麦红吸浆虫（Sitodiplosis mosellana"
+  },
+  {
+   "id": "Condition::土壤湿度大、扬花期遇小雨或高湿年份成虫出土盛；连作麦田、上年度重发田虫口基数高；颖壳紧、芒长的品种受害相对轻。",
+   "type": "Condition",
+   "label": "土壤湿度大、扬花期遇小雨或高湿年份成虫出土盛；连"
+  },
+  {
+   "id": "Part::穗部：幼虫潜伏颖壳内吸食正在灌浆的麦粒",
+   "type": "Part",
+   "label": "穗部：幼虫潜伏颖壳内吸食正在灌浆的麦粒"
+  },
+  {
+   "id": "Stage::抽穗扬花期成虫产卵，灌浆期幼虫危害（4 月下旬—5 月）",
+   "type": "Stage",
+   "label": "抽穗扬花期成虫产卵，灌浆期幼虫危害（4 月下旬—"
+  },
+  {
+   "id": "Measure::选用颖壳紧密、穗型紧凑的抗虫品种；轮作倒茬；深耕翻埋圆茧；重发区连片统防统治。",
+   "type": "Measure",
+   "label": "选用颖壳紧密、穗型紧凑的抗虫品种；轮作倒茬；深耕"
+  },
+  {
+   "id": "Symptom::危害状与麦红吸浆虫相同：籽粒秕瘦、空壳、千粒重下降；剥开颖壳见鲜黄色幼虫（红吸浆虫为橘红色），是其最主要鉴别特征；发生期比红吸浆虫略早。",
+   "type": "Symptom",
+   "label": "危害状与麦红吸浆虫相同：籽粒秕瘦、空壳、千粒重下降；剥开"
+  },
+  {
+   "id": "Pathogen::麦黄吸浆虫（Contarinia tritici），双翅目瘿蚊科，幼虫鲜黄色，习性同红吸浆虫",
+   "type": "Pathogen",
+   "label": "麦黄吸浆虫（Contarinia tritici），双翅"
+  },
+  {
+   "id": "Condition::低温多雨、土壤湿润年份发生重；沿江、沿河和灌区麦田多于旱地；连作重发田基数高。",
+   "type": "Condition",
+   "label": "低温多雨、土壤湿润年份发生重；沿江、沿河和灌区麦"
+  },
+  {
+   "id": "Part::穗部：幼虫在颖壳内吸食灌浆籽粒",
+   "type": "Part",
+   "label": "穗部：幼虫在颖壳内吸食灌浆籽粒"
+  },
+  {
+   "id": "Stage::抽穗期—扬花灌浆期（4 月下旬—5 月）",
+   "type": "Stage",
+   "label": "抽穗期—扬花灌浆期（4 月下旬—5 月）"
+  },
+  {
+   "id": "Measure::选用抗虫品种；轮作倒茬；深耕灭茧；重发区统防统治。",
+   "type": "Measure",
+   "label": "选用抗虫品种；轮作倒茬；深耕灭茧；重发区统防统治"
+  },
+  {
+   "id": "Symptom::幼虫蛀入心叶和幼茎取食，被害心叶枯黄卷曲形成'枯心'，拔节后幼穗被蛀形成'白穗'；茎秆被害处易折断；剥开可见乳白色小蛆。春麦区和北方冬麦区发生多。",
+   "type": "Symptom",
+   "label": "幼虫蛀入心叶和幼茎取食，被害心叶枯黄卷曲形成'枯心'，拔"
+  },
+  {
+   "id": "Pathogen::麦秆蝇（Meromyza saltatrix），双翅目秆蝇科，幼虫钻入茎秆取食",
+   "type": "Pathogen",
+   "label": "麦秆蝇（Meromyza saltatrix），双翅目秆"
+  },
+  {
+   "id": "Condition::适期晚播避过成虫产卵盛期受害轻；早播旺苗、茎秆细弱的品种受害重；凉爽多雨年份发生重。",
+   "type": "Condition",
+   "label": "适期晚播避过成虫产卵盛期受害轻；早播旺苗、茎秆细"
+  },
+  {
+   "id": "Part::心叶、幼穗和茎秆，幼虫钻蛀为害",
+   "type": "Part",
+   "label": "心叶、幼穗和茎秆，幼虫钻蛀为害"
+  },
+  {
+   "id": "Stage::苗期—拔节期（春麦区 5-6 月、冬麦区 4 月）",
+   "type": "Stage",
+   "label": "苗期—拔节期（春麦区 5-6 月、冬麦区 4 月"
+  },
+  {
+   "id": "Measure::适期播种避过产卵高峰；选用茎秆粗壮、叶鞘紧的品种；清除田间枯心苗；轮作。",
+   "type": "Measure",
+   "label": "适期播种避过产卵高峰；选用茎秆粗壮、叶鞘紧的品种"
+  },
+  {
+   "id": "Symptom::低龄幼虫取食叶肉成小孔或缺刻，3 龄后昼伏土中、夜出将幼苗近地面茎基部咬断，造成缺苗断垄，断口整齐；清晨可在断苗附近表土下找到灰褐色幼虫（受惊蜷缩成'C'形）。与蛴螬'咬食根部、断口不齐'、金针虫'钻蛀孔洞'不同。",
+   "type": "Symptom",
+   "label": "低龄幼虫取食叶肉成小孔或缺刻，3 龄后昼伏土中、夜出将幼"
+  },
+  {
+   "id": "Pathogen::小地老虎（Agrotis ypsilon），鳞翅目夜蛾科，幼虫昼伏夜出咬断幼苗",
+   "type": "Pathogen",
+   "label": "小地老虎（Agrotis ypsilon），鳞翅目夜蛾科"
+  },
+  {
+   "id": "Condition::前茬杂草多、地势低洼潮湿、耕作粗放的地块发生重；春季温暖湿润利于成虫产卵和幼虫成活。",
+   "type": "Condition",
+   "label": "前茬杂草多、地势低洼潮湿、耕作粗放的地块发生重；"
+  },
+  {
+   "id": "Part::幼苗茎基部，近地面处咬断",
+   "type": "Part",
+   "label": "幼苗茎基部，近地面处咬断"
+  },
+  {
+   "id": "Stage::苗期（春播区 4-5 月、秋播后 10-11 月）",
+   "type": "Stage",
+   "label": "苗期（春播区 4-5 月、秋播后 10-11 月"
+  },
+  {
+   "id": "Measure::播前清除田间及地边杂草，减少产卵场所；深耕晒土；秋翻地冻杀越冬蛹；堆草诱集成虫后集中处理。",
+   "type": "Measure",
+   "label": "播前清除田间及地边杂草，减少产卵场所；深耕晒土；"
+  },
+  {
+   "id": "Symptom::幼虫蛀食发芽种子和幼芽，致烂种、缺苗；幼苗被害后生长衰弱、黄叶，易从土中拔起，基部可见蛀孔和白色小蛆。播种后遇低温烂种多的地块常伴生。",
+   "type": "Symptom",
+   "label": "幼虫蛀食发芽种子和幼芽，致烂种、缺苗；幼苗被害后生长衰弱"
+  },
+  {
+   "id": "Pathogen::麦种蝇（Delia platura），双翅目花蝇科，幼虫蛀食萌动种子和幼芽",
+   "type": "Pathogen",
+   "label": "麦种蝇（Delia platura），双翅目花蝇科，幼虫"
+  },
+  {
+   "id": "Condition::播种过深、地温低、出苗慢的年份受害重；施用未腐熟有机肥（生粪）的地块招引成虫产卵，发生明显加重。",
+   "type": "Condition",
+   "label": "播种过深、地温低、出苗慢的年份受害重；施用未腐熟"
+  },
+  {
+   "id": "Part::种子、幼芽和幼苗基部，土中蛀食",
+   "type": "Part",
+   "label": "种子、幼芽和幼苗基部，土中蛀食"
+  },
+  {
+   "id": "Stage::播种期—苗期（10-11 月）",
+   "type": "Stage",
+   "label": "播种期—苗期（10-11 月）"
+  },
+  {
+   "id": "Measure::施用充分腐熟的有机肥；适期播种、播种深度适宜促早出苗；精细整地。",
+   "type": "Measure",
+   "label": "施用充分腐熟的有机肥；适期播种、播种深度适宜促早"
+  },
+  {
+   "id": "Chemical::磷化铝片剂",
+   "type": "Chemical",
+   "label": "磷化铝片剂",
+   "product": "56% 磷化铝片剂"
+  },
+  {
+   "id": "Chemical::马拉硫磷",
+   "type": "Chemical",
+   "label": "马拉硫磷",
+   "product": "50% 马拉硫磷乳油"
+  },
+  {
+   "id": "Symptom::幼虫在麦粒内蛀食，被害粒表面留针头大小羽化孔，成虫羽化后麦粒成空壳、仅余种皮；储藏期粮堆表层可见灰黄色小飞蛾。与玉米象'成虫钻蛀、留蛀孔和粪屑'不同，麦蛾羽化孔圆而整齐。",
+   "type": "Symptom",
+   "label": "幼虫在麦粒内蛀食，被害粒表面留针头大小羽化孔，成虫羽化后"
+  },
+  {
+   "id": "Pathogen::麦蛾（Sitotroga cerealella），鳞翅目麦蛾科，储粮重要害虫，也可田间穗上产卵",
+   "type": "Pathogen",
+   "label": "麦蛾（Sitotroga cerealella），鳞翅目"
+  },
+  {
+   "id": "Condition::粮温 20-30℃、籽粒含水率高于 13% 时繁殖快；晾晒不干的麦粒、仓房密闭差、防虫线缺失的储粮受害重。",
+   "type": "Condition",
+   "label": "粮温 20-30℃、籽粒含水率高于 13% 时繁"
+  },
+  {
+   "id": "Part::储藏期麦粒，幼虫蛀食籽粒内部",
+   "type": "Part",
+   "label": "储藏期麦粒，幼虫蛀食籽粒内部"
+  },
+  {
+   "id": "Stage::储藏期周年为害，夏秋季繁殖最快；田间乳熟期即可产卵",
+   "type": "Stage",
+   "label": "储藏期周年为害，夏秋季繁殖最快；田间乳熟期即可产"
+  },
+  {
+   "id": "Measure::收后及时晒干扬净；热入仓密闭；仓房通风防湿；定期检查粮温粮情；防虫粮袋（惰性粉/硅藻土）处理。",
+   "type": "Measure",
+   "label": "收后及时晒干扬净；热入仓密闭；仓房通风防湿；定期"
+  },
+  {
+   "id": "Symptom::成虫具明显喙（象鼻），在麦粒上咬孔产卵，幼虫在粒内蛀食，被害粒留蛀孔、成空壳并混有粪屑；粮堆发热、结露、霉变常由象甲危害诱发。与麦蛾'羽化孔圆整、无粪屑'相区别。",
+   "type": "Symptom",
+   "label": "成虫具明显喙（象鼻），在麦粒上咬孔产卵，幼虫在粒内蛀食，"
+  },
+  {
+   "id": "Pathogen::玉米象（Sitophilus zeamais），鞘翅目象甲科，储粮头号蛀食性害虫",
+   "type": "Pathogen",
+   "label": "玉米象（Sitophilus zeamais），鞘翅目象"
+  },
+  {
+   "id": "Condition::粮温 25-30℃、相对湿度 70% 以上繁殖最快；含水率高、杂质多、仓房渗漏的储粮受害重。",
+   "type": "Condition",
+   "label": "粮温 25-30℃、相对湿度 70% 以上繁殖最"
+  },
+  {
+   "id": "Part::储藏期麦粒，成虫和幼虫均蛀食籽粒",
+   "type": "Part",
+   "label": "储藏期麦粒，成虫和幼虫均蛀食籽粒"
+  },
+  {
+   "id": "Stage::储藏期周年为害，夏秋季为繁殖高峰",
+   "type": "Stage",
+   "label": "储藏期周年为害，夏秋季为繁殖高峰"
+  },
+  {
+   "id": "Measure::粮食'干燥、低温、密闭'三原则；仓房防潮防漏；新旧粮分开存放；定期检查。",
+   "type": "Measure",
+   "label": "粮食'干燥、低温、密闭'三原则；仓房防潮防漏；新"
+  },
+  {
+   "id": "Symptom::成虫和幼虫均蛀食粮粒，被害粒成不规则空壳，粮堆中混有大量粉末状蛀屑；耐干耐热，夏秋季高温粮堆危害重，可致粮温升高、品质下降。",
+   "type": "Symptom",
+   "label": "成虫和幼虫均蛀食粮粒，被害粒成不规则空壳，粮堆中混有大量"
+  },
+  {
+   "id": "Pathogen::谷蠹（Rhyzopertha dominica），鞘翅目长蠹科，钻蛀性储粮害虫，耐热性强",
+   "type": "Pathogen",
+   "label": "谷蠹（Rhyzopertha dominica），鞘翅目"
+  },
+  {
+   "id": "Condition::粮温 30-34℃ 仍能正常发育，是主要储粮害虫中最耐热的种类之一；含水率 12% 以上的储粮受害重。",
+   "type": "Condition",
+   "label": "粮温 30-34℃ 仍能正常发育，是主要储粮害虫"
+  },
+  {
+   "id": "Part::储藏期麦粒，蛀食籽粒成空壳并产生大量粉末",
+   "type": "Part",
+   "label": "储藏期麦粒，蛀食籽粒成空壳并产生大量粉末"
+  },
+  {
+   "id": "Stage::储藏期周年为害，高温季节为高峰",
+   "type": "Stage",
+   "label": "储藏期周年为害，高温季节为高峰"
+  },
+  {
+   "id": "Measure::干燥低温密闭储藏；仓房防潮；定期查粮温；新粮陈粮分开。",
+   "type": "Measure",
+   "label": "干燥低温密闭储藏；仓房防潮；定期查粮温；新粮陈粮"
+  },
+  {
+   "id": "Symptom::成虫和幼虫沿叶脉纵向取食叶肉，留下白色透明条状食痕，严重时叶片呈白条枯斑；幼虫黄绿色、体背常背负墨绿色粪便（'负泥'），极易辨认。北方麦区局部发生。",
+   "type": "Symptom",
+   "label": "成虫和幼虫沿叶脉纵向取食叶肉，留下白色透明条状食痕，严重"
+  },
+  {
+   "id": "Pathogen::小麦负泥虫（Oulema melanopus），鞘翅目负泥虫科，幼虫背负粪便取食叶肉",
+   "type": "Pathogen",
+   "label": "小麦负泥虫（Oulema melanopus），鞘翅目负"
+  },
+  {
+   "id": "Condition::阴凉湿润、靠近林带和沟渠的麦田发生多；连作和早播田虫口高。",
+   "type": "Condition",
+   "label": "阴凉湿润、靠近林带和沟渠的麦田发生多；连作和早播"
+  },
+  {
+   "id": "Part::叶片，幼虫和成虫均取食叶肉",
+   "type": "Part",
+   "label": "叶片，幼虫和成虫均取食叶肉"
+  },
+  {
+   "id": "Stage::拔节期—抽穗期（4 月—5 月）",
+   "type": "Stage",
+   "label": "拔节期—抽穗期（4 月—5 月）"
+  },
+  {
+   "id": "Measure::轮作倒茬；清除田边禾本科杂草；深耕灭蛹。",
+   "type": "Measure",
+   "label": "轮作倒茬；清除田边禾本科杂草；深耕灭蛹。"
+  }
+ ],
+ "edges": [
+  {
+   "from": "Disease::白粉病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "60-80 克/亩",
+   "kind": "治疗+保护",
+   "product": "15% 三唑酮可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 嘧菌酯悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Chemical::醚菌·啶酰菌胺",
+   "type": "treated_by",
+   "dose": "25-35 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "30% 醚菌·啶酰菌胺悬浮剂",
+   "order": 3
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Symptom::叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期霉层变灰褐色并散生黑色小点（闭囊壳）。病叶光合能力下降、提早枯黄，千粒重降低。典型特征是'正面白、背面绿'，与锈病的'正反面都有粉'不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Pathogen::布氏白粉菌（Blumeria graminis f. sp. tritici），专性寄生真菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Condition::气温 12-25℃、相对湿度 50% 以上；偏施氮肥、群体过大、通风透光差、田间郁闭湿度大的麦田发病重。密植高肥是主要诱因。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Part::叶片、叶鞘、茎秆，严重时危害穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Stage::拔节期—抽穗期（4 月至 5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Measure::选用抗病品种；合理密植、控制氮肥、增施磷钾肥；及时清沟排渍降湿；收获后清除病残体减少菌源。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Variety::郑州 831",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Variety::豫麦 9",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Variety::15",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Variety::16",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Disease::锈病",
+   "type": "confused_with",
+   "label": "条锈病"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Disease::锈病",
+   "type": "confused_with",
+   "label": "叶锈病"
+  },
+  {
+   "from": "Disease::白粉病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Chemical::氰烯菌酯",
+   "type": "treated_by",
+   "dose": "100-150 毫升/亩",
+   "kind": "强降毒素",
+   "product": "25% 氰烯菌酯悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "15-20 毫升/亩",
+   "kind": "兼降毒素",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Chemical::氟唑菌酰羟胺",
+   "type": "treated_by",
+   "dose": "50-65 毫升/亩",
+   "kind": "降毒+治疗",
+   "product": "200 克/升氟唑菌酰羟胺悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Chemical::多菌灵",
+   "type": "treated_by",
+   "dose": "100-120 克/亩",
+   "kind": "经典保护",
+   "product": "50% 多菌灵可湿性粉剂",
+   "order": 3
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Symptom::先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时在颖壳基部和小穗轴上产生粉红色或橙红色霉层；后期籽粒皱缩干瘪、灰白带红，并产生 DON（呕吐毒素）等真菌毒素。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Pathogen::禾谷镰刀菌（Fusarium graminearum）等多种镰刀菌复合侵染，并产生 DON 等真菌毒素",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Condition::抽穗扬花期连续阴雨、气温 15-30℃（最适 24-25℃）、相对湿度 85% 以上持续 3 天以上即大流行；地势低洼、秸秆还田量大、稻茬麦田风险高。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Part::穗部，也可危害茎基部和籽粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Stage::抽穗扬花期（防治唯一关键窗口）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Measure::选用抗病品种；深翻灭茬减少菌源；适期早播使扬花期避开连阴雨；及时清沟排水。病麦籽粒毒素超标不可作食用或饲用。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Disease::小麦颖枯病",
+   "type": "confused_with",
+   "label": "颖枯病"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "小麦茎基腐病"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Disease::小麦黑颖病",
+   "type": "confused_with",
+   "label": "黑颖病"
+  },
+  {
+   "from": "Disease::赤霉病",
+   "to": "Reference::全国农业技术推广服务中心《小麦赤霉病防控技术方案》；中国农药信息网(icama.org.cn)登记信息；GB 2761 食品中真菌毒素限量；NY/T 小麦防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Chemical::苯醚甲环唑",
+   "type": "treated_by",
+   "dose": "30-40 克/亩",
+   "kind": "内吸保护",
+   "product": "10% 苯醚甲环唑水分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Chemical::丙环唑",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "治疗+铲除",
+   "product": "25% 丙环唑乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 吡唑醚菌酯乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Symptom::下部叶片先出现淡黄色小斑，逐渐扩展为褐色椭圆形或长条形病斑，边缘清晰，病斑中央灰白色并散生细小黑点（分生孢子器）；严重时整叶枯死。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Pathogen::小麦壳针孢菌（Zymoseptoria tritici）",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Condition::气温 15-25℃、相对湿度 70% 以上；连作、密植、免耕秸秆还田量大、氮肥偏高田块发病重，靠雨水飞溅传播。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Part::叶片、叶鞘，自下而上发展",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Stage::拔节期—灌浆期（4-5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Measure::轮作倒茬 2-3 年；清除病残体、深翻还田；选用耐病品种；控氮增钾，改善群体通风透光。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Disease::白粉病",
+   "type": "confused_with",
+   "label": "白粉病后期"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Disease::锈病",
+   "type": "confused_with",
+   "label": "叶锈病"
+  },
+  {
+   "from": "Disease::壳针孢叶枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)；NY/T 小麦防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Chemical::井冈霉素水剂",
+   "type": "treated_by",
+   "dose": "200-300 毫升/亩",
+   "kind": "专化治疗",
+   "product": "5% 井冈霉素水剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Chemical::噻呋酰胺",
+   "type": "treated_by",
+   "dose": "15-20 毫升/亩",
+   "kind": "持效保护",
+   "product": "24% 噻呋酰胺悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Chemical::苯甲·丙环唑",
+   "type": "treated_by",
+   "dose": "15-20 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "30% 苯甲·丙环唑乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Symptom::苗期至拔节期在叶鞘上产生黄褐色椭圆形或梭形病斑，边缘暗褐色、中央灰白，病斑常相互连成'云纹状'花斑；后期茎秆基腐，植株枯死或形成枯白穗（不倒而枯）。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Pathogen::禾谷丝核菌（Rhizoctonia cerealis）等丝核菌，土传为主",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Condition::早播、高密度、高肥水、田间郁闭湿度大的麦田重发；菌源来自土壤和病残体，靠流水和接触传播。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Part::叶鞘、茎秆基部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Stage::返青期—拔节期（2-4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Measure::选用耐病品种；适当迟播、控旺长；增施钾肥增强茎秆；及时排水降湿；药剂拌种压低菌源。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::纹枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国农药信息网(icama.org.cn)；《农业植物病理学》(高等农业院校教材)；NY/T 小麦防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "内吸广谱",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Chemical::噻虫嗪",
+   "type": "treated_by",
+   "dose": "4-6 克/亩",
+   "kind": "内吸长效",
+   "product": "25% 噻虫嗪水分散粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Chemical::吡蚜酮",
+   "type": "treated_by",
+   "dose": "10-15 克/亩",
+   "kind": "专化低毒",
+   "product": "50% 吡蚜酮可湿性粉剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Symptom::聚集在叶片、茎秆和穗部刺吸汁液，导致叶片发黄、植株矮小、穗粒数减少、千粒重下降；同时排泄蜜露诱发煤污病，并传播小麦黄矮病毒（BYDV）。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Pathogen::禾谷缢管蚜、麦长管蚜、麦二叉蚜等刺吸式害虫",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Condition::温暖干燥、群体郁闭、偏施氮肥田块发生重；天敌（瓢虫、草蛉、食蚜蝇）受农药杀伤后易暴发。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Part::叶片、叶鞘、穗部（刺吸汁液并传毒）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Stage::拔节—灌浆期（4-5 月），穗期危害最重",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Measure::保护利用天敌（瓢虫、草蛉）；黄板诱杀辅助；合理肥水减少旺长；种子包衣（吡虫啉/噻虫嗪）压低苗期基数。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Variety::营造不利于蚜虫取食的条件",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Variety::冬",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Disease::麦蜘蛛",
+   "type": "confused_with",
+   "label": "麦蜘蛛"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "蓟马"
+  },
+  {
+   "from": "Disease::蚜虫",
+   "to": "Reference::全国农业技术推广服务中心《小麦蚜虫等虫害防控技术方案》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 150-200 毫升/100 千克种子",
+   "kind": "种传防控",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Chemical::戊唑醇悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 100-150 毫升/100 千克种子",
+   "kind": "内吸保护",
+   "product": "6% 戊唑醇悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Symptom::苗期芽腐、根腐致死苗；成株期茎基部变褐、根系发黄腐烂，地上部叶片黄枯；穗部染病出现'黑胚'，籽粒皱缩变色。病株易早衰、遇旱易青枯。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Pathogen::平脐蠕孢（Bipolaris sorokiniana）等多种真菌复合侵染，土传与种传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Condition::连作、土壤板结、排水不良、低温高湿、种子带菌田块重发；干旱与连阴雨交替加重病情。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Part::根、茎基部、叶、穗（全生育期均可危害）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Stage::苗期与成株期（返青后加重）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Measure::与禾本科作物轮作；深翻减少菌源；选用耐病品种；种子包衣；合理排灌、增施磷钾肥壮根。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Disease::纹枯病",
+   "type": "confused_with",
+   "label": "纹枯病"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::冠腐和根腐",
+   "to": "Reference::全国农业技术推广服务中心《小麦土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Chemical::硅噻菌胺",
+   "type": "treated_by",
+   "dose": "拌种 200-300 毫升/100 千克种子",
+   "kind": "专化防控",
+   "product": "12.5% 硅噻菌胺悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 150-200 毫升/100 千克种子",
+   "kind": "种传防控",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Symptom::苗期不明显；成株期茎基部变黑、根变黑腐烂，植株矮缩、早枯形成'白穗'，白穗直立不倒；拔起病株可见根变黑、茎基有黑色膏药状菌膜，潮湿时有黑色菌丝。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Pathogen::禾顶囊壳菌（Gaeumannomyces graminis var. tritici），严格土传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Condition::连作麦田、土壤偏碱、缺肥瘠薄地发病重；一旦传入很难根除，呈点片或条带状扩散。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Part::根、茎基部（系统性根腐）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Stage::抽穗—灌浆期显症（'白穗'期最明显）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Measure::与非寄主作物实行 3 年以上轮作是最有效手段；增施有机肥与磷钾肥壮根；药剂拌种；严禁病土调运。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Disease::纹枯病",
+   "type": "confused_with",
+   "label": "纹枯病"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::全蚀病",
+   "to": "Reference::全国农业技术推广服务中心《小麦全蚀病等土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Chemical::戊唑醇湿拌种剂",
+   "type": "treated_by",
+   "dose": "拌种 100-150 克/100 千克种子",
+   "kind": "种传防控",
+   "product": "2% 戊唑醇湿拌种剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 150-200 毫升/100 千克种子",
+   "kind": "广谱种衣",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Symptom::抽穗后病穗比健穗稍早抽出，小穗全部被破坏，充满黑褐色冬孢子粉（有腥臭味），随风散尽后只剩穗轴；与腥黑穗不同，散黑穗孢子散落后不残留瘤状结构。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Pathogen::小麦散黑粉菌（Ustilago tritici），花器侵染、种传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Condition::花期遇雨、湿度大利于孢子萌发侵染花器；种子带菌是主要初侵染源；多年连作、自留种田块重发。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Part::穗部（整个麦穗变黑粉）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Stage::抽穗期显症",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Measure::建立无病留种田；统一供种并包衣；轮作倒茬；及时拔除病穗并带出田外。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Disease::小麦腥黑穗病",
+   "type": "confused_with",
+   "label": "小麦腥黑穗病"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病黑胚"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Reference::全国农业技术推广服务中心《小麦种传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Chemical::阿维菌素",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "低毒高效",
+   "product": "1.8% 阿维菌素乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Chemical::哒螨灵",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "专化杀螨",
+   "product": "15% 哒螨灵乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Symptom::在叶片正面刺吸，形成白色褪绿斑点，受害叶呈灰白色、生长不良；严重时整叶干枯，远看似火烧（'火垄'）。多集中田垄一行行发黄。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Pathogen::麦蜘蛛为小麦螨类害虫统称（官方通名），含两个正式种：麦圆蜘蛛（麦圆叶爪螨，Penthaleus major）与麦长腿蜘蛛（麦岩螨，Petrobia latens），蛛形纲、叶螨总科",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Condition::干旱少雨、温暖、杂草多的麦田重发；麦圆蜘蛛喜阴凉潮湿，麦长腿蜘蛛喜干燥温暖。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Part::叶片（刺吸汁液）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Stage::苗期至返青期（秋末与早春，3-4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Measure::清除田边杂草减少越夏虫源；适时镇压、浇水增湿抑制；保护捕食性天敌；合理轮作。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::麦蜘蛛",
+   "to": "Reference::全国农业技术推广服务中心《小麦红蜘蛛（麦蜘蛛）防控技术意见》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Chemical::咯菌·嘧菌酯悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 200-300 毫升/100 千克种子",
+   "kind": "种传防控",
+   "product": "27% 咯菌·嘧菌酯悬浮种衣剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Chemical::氰烯菌酯",
+   "type": "treated_by",
+   "dose": "100-150 毫升/亩",
+   "kind": "喷淋茎基",
+   "product": "25% 氰烯菌酯悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Symptom::苗期根腐死苗；成株期茎基部 1-2 节变褐腐烂，叶鞘内有褐色霉层，植株提前枯死形成'白穗'；剖开茎基可见褐变，与全蚀病区别在于无黑色膏药状菌膜。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Pathogen::假禾谷镰刀菌（Fusarium pseudograminearum）等多种镰刀菌，土传与种传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Condition::连作、秸秆还田量大、早播、偏施氮肥、土壤干旱与暖冬利于发生；黄淮流域近年上升快。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Part::茎基部、根",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Stage::苗期与抽穗—灌浆期（白穗期显症）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Measure::与玉米、大豆等非寄主轮作；深翻灭茬；增施磷钾肥；适期晚播避开暖冬旺长；种子包衣。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Disease::纹枯病",
+   "type": "confused_with",
+   "label": "纹枯病"
+  },
+  {
+   "from": "Disease::茎基腐病",
+   "to": "Reference::全国农业技术推广服务中心《小麦茎基腐病等土传病害防控技术意见》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Symptom::叶片、茎秆和穗部色泽正常，无粉状物、锈斑、褐斑或霉层，植株生长整齐健壮，分蘖适中、叶色绿而不旺。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Pathogen::无",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Condition::—",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Part::—",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Stage::—",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Measure::坚持'预防为主、综合防治'，每 5-7 天巡田一次，结合气象预警在发病窗口到来前做好保护性施药与健身栽培。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::健康",
+   "to": "Reference::全国农业技术推广服务中心《小麦“一喷三防”技术指导意见》；农业行业标准 NY/T 小麦栽培与防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "80—100 克/亩",
+   "kind": "封锁+治疗",
+   "product": "15% 三唑酮可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "15—20 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "保护持效",
+   "product": "25% 吡唑醚菌酯悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Symptom::共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Pathogen::小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）、禾柄锈菌（秆锈），均为空气传播的活体营养真菌，靠夏孢子反复再侵染、远距离气流扩散。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Condition::喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈 18—25℃，相对湿度高或结露利于流行。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Part::主要危害叶片，亦侵染叶鞘、茎秆与穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Stage::返青期—灌浆期（3—5 月），因种类与区域而异",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Measure::选用抗（耐）锈病品种；适期播种避免冬前旺长；清除转主寄主（小檗等）；药剂拌种压低初始菌源。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Variety::（抗病品种须合理布局",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Variety::定期轮换",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Variety::长武 131",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Variety::陕 229",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Disease::白粉病",
+   "type": "confused_with",
+   "label": "白粉病"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Reference::全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Chemical::苯醚甲环唑",
+   "type": "treated_by",
+   "dose": "30—40 克/亩",
+   "kind": "内吸保护",
+   "product": "10% 苯醚甲环唑水分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Chemical::丙环唑",
+   "type": "treated_by",
+   "dose": "30—40 毫升/亩",
+   "kind": "治疗+铲除",
+   "product": "25% 丙环唑乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 吡唑醚菌酯乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Symptom::叶片出现椭圆形或梭形褐色病斑，边缘常具黄晕、中央灰白或浅褐，严重时病斑愈合成片致叶枯；与叶枯病相似但叶斑多具明显褐色边缘。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Pathogen::多由德氏霉（Drechslera tritici-repentis 等）及链格孢属真菌引起，分生孢子借风雨飞溅传播。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Condition::温暖多湿、连作、密植、偏施氮肥、秸秆还田量大田块发病重，靠雨水飞溅传播。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Part::叶片、叶鞘",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Stage::拔节—灌浆期（4—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Measure::轮作倒茬 2—3 年；清除病残体深翻；选用耐病品种；控氮增钾，改善群体通风透光。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Variety::（黄斑叶枯病",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Variety::小麦德氏霉）选用抗",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Variety::耐病品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Variety::可驱避地下害虫",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Disease::白粉病",
+   "type": "confused_with",
+   "label": "白粉病"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害绿色防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦病害》(农业出版社)；NY/T 小麦防治技术规程",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Chemical::阿维菌素",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "低毒高效",
+   "product": "1.8% 阿维菌素乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Chemical::灭蝇胺可溶粉剂",
+   "type": "treated_by",
+   "dose": "20—30 克/亩",
+   "kind": "专化杀蝇",
+   "product": "50% 灭蝇胺可溶粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Symptom::幼虫在叶片表皮间潜食，形成弯曲的白色或灰白色虫道（虫斑），严重时整叶发白、枯死，影响光合；成虫小型，产卵于叶表。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Pathogen::小麦潜叶蝇等双翅目潜蝇科害虫，幼虫潜食叶肉形成虫道。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Condition::早播、杂草多、温暖湿润田块发生重；与播期和品种相关。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Part::叶片（幼虫在叶内潜食）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Stage::苗期至返青期（秋末与早春），穗期偶发",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Measure::清除田边杂草减少虫源；适期播种；轮作；保护寄生蜂等天敌。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Disease::麦蜘蛛",
+   "type": "confused_with",
+   "label": "麦蜘蛛"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Disease::白粉病",
+   "type": "confused_with",
+   "label": "白粉病"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "叶枯病"
+  },
+  {
+   "from": "Disease::潜蝇侵蚀",
+   "to": "Reference::全国农业技术推广服务中心《小麦虫害防控技术方案》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "保护增益",
+   "product": "25% 吡唑醚菌酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "250 克/升嘧菌酯悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Chemical::丙环唑",
+   "type": "treated_by",
+   "dose": "30—40 毫升/亩",
+   "kind": "治疗+铲除",
+   "product": "25% 丙环唑乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Symptom::穗部最典型：小穗或穗颈出现暗褐色水渍状病斑，迅速扩展致整穗枯死呈白穗，病部可见灰绿色霉层；叶片上形成梭形褐色病斑，中央灰白、边缘褐。暴发时造成严重穗腐与白穗。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Pathogen::稻瘟病菌小麦变种（Magnaporthe oryzae pathotype Triticum），气传真菌，与水稻稻瘟同源。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Condition::高温高湿（25—30℃、相对湿度>90%）、抽穗期连续阴雨、偏施氮肥、密植郁闭田块极易流行；为重大新发威胁。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Part::穗部、穗颈、小穗，也可侵染叶片和叶鞘",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Stage::抽穗扬花期（关键窗口），暖湿年份重发",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Measure::选用抗病品种；适期播种使抽穗避开高温高湿；平衡施肥控旺长；清除病残体；与水稻等轮作注意隔离。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::瘟病",
+   "to": "Reference::全国农业技术推广服务中心新发病害监测；FAO 小麦瘟病防控指南；《中国小麦病害》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Chemical::阿维菌素微囊（种衣）",
+   "type": "treated_by",
+   "dose": "拌种 100—150 毫升/100 千克种子",
+   "kind": "种传防控",
+   "product": "5% 阿维菌素微囊悬浮剂（种衣）",
+   "order": 0
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Chemical::噻唑膦",
+   "type": "treated_by",
+   "dose": "沟施 1.5—2 千克/亩",
+   "kind": "土壤处理",
+   "product": "10% 噻唑膦颗粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Symptom::苗期至拔节期根系形成白色—金黄色小胞囊（雌虫体），根量少、根腐发黄，植株矮缩、分蘖减少、穗小粒瘪，似缺肥发黄；拔起可见根上白色小颗粒（胞囊）。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Pathogen::燕麦胞囊线虫（Heterodera avenae）等胞囊线虫，严格土传线虫。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Condition::连作、沙壤土、偏旱与暖冬利于发生；常与根腐、全蚀等土传病害复合发生。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Part::根部（寄生根系）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Stage::苗期—拔节期显症",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Measure::与玉米、豆类等非寄主轮作 2—3 年；选用耐病品种；深翻灭茬；增施磷钾壮根；种子包衣。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::胞囊线虫",
+   "to": "Reference::全国农业技术推广服务中心《小麦线虫病害防控意见》；中国农药信息网(icama.org.cn)；《植物线虫学》(农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "速效成虫",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Chemical::辛硫磷（拌种）",
+   "type": "treated_by",
+   "dose": "拌种 200—300 毫升/100 千克种子",
+   "kind": "种传防控",
+   "product": "40% 辛硫磷乳油（拌种）",
+   "order": 1
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Symptom::成虫产卵于茎壁，幼虫孵化后向下蛀食茎髓，致茎秆中空易折断倒伏，形成白穗或枯心；穗部灌浆受阻、籽粒干瘪；茎秆易在虫孔处折断。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Pathogen::麦茎蜂（Cephus spp.）等膜翅目茎蜂科害虫，幼虫蛀茎。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Condition::早播、密植、秸秆还田、田边杂草多的田块虫源多；局部暴发。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Part::茎秆（幼虫蛀食茎髓）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Stage::抽穗—灌浆期幼虫危害，成虫产卵在拔节—抽穗期",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Measure::选用抗虫（茎秆坚硬）品种；适期播种；轮作；清除田边杂草；收获后耕翻灭茬。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病（白穗）"
+  },
+  {
+   "from": "Disease::茎蜂侵蚀",
+   "to": "Reference::全国农业技术推广服务中心《小麦虫害防控技术方案》；中国农药信息网(icama.org.cn)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Symptom::冬前一般不显症，春季返青后在新叶上出现褪绿条纹，少数心叶扭曲畸形；条纹联合成梭状、长短宽窄不一的不规则条斑，老叶渐变黄枯死。病株分蘖少、萎缩、根系发育不良，重病株明显矮化。与黄矮病（全叶均匀黄化）不同：本病是“条纹/条斑”，而非整片均匀发黄。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Pathogen::小麦梭条斑花叶病毒（WSSMV）等，由土壤中的禾谷多黏菌（Polymyxa graminis）传播，属土传病毒病害。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Condition::多年连作、早播、秋季温暖多雨年份重发；由土壤中的禾谷多黏菌传毒，低洼潮湿田块菌源多。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Part::叶片（系统性花叶）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Stage::返青期—拔节期（3—4 月显症）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Measure::轮作倒茬，与非寄主作物（油菜、大麦等）多年轮作可显著减轻发病；冬麦适时迟播，避开传毒介体最适侵染期；增施基肥，提高苗期抗病能力；加强管理，避免通过带病残体、病土等途径传播。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Variety::（常年发病地区应选用抗",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Variety::耐病品种）繁 6",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Variety::8165",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Variety::80",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦梭条斑花叶病",
+   "to": "Reference::全国农技中心病毒病防控意见/《植物病毒学》/《中国小麦病害》（农业出版社）",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Chemical::多菌灵超微粉剂",
+   "type": "treated_by",
+   "dose": "50g/667m²（1000 倍液）",
+   "kind": "保护",
+   "product": "80% 多菌灵超微粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Chemical::甲基硫菌灵",
+   "type": "treated_by",
+   "dose": "500 倍液",
+   "kind": "保护+治疗",
+   "product": "36% 甲基硫菌灵悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "2000 倍液",
+   "kind": "治疗",
+   "product": "25% 三唑酮乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Symptom::从发芽到成熟前均可发病，造成芽腐、苗枯、鞘腐、叶枯、穗腐。叶枯最重要：病斑初期水渍状，后变褐色椭圆形或梭形，边缘暗褐、中央灰白，湿度大时病部生粉红色或灰白色霉层；穗部受害变褐枯死。常发生在积雪覆盖、低温潮湿的麦田。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Pathogen::雪腐捷氏霉（Gerlachia nivalis，无性态雪腐镰刀菌等），低温高湿真菌。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Condition::冬季积雪时间长、早春雪融后低温高湿、播种过深、密度过大、低洼潮湿田块重发；靠病残体与土壤传播。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Part::全株（芽、苗、叶、鞘、穗均可受害），以叶枯、鞘腐最重要",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Stage::苗期—越冬期与春季雪融后（低温潮湿时）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Measure::选用抗病品种和无病种子（郑州 3 号、花培 28、小偃 6 号、周麦 10 号、阿勃、西农 88、西农 881、丰产 3 号、秦麦 12 号等较抗病）；适时播种、合理密植；避免偏施、过施氮肥；冬季灌饱、春季少灌；早春耙耱保墒，严禁连灌与大水漫灌。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Variety::（应从未发病种子田留种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Variety::以下为较抗病品种示例",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Variety::花培 28",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Variety::小偃 6 号",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Disease::冠腐和根腐",
+   "type": "confused_with",
+   "label": "根腐"
+  },
+  {
+   "from": "Disease::小麦雪霉叶枯病",
+   "to": "Reference::全国农技中心小麦病害防控方案/《中国小麦病害》（农业出版社）",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Chemical::辛硫磷（拌种）",
+   "type": "treated_by",
+   "dose": "按标签拌种",
+   "kind": "种传防控",
+   "product": "40% 辛硫磷乳油（拌种）",
+   "order": 0
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Chemical::辛硫磷/毒死蜱",
+   "type": "treated_by",
+   "dose": "每亩拌细土撒施后翻耕",
+   "kind": "土壤处理",
+   "product": "辛硫磷/毒死蜱颗粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Symptom::幼虫咬食种子导致不能出苗，或咬断幼苗根茎造成枯心死苗；受害部位断口通常较整齐。虫体坚硬，呈黄色或褐色，有光泽。受土壤温度和湿度影响较大，多在春季和秋季为害较重，藏在土中不易发现。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Pathogen::叩头甲幼虫（沟金针虫、细胸金针虫等），地下害虫。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Condition::旱地、黏土、连作、秸秆还田少的田块多发；春季 10cm 地温约 10℃ 时活动最盛，土壤过干或过湿均影响其活动。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Part::种子、胚芽、根茎（地下危害）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Stage::春秋两季（幼虫在土中为害）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Measure::实行轮作倒茬；深耕细耙，将幼虫翻出地表或深埋，减少虫口基数；适时灌水改变土温，抑制其活动；选用包衣种子。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Disease::蝼蛄",
+   "type": "confused_with",
+   "label": "蝼蛄"
+  },
+  {
+   "from": "Disease::金针虫",
+   "to": "Reference::全国农技中心地下害虫防控方案/《农业昆虫学》",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "速效成虫/幼虫",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Chemical::甲维盐",
+   "type": "treated_by",
+   "dose": "按标签",
+   "kind": "低毒高效",
+   "product": "5% 甲维盐微乳剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Chemical::氯虫苯甲酰胺",
+   "type": "treated_by",
+   "dose": "按标签",
+   "kind": "内吸长效",
+   "product": "20% 氯虫苯甲酰胺悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Symptom::幼虫啃食麦叶。1—2 龄仅啃食叶肉留下表皮；3 龄后形成缺刻；4—6 龄进入暴食期，可将麦叶全部吃光，甚至咬断穗颈，导致大面积减产。具有成群迁移习性，受惊扰时吐丝下垂或缩成环状假死。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Pathogen::粘虫（Mythimna separata）鳞翅目夜蛾科，迁飞性、暴食性害虫。",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Condition::降雨偏多、蜜源植物多、气候适宜年份大发生；迁飞性害虫，发生常具突发、暴发性。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Part::叶片（幼虫暴食），穗期可咬断穗颈",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Stage::穗期—灌浆期（幼虫暴食），4—6 龄危害最猛",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Measure::诱杀成虫（糖醋液、杨树枝把、黑光灯）；及时清除田间杂草，减少产卵场所和幼虫食源；保护天敌（寄生蜂、瓢虫）。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Disease::麦叶蜂",
+   "type": "confused_with",
+   "label": "麦叶蜂（幼虫形似但腹足不同）"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::小麦粘虫",
+   "to": "Reference::全国农技中心粘虫防控方案/《农业昆虫学》",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Chemical::辛硫磷（毒土）",
+   "type": "treated_by",
+   "dose": "2—3 公斤/亩拌细土撒施",
+   "kind": "蛹期防治",
+   "product": "3% 辛硫磷颗粒剂（毒土）",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Chemical::毒死蜱（毒土）",
+   "type": "treated_by",
+   "dose": "2—3 公斤/亩",
+   "kind": "蛹期防治",
+   "product": "5% 毒死蜱颗粒剂（毒土）",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "成虫速效",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Symptom::成虫在麦穗上产卵，幼虫吸食正在灌浆的麦粒汁液，被害籽粒皱缩、秕瘦，颖壳由绿变浅褐；扒开麦穗或轻拍穗部可见橙红色至橙黄色小蛆（幼虫）。虫口大时麦穗轻、籽粒瘪，严重减产。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Pathogen::麦红吸浆虫（Sitodiplosis mosellana）等双翅目瘿蚊科害虫，幼虫在土壤中越夏越冬",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Condition::抽穗期前后土壤湿润或降雨多的年份重发；老虫源地、连作麦田、稻茬麦田、水浇地虫口密度高。幼虫在土中越夏越冬，两年发生一个世代。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Part::花器与正在灌浆的籽粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Stage::抽穗—灌浆期（成虫羽化产卵期，与抽穗期高度吻合，是防控唯一窗口）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Measure::选用颖壳紧密的抗虫品种；轮作换茬；深耕曝晒压低虫口基数；春灌与旋耕破坏越冬幼虫；重点防治老虫源地和稻茬麦田。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Disease::麦叶蜂",
+   "type": "confused_with",
+   "label": "麦叶蜂"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Reference::全国农技中心《小麦重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)登记信息；NY/T 小麦病虫害防治技术规程；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "按标签拌种",
+   "kind": "控蚜防病",
+   "product": "60% 吡虫啉种子处理悬浮剂（拌种）",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Chemical::噻虫嗪（喷蚜）",
+   "type": "treated_by",
+   "dose": "4—6 克/亩",
+   "kind": "内吸长效",
+   "product": "25% 噻虫嗪水分散粒剂（喷蚜）",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Chemical::磷酸二氢钾 + 芸苔素内酯",
+   "type": "treated_by",
+   "dose": "按标签叶面喷施",
+   "kind": "缓解长势",
+   "product": "磷酸二氢钾 + 芸苔素内酯",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Symptom::病株叶片自叶尖开始出现金黄色至橙黄色的均匀褪绿（叶脉仍绿），与梭条斑花叶病的「条纹/条斑」不同；植株明显矮化、节间缩短、分蘖减少，重病株不能抽穗或穗小粒少、空秕率高。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Pathogen::大麦黄矮病毒（Barley Yellow Dwarf Virus, BYDV），由麦蚜（麦二叉蚜、麦长管蚜、禾谷缢管蚜等）以持久性方式传播",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Condition::蚜虫（传毒媒介）发生量大、秋季温暖干燥、春季升温快的年份重发；早播麦田、田边地头蚜源多的地块发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Part::叶片与整株",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Stage::苗期（秋苗感病越冬）与拔节—抽穗期（春季显症、为害加重）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Measure::选用抗（耐）病品种；适期晚播避开蚜虫迁飞高峰；及时清除田边杂草减少蚜源；结合「一喷三防」同步控制麦蚜；加强肥水管理增强植株抗逆性。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Disease::小麦梭条斑花叶病",
+   "type": "confused_with",
+   "label": "小麦梭条斑花叶病"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Disease::麦蜘蛛",
+   "type": "confused_with",
+   "label": "麦蜘蛛为害"
+  },
+  {
+   "from": "Disease::小麦黄矮病",
+   "to": "Reference::全国农技中心《小麦重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)登记信息；NY/T 小麦病虫害防治技术规程；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20—30 毫升/亩",
+   "kind": "速效触杀",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Chemical::溴氰菊酯",
+   "type": "treated_by",
+   "dose": "15—20 毫升/亩",
+   "kind": "触杀胃毒",
+   "product": "2.5% 溴氰菊酯乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Chemical::甲维盐",
+   "type": "treated_by",
+   "dose": "按标签",
+   "kind": "低毒高效",
+   "product": "5% 甲维盐微乳剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Symptom::幼虫形似家蚕、体绿色、常蜷曲，多从叶缘向内啃食，造成整齐的缺刻；大发生时可将叶片吃光仅剩主脉。幼虫有假死性，受惊即蜷缩坠落地面。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Pathogen::麦叶蜂（Dolerus tritici）等膜翅目叶蜂科害虫，幼虫在土中越冬",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Condition::冬季温暖、春季雨少、土壤湿润疏松的麦田发生较重；连作麦田、早播麦田虫口偏多。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Part::叶片",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Stage::拔节—抽穗期（幼虫为害盛期，3—4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Measure::深耕灭茬，破坏幼虫越冬场所；适期播种；水旱轮作压低虫口；清除田边杂草。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Disease::小麦粘虫",
+   "type": "confused_with",
+   "label": "小麦粘虫"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::麦叶蜂",
+   "to": "Reference::全国农技中心《小麦重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)登记信息；NY/T 小麦病虫害防治技术规程；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Chemical::戊唑醇湿拌种剂",
+   "type": "treated_by",
+   "dose": "拌种 100-150 克/100 千克种子",
+   "kind": "种传+土传防控",
+   "product": "2% 戊唑醇湿拌种剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 150-200 毫升/100 千克种子",
+   "kind": "广谱种衣",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Symptom::抽穗后病株略矮、颖壳外张，籽粒被破坏成黑褐色菌瘿，内含大量黑粉并带明显鱼腥味；碾碎菌瘿散出腥臭黑粉，仅剩穗轴与颖壳。与散黑穗病不同，菌瘿包裹在颖壳内、不整穗散落。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Pathogen::小麦网腥黑粉菌（Tilletia caries）与光腥黑粉菌（Tilletia foetida），种传兼土传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Condition::种子带菌与土壤带菌是主要初侵染源；播种期土温 5-15℃、土壤湿度大、播种偏晚偏深、出苗慢的低洼“冷浆田”侵染重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Part::穗部（籽粒被病菌瘿取代）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Stage::抽穗—灌浆期显症（苗期侵染）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Measure::严格检疫与统一供种；与非寄主作物轮作倒茬；适期适量播种、避免深播晚播；有机肥充分腐熟后施用；拔除病株并带出田外销毁。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Variety::不种植来源不明的自留种。",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Disease::黑穗病",
+   "type": "confused_with",
+   "label": "黑穗病"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Disease::小麦秆黑粉病",
+   "type": "confused_with",
+   "label": "小麦秆黑粉病"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "小麦赤霉病黑胚"
+  },
+  {
+   "from": "Disease::小麦腥黑穗病",
+   "to": "Reference::全国农业技术推广服务中心《小麦种传病害防控技术意见》；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Chemical::戊唑醇悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 100-150 毫升/100 千克种子",
+   "kind": "内吸保护",
+   "product": "6% 戊唑醇悬浮种衣剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "拌种 150-200 毫升/100 千克种子",
+   "kind": "广谱种衣",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Symptom::苗期至拔节后，叶片、叶鞘和茎秆上沿叶脉出现灰白色至黑褐色条状隆起，破裂后散出黑粉；病株矮化、扭曲，多数不能抽穗或抽穗而不结实。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Pathogen::小麦条黑粉菌（Urocystis tritici），以土传为主、兼可种传",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Condition::土壤带菌为主，土温 14-20℃、土壤干燥少雨、连作田块发病重；播种过深、出苗缓慢加重侵染。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Part::茎秆、叶鞘、叶脉（形成平行灰黑条斑）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Stage::苗期至拔节期显症",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Measure::轮作倒茬 2-3 年；深翻改土、增施有机肥；清除病残体；适期播种、避免深播。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Variety::选用抗（耐）病品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Disease::锈病",
+   "type": "confused_with",
+   "label": "锈病"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Disease::小麦腥黑穗病",
+   "type": "confused_with",
+   "label": "小麦腥黑穗病"
+  },
+  {
+   "from": "Disease::小麦秆黑粉病",
+   "to": "Reference::《中国小麦病害》(农业出版社)；全国农业技术推广服务中心《小麦种传病害防控技术意见》；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "15-20 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护持效",
+   "product": "25% 吡唑醚菌酯悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Chemical::丙硫菌唑",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "广谱降毒",
+   "product": "30% 丙硫菌唑悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Symptom::穗部颖壳上出现暗褐色至黑褐色不规则病斑，病斑中央灰白、边缘深褐，严重时整片颖壳变黑、籽粒秕瘦；叶片上为褐色近圆形病斑，与壳针孢叶枯病相似。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Pathogen::颖枯壳针孢（Parastagonospora nodorum），病残体与种子传播",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Condition::抽穗灌浆期高温高湿、多雨多雾利于流行；田间病残体多、密植郁闭、偏施氮肥发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Part::穗部颖壳、叶片、叶鞘",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Stage::抽穗—灌浆期（多雨时流行）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Measure::清除病残体并深翻；合理密植、改善通风透光；平衡施肥不偏施氮肥；选用抗（耐）病品种。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Variety::选用抗（耐）颖枯病品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Variety::穗型紧凑",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦颖枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Chemical::噻虫嗪",
+   "type": "treated_by",
+   "dose": "4-6 克/亩",
+   "kind": "治灰飞虱·内吸",
+   "product": "25% 噻虫嗪水分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "治灰飞虱·广谱",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Chemical::吡蚜酮",
+   "type": "treated_by",
+   "dose": "10-15 克/亩",
+   "kind": "专化低毒",
+   "product": "50% 吡蚜酮可湿性粉剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Symptom::病株明显矮化、分蘖大量增多呈草丛状，节间缩短，叶片细碎、新叶黄绿相间呈条纹状；苗期感病多不能抽穗，能抽穗的穗小、籽粒秕瘦。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Pathogen::小麦丛矮病毒（WRSV），由灰飞虱持久性传播",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Condition::灰飞虱带毒传播；麦田与杂草（尤其稗草）交界、稻麦轮作区、秋苗期气温偏高利于灰飞虱活动时发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Part::全株（分蘖异常增多、矮化丛生）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Stage::苗期至返青拔节期",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Measure::清除田边、沟渠杂草（稗草等传毒桥梁）；避免麦田紧邻稻田布局；适期晚播避开灰飞虱迁飞高峰；及早拔除病株并带出田外。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Disease::小麦黄矮病",
+   "type": "confused_with",
+   "label": "小麦黄矮病"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Disease::小麦土传花叶病毒病",
+   "type": "confused_with",
+   "label": "小麦土传花叶病毒病"
+  },
+  {
+   "from": "Disease::小麦丛矮病",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《中国小麦病害》(农业出版社)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Chemical::氨基寡糖素水剂",
+   "type": "treated_by",
+   "dose": "30-50 毫升/亩",
+   "kind": "诱抗辅助",
+   "product": "5% 氨基寡糖素水剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Chemical::芸苔素内酯",
+   "type": "treated_by",
+   "dose": "10-20 毫升/亩",
+   "kind": "促长缓解",
+   "product": "0.01% 芸苔素内酯可溶液剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Symptom::返青后叶片出现黄绿相间的花叶斑纹，多沿叶脉呈短线状或条状，病株矮化、分蘖减少；春季气温回升后症状部分隐退，但植株长势弱、穗小粒秕。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Pathogen::小麦土传花叶病毒（SBWMV），由禾谷多黏菌（Polymyxa graminis）在土壤中传播",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Condition::土壤带毒，禾谷多黏菌休眠体可在土中存活多年；土温 5-15℃、土壤湿度大（稻茬麦、低洼潮湿田）时发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Part::叶片（黄绿花叶）、全株矮化",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Stage::返青—拔节期显症",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Measure::与非寄主作物轮作换茬；选用抗耐病品种；增施有机肥与磷钾肥；低洼田开沟排水；收获后深翻土壤。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Variety::是最经济有效的措施。",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Disease::小麦梭条斑花叶病",
+   "type": "confused_with",
+   "label": "小麦梭条斑花叶病"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Disease::小麦黄矮病",
+   "type": "confused_with",
+   "label": "小麦黄矮病"
+  },
+  {
+   "from": "Disease::小麦土传花叶病毒病",
+   "to": "Reference::《中国小麦病害》(农业出版社)；全国农业技术推广服务中心；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Chemical::噻唑膦",
+   "type": "treated_by",
+   "dose": "1.5-2 千克/亩（土壤处理）",
+   "kind": "杀线虫",
+   "product": "10% 噻唑膦颗粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Chemical::阿维菌素",
+   "type": "treated_by",
+   "dose": "2-3 千克/亩（土壤处理）",
+   "kind": "杀线虫",
+   "product": "5% 阿维菌素颗粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Symptom::根系上形成大小不等的根结（瘤状突起），须根减少、根系畸形，地上部矮化、叶片发黄、分蘖减少，酷似缺肥，干旱时中午萎蔫、早晚恢复。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Pathogen::南方根结线虫等（Meloidogyne spp.）",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Condition::沙壤土、连作田、土温较高（20-30℃）时发生重；病残体与土壤传播，农事操作、流水与带病种苗可扩散。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Part::根部（形成根结/瘤状物）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Stage::苗期至拔节期根部显症，全生育期均可受害",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Measure::轮作换茬（葱蒜类、豆类等非寄主作物）；使用腐熟有机肥与生物菌剂；清除病根与病土；深翻暴晒土壤。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Variety::选用耐（抗）线虫品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Disease::胞囊线虫",
+   "type": "confused_with",
+   "label": "胞囊线虫"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Disease::冠腐和根腐",
+   "type": "confused_with",
+   "label": "冠腐和根腐"
+  },
+  {
+   "from": "Disease::小麦根结线虫病",
+   "to": "Reference::全国农业技术推广服务中心；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Chemical::噻菌铜",
+   "type": "treated_by",
+   "dose": "100-150 毫升/亩",
+   "kind": "细菌性防治",
+   "product": "20% 噻菌铜悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Chemical::氢氧化铜",
+   "type": "treated_by",
+   "dose": "30-40 克/亩",
+   "kind": "保护性杀菌",
+   "product": "46% 氢氧化铜水分散粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Symptom::叶片上出现水渍状半透明小点，后沿叶脉扩展成黄褐至黑褐色半透明条斑，潮湿时病部溢出黄色菌脓（干后呈黄色薄膜）；穗部颖壳受害变黑（黑颖），籽粒秕瘦。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Pathogen::油菜黄单胞菌小麦致病变种（Xanthomonas translucens pv. undulosa）等细菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Condition::风雨、露水及昆虫传播、伤口侵入；高温高湿、多风雨、密植郁闭与偏施氮肥发病重；带菌种子是主要初侵染源。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Part::叶片、叶鞘、颖壳",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Stage::拔节—抽穗期（多风雨时）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Measure::选用无病种子并做种子处理；清除病残体；避免大水漫灌与偏施氮肥；合理密植改善通风；平衡施肥增强抗性。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Variety::选用较抗病的品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Disease::叶斑病",
+   "type": "confused_with",
+   "label": "叶斑病"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Disease::小麦黑颖病",
+   "type": "confused_with",
+   "label": "小麦黑颖"
+  },
+  {
+   "from": "Disease::小麦细菌性条斑病",
+   "to": "Reference::全国农业技术推广服务中心；《中国小麦病害》(农业出版社)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "2-3 千克/亩（随播撒施）",
+   "kind": "土壤处理",
+   "product": "3% 辛硫磷颗粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "250-300 毫升/亩（对水灌根/拌土）",
+   "kind": "应急补治",
+   "product": "40% 辛硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Symptom::咬食刚播下的种子和幼苗根系、茎基部，造成缺苗断垄、幼苗枯死（枯心苗）；麦苗成片发黄枯死且易拔起，根茎部有咬痕，秋季麦苗受害尤为明显。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Pathogen::金龟甲（金龟子）的幼虫，常见暗黑鳃金龟、铜绿丽金龟等",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Condition::壤土或沙壤土、有机质丰富、施用未腐熟有机肥的田块发生重；连作及前茬为大豆、玉米等旱作田块虫口基数大；土壤湿度适中时活动旺盛。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Part::地下部分：种子、幼根、茎基部（咬食）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Stage::秋播苗期与春季返青期（土温适宜时活动为害）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Measure::施用充分腐熟的有机肥；秋播前深翻晒垡压低虫口；清除田边杂草减少成虫产卵；轮作换茬；人工捡拾幼虫。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Variety::选用根系发达",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Variety::分蘖力强的品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Disease::金针虫",
+   "type": "confused_with",
+   "label": "金针虫"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Disease::蝼蛄",
+   "type": "confused_with",
+   "label": "蝼蛄"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Disease::冠腐和根腐",
+   "type": "confused_with",
+   "label": "冠腐和根腐"
+  },
+  {
+   "from": "Disease::小麦蛴螬",
+   "to": "Reference::全国农业技术推广服务中心《小麦地下害虫防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "2-3 千克/亩（随播撒施）",
+   "kind": "土壤处理",
+   "product": "3% 辛硫磷颗粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "100-150 毫升/亩（拌毒饵撒施）",
+   "kind": "毒饵诱杀",
+   "product": "40% 辛硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Symptom::成若虫在土中开掘隧道，咬食种子、幼根与嫩茎，造成缺苗断垄；地表可见串通的隧道拱起，麦苗根系与土壤脱离、成片枯死（吊根），是典型的“乱垄”症状。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Pathogen::非洲蝼蛄（Gryllotalpa africana）、华北蝼蛄（G. unispina）等",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Condition::壤土、沙壤土、低洼潮湿与有机质丰富的田块发生重；施用未腐熟有机肥、盐碱地发生多；春秋两季土温适宜时活动旺盛。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Part::地下：种子、幼根、嫩茎（咬食并开掘隧道）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Stage::秋播苗期与春季返青期活动为害最盛（夜间活动）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Measure::施用充分腐熟的有机肥；秋播前深翻晒垡；黑光灯诱杀成虫；平整土地、清除田间残茬；有灌溉条件时结合灌水淹杀。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Variety::选用分蘖力强",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Variety::耐缺苗的品种可减轻损失。",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Disease::小麦蛴螬",
+   "type": "confused_with",
+   "label": "小麦蛴螬"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Disease::金针虫",
+   "type": "confused_with",
+   "label": "金针虫"
+  },
+  {
+   "from": "Disease::蝼蛄",
+   "to": "Reference::全国农业技术推广服务中心《小麦地下害虫防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Chemical::噻虫嗪",
+   "type": "treated_by",
+   "dose": "4-6 克/亩",
+   "kind": "内吸长效",
+   "product": "25% 噻虫嗪水分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Chemical::吡蚜酮",
+   "type": "treated_by",
+   "dose": "10-15 克/亩",
+   "kind": "专化低毒",
+   "product": "50% 吡蚜酮可湿性粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "广谱内吸",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Symptom::成虫、若虫群集在麦株茎基部与叶鞘刺吸汁液，导致叶片发黄、植株矮弱；更重要的是传播小麦丛矮病毒（WRSV），造成全田矮化丛生，损失远大于直接刺吸为害。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Pathogen::灰飞虱（Laodelphax striatellus），刺吸为害并传播丛矮病毒等",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Condition::稻麦轮作区、麦田紧邻稻田或杂草（稗草）地发生重；秋苗期气温偏高、降水适宜利于迁入繁殖；密植郁闭、偏施氮肥田块虫量大。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Part::叶片、叶鞘（刺吸汁液，并在茎基部产卵）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Stage::秋苗期与春季返青—拔节期（迁入与繁殖高峰）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Measure::清除田边、沟渠稗草等传毒杂草；避免麦田紧邻稻田布局；适期晚播避开迁飞高峰；种子包衣压低苗期基数。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Variety::配合治虫防病。",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Disease::小麦叶蝉",
+   "type": "confused_with",
+   "label": "小麦叶蝉"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Disease::小麦丛矮病",
+   "type": "confused_with",
+   "label": "小麦丛矮病"
+  },
+  {
+   "from": "Disease::小麦灰飞虱",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "内吸广谱",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Chemical::乙基多杀菌素",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "专化低毒",
+   "product": "60 克/升乙基多杀菌素悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Symptom::锉吸叶片与小穗汁液，叶片出现银白色褪绿斑点、卷曲，穗部受害后小穗发育不良、籽粒秕瘦；抽穗扬花期受害可致部分空秕粒。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Pathogen::烟蓟马、禾蓟马等锉吸式口器害虫",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Condition::干旱少雨、气温偏高时发生重；密植郁闭、与葱蒜/蔬菜地相邻的麦田虫源多；抽穗扬花期最易受害。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Part::叶片、小穗、花器（锉吸汁液）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Stage::拔节—抽穗扬花期（花器受害最重）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Measure::清除田边葱蒜类作物与杂草虫源；合理密植、改善通风；适期灌水减轻干旱；保护天敌（小花蝽等）。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Variety::选用穗型紧凑",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Variety::抽穗整齐的品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Variety::便于统一施药兼治。",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Disease::小麦吸浆虫",
+   "type": "confused_with",
+   "label": "小麦吸浆虫"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Disease::小麦叶蝉",
+   "type": "confused_with",
+   "label": "小麦叶蝉"
+  },
+  {
+   "from": "Disease::小麦蓟马",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "广谱内吸",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Chemical::噻虫嗪",
+   "type": "treated_by",
+   "dose": "4-6 克/亩",
+   "kind": "内吸长效",
+   "product": "25% 噻虫嗪水分散粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Symptom::成虫、若虫栖息在叶片与叶鞘上刺吸汁液，受害叶片出现白色小点、发黄早枯；条沙叶蝉还可传播小麦红矮病，造成植株矮化、叶色深绿或发红、分蘖减少。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Pathogen::条沙叶蝉、大青叶蝉等刺吸式害虫",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Condition::干旱少雨、气温偏高、田边杂草多的麦田发生重；与杂草、秋作物相邻的麦田虫源多。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Part::叶片、叶鞘（刺吸汁液，部分种类可传毒）",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Stage::苗期至拔节期（条沙叶蝉传毒期）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Measure::清除田边沟渠杂草，减少越冬和栖息虫源；合理灌溉、避免长期干旱；与灰飞虱防治统筹进行。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Variety::选用抗（耐）病品种",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Disease::蚜虫",
+   "type": "confused_with",
+   "label": "蚜虫"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Disease::小麦灰飞虱",
+   "type": "confused_with",
+   "label": "小麦灰飞虱"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Disease::小麦丛矮病",
+   "type": "confused_with",
+   "label": "小麦丛矮病"
+  },
+  {
+   "from": "Disease::小麦叶蝉",
+   "to": "Reference::全国农业技术推广服务中心《小麦病虫害防控技术方案》；《农业昆虫学》(高等农业院校教材)；中国农药信息网(icama.org.cn)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "60-80 克/亩",
+   "kind": "内吸治疗",
+   "product": "15% 三唑酮可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Chemical::肟菌·戊唑醇",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "治疗+保护",
+   "product": "30% 肟菌·戊唑醇悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Chemical::吡唑醚菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 吡唑醚菌酯悬浮剂",
+   "order": 3
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Symptom::成株期叶片上夏孢子堆鲜黄色、细小椭圆形，沿叶脉排列成整齐的虚线状条带，'条锈成行'是最典型特征；后期产生黑色冬孢子堆。与叶锈病'孢子堆圆、散生'、秆锈病'孢子堆大、长圆形、撕破表皮'明显不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Pathogen::条形柄锈菌（Puccinia striiformis f. sp. tritici），专性寄生真菌，靠气流远距离传播",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Condition::喜凉怕热：日均温 7-12℃、有结露或降雨、相对湿度 90% 以上最利侵染；春季气温回升早、雨露多的年份大流行；感病品种连片种植是暴发基础。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Part::主要为害叶片，也可侵染叶鞘、茎秆和穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Stage::拔节期—灌浆期，春季 3-5 月为流行盛期",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Measure::因地制宜种植抗病品种并合理布局，避免单一品种连年连片；适期晚播、合理密植、控制氮肥；陇南等越夏菌源区推行退麦改种、秋苗药剂拌种压源。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Variety::繁 6",
+   "type": "managed_by_variety"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Disease::小麦叶锈病",
+   "type": "confused_with",
+   "label": "小麦叶锈病"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Disease::小麦秆锈病",
+   "type": "confused_with",
+   "label": "小麦秆锈病"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Disease::小麦黄斑叶枯病",
+   "type": "confused_with",
+   "label": "小麦黄斑叶枯病"
+  },
+  {
+   "from": "Disease::小麦条锈病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "60-80 克/亩",
+   "kind": "内吸治疗",
+   "product": "15% 三唑酮可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 嘧菌酯悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Symptom::夏孢子堆橙褐色、圆形至椭圆形，在叶正面散生、不排列成行，'叶锈乱'；表皮破裂不明显。后期叶背生黑色冬孢子堆。与条锈的'成行条带'、秆锈的'大疱撕裂'相区别。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Pathogen::隐匿柄锈菌（Puccinia triticina），专性寄生真菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Condition::日均温 15-22℃、叶面有结露或短时降雨即可侵染，对温度适应范围比条锈宽；晚播、群体郁闭、氮肥偏多的田块发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Part::主要为害叶片，叶鞘和穗部少见",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Stage::抽穗期—灌浆期（4 月下旬—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Measure::选用抗叶锈品种；适期播种、合理密植；平衡施肥防贪青晚熟；清除自生麦苗减少过渡寄主。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Disease::小麦条锈病",
+   "type": "confused_with",
+   "label": "小麦条锈病"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Disease::小麦秆锈病",
+   "type": "confused_with",
+   "label": "小麦秆锈病"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Disease::小麦链格孢叶枯病",
+   "type": "confused_with",
+   "label": "小麦链格孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦叶锈病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Chemical::三唑酮",
+   "type": "treated_by",
+   "dose": "60-80 克/亩",
+   "kind": "内吸治疗",
+   "product": "15% 三唑酮可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Chemical::肟菌·戊唑醇",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "治疗+保护",
+   "product": "30% 肟菌·戊唑醇悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Symptom::夏孢子堆红褐色、长圆形至椭圆形，个大量大，散生或聚生，周围表皮明显开裂外翻，'秆锈是个大红斑'；后期转黑色冬孢子堆。多发生在茎秆和叶鞘，有别于条锈、叶锈以叶为主。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Pathogen::禾柄锈菌（Puccinia graminis f. sp. tritici），专性寄生真菌，生理小种分化多",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Condition::三种锈病中最喜高温：日均温 18-25℃、夜间结露时长 6-8 小时最利侵染；晚熟麦田、贪青田块受害重；春雨多、回温快的年份流行。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Part::茎秆、叶鞘为主，叶片和穗部也可受害",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Stage::抽穗期—乳熟期（5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Measure::种植抗病品种；适期早播促早熟、避开盛发期；控制氮肥防贪青；东北等流行区注意铲除小檗等转主寄主（依当地植保意见）。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Disease::小麦条锈病",
+   "type": "confused_with",
+   "label": "小麦条锈病"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Disease::小麦叶锈病",
+   "type": "confused_with",
+   "label": "小麦叶锈病"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Disease::小麦秆黑粉病",
+   "type": "confused_with",
+   "label": "小麦秆黑粉病"
+  },
+  {
+   "from": "Disease::小麦秆锈病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Chemical::戊唑醇悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "药种比 1:500-800 拌种",
+   "kind": "种子处理",
+   "product": "6% 戊唑醇悬浮种衣剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Chemical::苯醚甲环唑悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "药种比 1:200-300 拌种",
+   "kind": "种子处理",
+   "product": "3% 苯醚甲环唑悬浮种衣剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Chemical::咯菌腈悬浮种衣剂",
+   "type": "treated_by",
+   "dose": "药种比 1:500-1000 拌种",
+   "kind": "种子处理",
+   "product": "2.5% 咯菌腈悬浮种衣剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Symptom::病穗抽出时籽粒和颖壳已全部变成黑粉（厚垣孢子），外被灰白色薄膜，膜易破裂散出黑粉，最后只剩裸露的穗轴；病株一般分蘖穗全部发病，田间散生。与腥黑穗病'籽粒变菌瘿、有鱼腥味'、秆黑粉病'茎叶上生黑粉疱'不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Pathogen::小麦散黑粉菌（Ustilago tritici），花期侵入、种子内部带菌，系统侵染",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Condition::扬花期遇多雾、细雨或高湿，孢子易侵入花器；种子带菌率高、未行种子处理是发病主因；温凉湿润花期发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Part::穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Stage::抽穗期—扬花期显症",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Measure::建立无病留种田；选用抗病品种；避免在病田留种；播前精选种子。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Disease::小麦腥黑穗病",
+   "type": "confused_with",
+   "label": "小麦腥黑穗病"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Disease::小麦秆黑粉病",
+   "type": "confused_with",
+   "label": "小麦秆黑粉病"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Disease::小麦颖枯病",
+   "type": "confused_with",
+   "label": "小麦颖枯病"
+  },
+  {
+   "from": "Disease::小麦散黑穗病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 嘧菌酯悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Chemical::丙环唑",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "25% 丙环唑乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Symptom::初为黄褐色小点，扩大成菱形或椭圆形褐斑，中央色浅、外围有黄色晕圈，多斑连片致叶片枯死；潮湿时病斑上生淡黑色霉层。与壳针孢叶枯病'斑内有黑色分生孢子器成行排列'有别。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Pathogen::小麦黄斑叶枯病菌（Pyrenophora tritici-repentis，无性态 Drechslera tritici-repentis），病残体越冬越夏",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Condition::秸秆还田量大、表土病残体多的田块菌源足；气温 18-22℃、持续高湿或叶面结露时间长发病重；连作麦田重于轮作田。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Part::叶片为主，叶鞘、颖壳也可受害",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Stage::拔节期—灌浆期（4 月—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Measure::病田秸秆深翻埋压或离田处理；与豆科、玉米等轮作；适期播种、合理密植；增施钾肥提高抗病性。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Disease::小麦链格孢叶枯病",
+   "type": "confused_with",
+   "label": "小麦链格孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Disease::叶斑病",
+   "type": "confused_with",
+   "label": "叶斑病"
+  },
+  {
+   "from": "Disease::小麦黄斑叶枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 嘧菌酯悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Chemical::苯醚甲环唑",
+   "type": "treated_by",
+   "dose": "40-60 克/亩",
+   "kind": "内吸治疗",
+   "product": "10% 苯醚甲环唑水分散粒剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Symptom::叶片上生椭圆形至不规则形褐色病斑，具同心轮纹，湿度大时病斑上生黑褐色霉层；穗部受害颖壳变褐、籽粒皱缩发黑，形成'黑胚'。与黄斑叶枯病的黄晕菱形斑不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Pathogen::小麦链格孢（Alternaria triticina）等链格孢属真菌，种子和病残体带菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Condition::气温 20-25℃、多雨高湿发病重；生育后期衰弱、缺钾、早衰的麦田易感；种子带菌率高的田块苗期即可发病。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Part::叶片、颖壳和籽粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Stage::抽穗期—灌浆成熟期（5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Measure::选用无病种子并播前处理；增施钾肥防早衰；合理密植防郁闭；收获后清除病残体。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Disease::小麦黄斑叶枯病",
+   "type": "confused_with",
+   "label": "小麦黄斑叶枯病"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Disease::小麦颖枯病",
+   "type": "confused_with",
+   "label": "小麦颖枯病"
+  },
+  {
+   "from": "Disease::小麦链格孢叶枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Chemical::烯酰吗啉",
+   "type": "treated_by",
+   "dose": "30-40 克/亩",
+   "kind": "内吸治疗",
+   "product": "50% 烯酰吗啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Chemical::霜脲·锰锌",
+   "type": "treated_by",
+   "dose": "80-100 克/亩",
+   "kind": "保护+治疗",
+   "product": "72% 霜脲·锰锌可湿性粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Symptom::病株矮化、分蘖增多，叶片淡绿至黄绿色条纹、肥厚皱缩，叶背生灰白色霜霉状物；重病株穗畸形呈'龙头穗'、不结实。与病毒病黄化区别：霜霉病叶背有霜状霉层且伴组织畸形。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Pathogen::大孢指疫霉（Sclerophthora macrospora），卵菌，土壤和病残体中卵孢子越冬",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Condition::低洼积水、土壤黏重、播后长期阴雨田的田块发病重；地势高燥、排水良好的田块极少发生；冬灌过大或春灌后积渍会加重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Part::全株，典型表现为叶片和穗部畸形",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Stage::苗期—拔节期显症，穗期可见畸形穗",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Measure::开好田间排水沟、避免长期积水；低洼地起垄或抬田种植；重病田与非禾本科作物轮作；病株残体离田。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Disease::小麦黄矮病",
+   "type": "confused_with",
+   "label": "小麦黄矮病"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Disease::小麦丛矮病",
+   "type": "confused_with",
+   "label": "小麦丛矮病"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Disease::小麦土传花叶病毒病",
+   "type": "confused_with",
+   "label": "小麦土传花叶病毒病"
+  },
+  {
+   "from": "Disease::小麦霜霉病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Chemical::嘧菌酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "保护+持效",
+   "product": "25% 嘧菌酯悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Chemical::苯醚甲环唑",
+   "type": "treated_by",
+   "dose": "40-60 克/亩",
+   "kind": "内吸治疗",
+   "product": "10% 苯醚甲环唑水分散粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Chemical::咪鲜胺",
+   "type": "treated_by",
+   "dose": "40-60 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "25% 咪鲜胺乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Symptom::茎基部和叶鞘上出现椭圆形至梭形褐色病斑，中央灰白、边缘深褐，潮湿时病斑上生黑色小点（分生孢子盘）和粉红色黏质物；叶片病斑不规则形、褐色；穗部受害颖壳褐变、籽粒秕瘦。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Pathogen::禾生炭疽菌（Colletotrichum graminicola）等炭疽菌属真菌，病残体和种子带菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Condition::高温高湿（25-28℃、多雨）利发病；连作、秸秆还田量大、群体郁闭、后期早衰田块受害重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Part::茎基部、叶鞘、叶片，严重时侵染穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Stage::拔节期—灌浆期（4 月—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Measure::病田与非禾本科作物轮作；秸秆深翻或离田；适期播种、合理密植；增施钾肥防早衰。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Disease::纹枯病",
+   "type": "confused_with",
+   "label": "纹枯病"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Disease::小麦黄斑叶枯病",
+   "type": "confused_with",
+   "label": "小麦黄斑叶枯病"
+  },
+  {
+   "from": "Disease::小麦炭疽病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Chemical::戊唑醇",
+   "type": "treated_by",
+   "dose": "12-15 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "43% 戊唑醇悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Chemical::丙环唑",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "内吸治疗",
+   "product": "25% 丙环唑乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Chemical::苯醚甲环唑",
+   "type": "treated_by",
+   "dose": "40-60 克/亩",
+   "kind": "内吸治疗",
+   "product": "10% 苯醚甲环唑水分散粒剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Symptom::茎基部叶鞘上生眼状病斑：中央灰白色至淡褐色、边缘深褐色，形似眼睛，斑内可见黑色小点；重病斑环绕茎秆致基部软化，后期易倒伏、形成白穗。位置低（基部 1-2 节）是与纹枯病云纹斑的重要区别。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Pathogen::眼斑病菌（Oculimacula yallundae / O. acuformis），病残体上子囊壳和菌丝越冬",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Condition::冷凉湿润（10-15℃、多雨）利发病；早播、密植、连作、氮肥偏多田块发病重；沙质土和酸性土壤偏重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Part::茎秆基部第 1-2 节和叶鞘",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Stage::拔节期—抽穗期（3 月下旬—4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Measure::轮作倒茬；适期晚播、降低密度；控制氮肥、增施钾肥；高产品种注意配套化控防倒。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Disease::纹枯病",
+   "type": "confused_with",
+   "label": "纹枯病"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Disease::茎基腐病",
+   "type": "confused_with",
+   "label": "茎基腐病"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Disease::全蚀病",
+   "type": "confused_with",
+   "label": "全蚀病"
+  },
+  {
+   "from": "Disease::小麦眼斑病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Chemical::嘧霉胺",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "40% 嘧霉胺悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Chemical::腐霉利",
+   "type": "treated_by",
+   "dose": "40-50 克/亩",
+   "kind": "保护+治疗",
+   "product": "50% 腐霉利可湿性粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Chemical::异菌脲",
+   "type": "treated_by",
+   "dose": "50-60 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "50% 异菌脲悬浮剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Symptom::多从穗部个别小穗开始，颖壳出现水渍状褐斑，湿度大时病部长出灰色至灰褐色霉层，籽粒皱缩；叶尖和茎秆病部也可生灰霉。与赤霉病的粉红色霉层、链格孢的黑霉明显不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Pathogen::灰葡萄孢（Botrytis cinerea），腐生性强、寄主广泛，菌核在土壤和病残体越冬",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Condition::扬花灌浆期遇连阴雨、低温高湿（15-20℃、相对湿度 90% 以上）利发病；密度过大、倒伏田、后期贪青田发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Part::穗部、颖壳，也可为害叶尖和茎秆",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Stage::扬花期—灌浆期（5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Measure::合理密植、控氮防贪青；清沟排渍降湿；防倒伏；重病田轮作。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Disease::小麦链格孢叶枯病",
+   "type": "confused_with",
+   "label": "小麦链格孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Disease::小麦颖枯病",
+   "type": "confused_with",
+   "label": "小麦颖枯病"
+  },
+  {
+   "from": "Disease::小麦灰霉病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Chemical::噻菌铜",
+   "type": "treated_by",
+   "dose": "50-75 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "20% 噻菌铜悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Chemical::春雷霉素水剂",
+   "type": "treated_by",
+   "dose": "80-100 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "2% 春雷霉素水剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Chemical::中生菌素",
+   "type": "treated_by",
+   "dose": "60-80 克/亩",
+   "kind": "保护+治疗",
+   "product": "3% 中生菌素可湿性粉剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Symptom::颖壳上出现褐色至黑褐色条纹或斑块，严重时整个颖壳发黑；叶片初生半透明水渍状条斑，后变黄褐色；潮湿时病部溢出黄色菌脓，干后成薄膜或颗粒。与颖枯病区别：黑颖病斑上有菌脓、无黑色小粒点。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Pathogen::半透明黄单胞菌小麦致病变种（Xanthomonas translucens pv. undulosa），细菌，种子和病残体带菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Condition::抽穗期多雨、大风、露重利细菌传播侵入；种子带菌是主要初侵染源；氮肥偏多、植株柔嫩时发病重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Part::颖壳、叶片、茎秆和穗轴",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Stage::抽穗期—灌浆期（5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Measure::选用无病种子；播前种子处理；与非禾本科作物轮作；避免偏施氮肥。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Disease::小麦颖枯病",
+   "type": "confused_with",
+   "label": "小麦颖枯病"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Disease::小麦细菌性条斑病",
+   "type": "confused_with",
+   "label": "小麦细菌性条斑病"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Disease::赤霉病",
+   "type": "confused_with",
+   "label": "赤霉病"
+  },
+  {
+   "from": "Disease::小麦黑颖病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Chemical::噻菌铜",
+   "type": "treated_by",
+   "dose": "50-75 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "20% 噻菌铜悬浮剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Chemical::春雷霉素水剂",
+   "type": "treated_by",
+   "dose": "80-100 毫升/亩",
+   "kind": "保护+治疗",
+   "product": "2% 春雷霉素水剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Chemical::叶枯唑",
+   "type": "treated_by",
+   "dose": "80-100 克/亩",
+   "kind": "保护+治疗",
+   "product": "20% 叶枯唑可湿性粉剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Symptom::叶片初生半透明水渍状小点或短条斑，沿叶脉扩展成长条斑，病斑黄绿至黄褐色，湿度大时溢出黄色菌脓，干后病部发亮、有菌膜；严重时叶片大面积枯死。与真菌性叶枯病的区别：病斑水渍状、有菌脓、无霉层和孢子器。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Pathogen::半透明黄单胞菌（Xanthomonas translucens pv. undulosa）等，细菌，种子与病残体带菌",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Condition::温暖多雨、大风造成伤口、露水重的天气利发病；灌溉不当、田间郁闭、植株柔嫩时加重；种子带菌率高是发病基础。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Part::叶片为主，可扩展至叶鞘和穗部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Stage::拔节期—灌浆期（4 月—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Measure::选用无病种子并播前处理；合理密植防郁闭；平衡施肥；病田收获后清除病残体并轮作。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Disease::小麦黄斑叶枯病",
+   "type": "confused_with",
+   "label": "小麦黄斑叶枯病"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Disease::小麦细菌性条斑病",
+   "type": "confused_with",
+   "label": "小麦细菌性条斑病"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Disease::壳针孢叶枯病",
+   "type": "confused_with",
+   "label": "壳针孢叶枯病"
+  },
+  {
+   "from": "Disease::小麦细菌性叶枯病",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "内吸杀蚜",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Chemical::啶虫脒",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀+内吸",
+   "product": "5% 啶虫脒乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Chemical::噻虫嗪",
+   "type": "treated_by",
+   "dose": "8-12 克/亩",
+   "kind": "内吸持效",
+   "product": "25% 噻虫嗪水分散粒剂",
+   "order": 2
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀速杀",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 3
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Symptom::成虫、若虫群集穗部、旗叶和叶背刺吸汁液，分泌蜜露诱发煤污；穗期受害致籽粒秕瘦、千粒重下降；苗期危害可传播小麦黄矮病毒，造成矮化黄叶。是穗期最主要的蚜种。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Pathogen::麦长管蚜（Sitobion avenae），同翅目蚜科，刺吸式口器，可传播黄矮病毒",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Condition::气温 16-22℃、相对湿度 60%-75% 最适繁殖；干旱少雨、无大风的天气种群上升快；早播旺长麦田蚜量高。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Part::苗期害叶，穗期集中为害穗部和旗叶",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Stage::抽穗期—灌浆期（4 月下旬—5 月）为危害高峰",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Measure::保护利用瓢虫、草蛉、食蚜蝇、蚜茧蜂等天敌；适期播种避免旺长；黄矮病常发区播前用吡虫啉类种衣剂拌种兼防传毒蚜。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Disease::禾谷缢管蚜",
+   "type": "confused_with",
+   "label": "禾谷缢管蚜"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Disease::麦二叉蚜",
+   "type": "confused_with",
+   "label": "麦二叉蚜"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Disease::小麦叶蝉",
+   "type": "confused_with",
+   "label": "小麦叶蝉"
+  },
+  {
+   "from": "Disease::麦长管蚜",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "药种比 1:150-200 拌种",
+   "kind": "种子处理",
+   "product": "70% 吡虫啉种子处理可分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "内吸杀蚜",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Chemical::啶虫脒",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀+内吸",
+   "product": "5% 啶虫脒乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Symptom::体色深绿至墨绿、腹管基部常有红褐斑，群集中下部叶背和叶鞘刺吸；直接危害损失较小，但传播小麦黄矮病毒能力强，常致传毒危害远大于吸食危害。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Pathogen::禾谷缢管蚜（Rhopalosiphum padi），同翅目蚜科，是黄矮病毒最主要传毒介体",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Condition::喜凉，15-20℃繁殖快；早播麦田秋苗蚜量高、传毒风险大；冬前温暖年份越冬基数高。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Part::苗期至拔节期为害中下部叶片和叶鞘，喜荫蔽部位",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Stage::苗期—拔节期（秋苗期 10-11 月、返青期 3 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Measure::适期晚播压低秋苗蚜量；清除田边禾本科杂草减少中间寄主；保护天敌。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Disease::麦长管蚜",
+   "type": "confused_with",
+   "label": "麦长管蚜"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Disease::麦二叉蚜",
+   "type": "confused_with",
+   "label": "麦二叉蚜"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Disease::小麦灰飞虱",
+   "type": "confused_with",
+   "label": "小麦灰飞虱"
+  },
+  {
+   "from": "Disease::禾谷缢管蚜",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "20-30 克/亩",
+   "kind": "内吸杀蚜",
+   "product": "10% 吡虫啉可湿性粉剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Chemical::啶虫脒",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀+内吸",
+   "product": "5% 啶虫脒乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Symptom::体淡黄绿色、腹管短，群集叶正面刺吸；唾液毒素致叶片出现黄色斑点和枯斑，严重时叶片发黄卷曲；也能传播黄矮病毒。与麦长管蚜'穗期上穗'、禾谷缢管蚜'深绿色喜下部'相区别。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Pathogen::麦二叉蚜（Schizaphis graminum），同翅目蚜科，刺吸并分泌致黄斑毒素",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Condition::喜温暖干燥，20-24℃、少雨天气繁殖快；干旱年份和丘陵旱地麦田发生重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Part::叶片正面和心叶，苗期至拔节期为主",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Stage::苗期—拔节期（3 月—4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Measure::保护瓢虫、草蛉等天敌；旱地麦田加强墒情管理；清除杂草寄主。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Disease::麦长管蚜",
+   "type": "confused_with",
+   "label": "麦长管蚜"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Disease::禾谷缢管蚜",
+   "type": "confused_with",
+   "label": "禾谷缢管蚜"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::麦二叉蚜",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Chemical::哒螨灵",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀杀螨",
+   "product": "15% 哒螨灵乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Chemical::阿维菌素",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀+胃毒",
+   "product": "1.8% 阿维菌素乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Chemical::炔螨特",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "触杀杀螨",
+   "product": "73% 炔螨特乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Symptom::成螨、若螨群集叶正面刺吸，叶面出现黄白色细小斑点，严重时连片发黄、生长受阻；体小色红、足长，受惊爬行快，清晨和傍晚活动盛。干旱年份丘陵旱地常暴发。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Pathogen::麦长腿蜘蛛（Petrobia latens），蛛形纲叶爪螨科，成螨体红褐色、足细长",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Condition::喜干旱：气温 8-15℃、相对湿度低于 60% 繁殖快；丘陵旱地、壤沙土、墒情差的麦田发生重；连阴雨则种群受抑。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Part::叶片正面刺吸，多在田块高处和干旱处",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Stage::返青期—拔节期（3 月—4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Measure::轮作倒茬；秋深耕灭卵；旱地麦田耙耱保墒；灌溉田及时浇水抑螨。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Disease::麦圆蜘蛛",
+   "type": "confused_with",
+   "label": "麦圆蜘蛛"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Disease::麦长管蚜",
+   "type": "confused_with",
+   "label": "麦长管蚜"
+  },
+  {
+   "from": "Disease::麦长腿蜘蛛",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Chemical::哒螨灵",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀杀螨",
+   "product": "15% 哒螨灵乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Chemical::阿维菌素",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀+胃毒",
+   "product": "1.8% 阿维菌素乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Symptom::成螨体圆、深红褐色，群集叶背刺吸，叶面出现黄白色斑点，严重时叶片枯黄；与麦长腿蜘蛛'体椭圆足长、喜干旱高地'相反，麦圆蜘蛛喜低洼水肥地。清晨傍晚和阴天活动，中午潜伏。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Pathogen::麦圆蜘蛛（Penthaleus major），蛛形纲叶爪螨科，体近圆形、深红褐色",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Condition::喜阴凉湿润：8-15℃、湿度大水浇地、低洼黏土地、群体郁闭田发生重；干旱年份反而轻。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Part::叶片刺吸，多在低洼湿润麦田",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Stage::返青期—拔节期（3 月—4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Measure::轮作倒茬；深耕灭卵；低洼地清沟排渍；合理密植防郁闭。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Disease::麦长腿蜘蛛",
+   "type": "confused_with",
+   "label": "麦长腿蜘蛛"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::麦圆蜘蛛",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Chemical::毒死蜱",
+   "type": "treated_by",
+   "dose": "1.5-2 公斤/亩（拌土撒施）",
+   "kind": "土壤处理",
+   "product": "3% 毒死蜱颗粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "2-3 公斤/亩（拌土撒施）",
+   "kind": "土壤处理",
+   "product": "3% 辛硫磷颗粒剂",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀成虫",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 2
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Symptom::幼虫在颖壳内吸食浆液，被害籽粒秕瘦、千粒重下降，严重时籽粒只剩空壳；剥开颖壳可见橘红色小幼虫（约 2-2.5 毫米）。地上部症状隐蔽，常到收获才发现减产。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Pathogen::麦红吸浆虫（Sitodiplosis mosellana），双翅目瘿蚊科，幼虫在颖壳内吸食灌浆籽粒",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Condition::土壤湿度大、扬花期遇小雨或高湿年份成虫出土盛；连作麦田、上年度重发田虫口基数高；颖壳紧、芒长的品种受害相对轻。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Part::穗部：幼虫潜伏颖壳内吸食正在灌浆的麦粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Stage::抽穗扬花期成虫产卵，灌浆期幼虫危害（4 月下旬—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Measure::选用颖壳紧密、穗型紧凑的抗虫品种；轮作倒茬；深耕翻埋圆茧；重发区连片统防统治。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Disease::麦黄吸浆虫",
+   "type": "confused_with",
+   "label": "麦黄吸浆虫"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Disease::小麦灰飞虱",
+   "type": "confused_with",
+   "label": "小麦灰飞虱"
+  },
+  {
+   "from": "Disease::麦红吸浆虫",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Chemical::毒死蜱",
+   "type": "treated_by",
+   "dose": "1.5-2 公斤/亩（拌土撒施）",
+   "kind": "土壤处理",
+   "product": "3% 毒死蜱颗粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀成虫",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Symptom::危害状与麦红吸浆虫相同：籽粒秕瘦、空壳、千粒重下降；剥开颖壳见鲜黄色幼虫（红吸浆虫为橘红色），是其最主要鉴别特征；发生期比红吸浆虫略早。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Pathogen::麦黄吸浆虫（Contarinia tritici），双翅目瘿蚊科，幼虫鲜黄色，习性同红吸浆虫",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Condition::低温多雨、土壤湿润年份发生重；沿江、沿河和灌区麦田多于旱地；连作重发田基数高。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Part::穗部：幼虫在颖壳内吸食灌浆籽粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Stage::抽穗期—扬花灌浆期（4 月下旬—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Measure::选用抗虫品种；轮作倒茬；深耕灭茧；重发区统防统治。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Disease::麦红吸浆虫",
+   "type": "confused_with",
+   "label": "麦红吸浆虫"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::麦黄吸浆虫",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀成虫",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Chemical::毒死蜱",
+   "type": "treated_by",
+   "dose": "40-50 毫升/亩",
+   "kind": "触杀+内吸",
+   "product": "40% 毒死蜱乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Symptom::幼虫蛀入心叶和幼茎取食，被害心叶枯黄卷曲形成'枯心'，拔节后幼穗被蛀形成'白穗'；茎秆被害处易折断；剥开可见乳白色小蛆。春麦区和北方冬麦区发生多。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Pathogen::麦秆蝇（Meromyza saltatrix），双翅目秆蝇科，幼虫钻入茎秆取食",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Condition::适期晚播避过成虫产卵盛期受害轻；早播旺苗、茎秆细弱的品种受害重；凉爽多雨年份发生重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Part::心叶、幼穗和茎秆，幼虫钻蛀为害",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Stage::苗期—拔节期（春麦区 5-6 月、冬麦区 4 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Measure::适期播种避过产卵高峰；选用茎秆粗壮、叶鞘紧的品种；清除田间枯心苗；轮作。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Disease::小麦粘虫",
+   "type": "confused_with",
+   "label": "小麦粘虫"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Disease::小麦吸浆虫",
+   "type": "confused_with",
+   "label": "小麦吸浆虫"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Disease::小地老虎",
+   "type": "confused_with",
+   "label": "小地老虎"
+  },
+  {
+   "from": "Disease::麦秆蝇",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "30-40 毫升/亩",
+   "kind": "触杀",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "50 毫升/亩（毒饵用 25 毫升拌麸 5 公斤）",
+   "kind": "胃毒+触杀",
+   "product": "40% 辛硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Symptom::低龄幼虫取食叶肉成小孔或缺刻，3 龄后昼伏土中、夜出将幼苗近地面茎基部咬断，造成缺苗断垄，断口整齐；清晨可在断苗附近表土下找到灰褐色幼虫（受惊蜷缩成'C'形）。与蛴螬'咬食根部、断口不齐'、金针虫'钻蛀孔洞'不同。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Pathogen::小地老虎（Agrotis ypsilon），鳞翅目夜蛾科，幼虫昼伏夜出咬断幼苗",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Condition::前茬杂草多、地势低洼潮湿、耕作粗放的地块发生重；春季温暖湿润利于成虫产卵和幼虫成活。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Part::幼苗茎基部，近地面处咬断",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Stage::苗期（春播区 4-5 月、秋播后 10-11 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Measure::播前清除田间及地边杂草，减少产卵场所；深耕晒土；秋翻地冻杀越冬蛹；堆草诱集成虫后集中处理。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Disease::小麦蛴螬",
+   "type": "confused_with",
+   "label": "小麦蛴螬"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Disease::金针虫",
+   "type": "confused_with",
+   "label": "金针虫"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Disease::蝼蛄",
+   "type": "confused_with",
+   "label": "蝼蛄"
+  },
+  {
+   "from": "Disease::小地老虎",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Chemical::吡虫啉",
+   "type": "treated_by",
+   "dose": "药种比 1:150-200 拌种",
+   "kind": "种子处理",
+   "product": "70% 吡虫啉种子处理可分散粒剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "50 毫升/亩（对水喷淋苗基部）",
+   "kind": "触杀+胃毒",
+   "product": "40% 辛硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Symptom::幼虫蛀食发芽种子和幼芽，致烂种、缺苗；幼苗被害后生长衰弱、黄叶，易从土中拔起，基部可见蛀孔和白色小蛆。播种后遇低温烂种多的地块常伴生。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Pathogen::麦种蝇（Delia platura），双翅目花蝇科，幼虫蛀食萌动种子和幼芽",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Condition::播种过深、地温低、出苗慢的年份受害重；施用未腐熟有机肥（生粪）的地块招引成虫产卵，发生明显加重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Part::种子、幼芽和幼苗基部，土中蛀食",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Stage::播种期—苗期（10-11 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Measure::施用充分腐熟的有机肥；适期播种、播种深度适宜促早出苗；精细整地。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Disease::小麦蛴螬",
+   "type": "confused_with",
+   "label": "小麦蛴螬"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Disease::金针虫",
+   "type": "confused_with",
+   "label": "金针虫"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Disease::小地老虎",
+   "type": "confused_with",
+   "label": "小地老虎"
+  },
+  {
+   "from": "Disease::麦种蝇",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Chemical::磷化铝片剂",
+   "type": "treated_by",
+   "dose": "粮堆 3-6 克/立方米（专业熏蒸，持证操作）",
+   "kind": "熏蒸",
+   "product": "56% 磷化铝片剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Chemical::马拉硫磷",
+   "type": "treated_by",
+   "dose": "空仓 1:100 稀释喷洒",
+   "kind": "空仓消毒",
+   "product": "50% 马拉硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Symptom::幼虫在麦粒内蛀食，被害粒表面留针头大小羽化孔，成虫羽化后麦粒成空壳、仅余种皮；储藏期粮堆表层可见灰黄色小飞蛾。与玉米象'成虫钻蛀、留蛀孔和粪屑'不同，麦蛾羽化孔圆而整齐。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Pathogen::麦蛾（Sitotroga cerealella），鳞翅目麦蛾科，储粮重要害虫，也可田间穗上产卵",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Condition::粮温 20-30℃、籽粒含水率高于 13% 时繁殖快；晾晒不干的麦粒、仓房密闭差、防虫线缺失的储粮受害重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Part::储藏期麦粒，幼虫蛀食籽粒内部",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Stage::储藏期周年为害，夏秋季繁殖最快；田间乳熟期即可产卵",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Measure::收后及时晒干扬净；热入仓密闭；仓房通风防湿；定期检查粮温粮情；防虫粮袋（惰性粉/硅藻土）处理。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Disease::玉米象",
+   "type": "confused_with",
+   "label": "玉米象"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Disease::谷蠹",
+   "type": "confused_with",
+   "label": "谷蠹"
+  },
+  {
+   "from": "Disease::麦蛾",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Chemical::磷化铝片剂",
+   "type": "treated_by",
+   "dose": "粮堆 3-6 克/立方米（专业熏蒸，持证操作）",
+   "kind": "熏蒸",
+   "product": "56% 磷化铝片剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Chemical::马拉硫磷",
+   "type": "treated_by",
+   "dose": "空仓 1:100 稀释喷洒",
+   "kind": "空仓消毒",
+   "product": "50% 马拉硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Symptom::成虫具明显喙（象鼻），在麦粒上咬孔产卵，幼虫在粒内蛀食，被害粒留蛀孔、成空壳并混有粪屑；粮堆发热、结露、霉变常由象甲危害诱发。与麦蛾'羽化孔圆整、无粪屑'相区别。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Pathogen::玉米象（Sitophilus zeamais），鞘翅目象甲科，储粮头号蛀食性害虫",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Condition::粮温 25-30℃、相对湿度 70% 以上繁殖最快；含水率高、杂质多、仓房渗漏的储粮受害重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Part::储藏期麦粒，成虫和幼虫均蛀食籽粒",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Stage::储藏期周年为害，夏秋季为繁殖高峰",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Measure::粮食'干燥、低温、密闭'三原则；仓房防潮防漏；新旧粮分开存放；定期检查。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Disease::麦蛾",
+   "type": "confused_with",
+   "label": "麦蛾"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Disease::谷蠹",
+   "type": "confused_with",
+   "label": "谷蠹"
+  },
+  {
+   "from": "Disease::玉米象",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Chemical::磷化铝片剂",
+   "type": "treated_by",
+   "dose": "粮堆 3-6 克/立方米（专业熏蒸，持证操作）",
+   "kind": "熏蒸",
+   "product": "56% 磷化铝片剂",
+   "order": 0
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Chemical::马拉硫磷",
+   "type": "treated_by",
+   "dose": "空仓 1:100 稀释喷洒",
+   "kind": "空仓消毒",
+   "product": "50% 马拉硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Symptom::成虫和幼虫均蛀食粮粒，被害粒成不规则空壳，粮堆中混有大量粉末状蛀屑；耐干耐热，夏秋季高温粮堆危害重，可致粮温升高、品质下降。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Pathogen::谷蠹（Rhyzopertha dominica），鞘翅目长蠹科，钻蛀性储粮害虫，耐热性强",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Condition::粮温 30-34℃ 仍能正常发育，是主要储粮害虫中最耐热的种类之一；含水率 12% 以上的储粮受害重。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Part::储藏期麦粒，蛀食籽粒成空壳并产生大量粉末",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Stage::储藏期周年为害，高温季节为高峰",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Measure::干燥低温密闭储藏；仓房防潮；定期查粮温；新粮陈粮分开。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Disease::玉米象",
+   "type": "confused_with",
+   "label": "玉米象"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Disease::麦蛾",
+   "type": "confused_with",
+   "label": "麦蛾"
+  },
+  {
+   "from": "Disease::谷蠹",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Chemical::高效氯氟氰菊酯",
+   "type": "treated_by",
+   "dose": "20-30 毫升/亩",
+   "kind": "触杀",
+   "product": "2.5% 高效氯氟氰菊酯乳油",
+   "order": 0
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Chemical::辛硫磷",
+   "type": "treated_by",
+   "dose": "40-50 毫升/亩",
+   "kind": "胃毒+触杀",
+   "product": "40% 辛硫磷乳油",
+   "order": 1
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Symptom::成虫和幼虫沿叶脉纵向取食叶肉，留下白色透明条状食痕，严重时叶片呈白条枯斑；幼虫黄绿色、体背常背负墨绿色粪便（'负泥'），极易辨认。北方麦区局部发生。",
+   "type": "has_symptom"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Pathogen::小麦负泥虫（Oulema melanopus），鞘翅目负泥虫科，幼虫背负粪便取食叶肉",
+   "type": "caused_by"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Condition::阴凉湿润、靠近林带和沟渠的麦田发生多；连作和早播田虫口高。",
+   "type": "develops_under"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Part::叶片，幼虫和成虫均取食叶肉",
+   "type": "affects_part"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Stage::拔节期—抽穗期（4 月—5 月）",
+   "type": "peak_at"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Measure::轮作倒茬；清除田边禾本科杂草；深耕灭蛹。",
+   "type": "prevented_by"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Disease::小麦粘虫",
+   "type": "confused_with",
+   "label": "小麦粘虫"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Disease::麦叶蜂",
+   "type": "confused_with",
+   "label": "麦叶蜂"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Disease::小麦蓟马",
+   "type": "confused_with",
+   "label": "小麦蓟马"
+  },
+  {
+   "from": "Disease::小麦负泥虫",
+   "to": "Reference::全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《农业昆虫学》(高等农业院校教材)",
+   "type": "cites"
+  },
+  {
+   "from": "Disease::黑穗病",
+   "to": "Disease::小麦散黑穗病",
+   "type": "alias_of",
+   "label": "小麦散黑穗病"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Disease::小麦条锈病",
+   "type": "alias_of",
+   "label": "小麦条锈病"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Disease::小麦叶锈病",
+   "type": "alias_of",
+   "label": "小麦叶锈病"
+  },
+  {
+   "from": "Disease::锈病",
+   "to": "Disease::小麦秆锈病",
+   "type": "alias_of",
+   "label": "小麦秆锈病"
+  },
+  {
+   "from": "Disease::叶斑病",
+   "to": "Disease::小麦黄斑叶枯病",
+   "type": "alias_of",
+   "label": "小麦黄斑叶枯病"
+  },
+  {
+   "from": "Disease::小麦吸浆虫",
+   "to": "Disease::麦红吸浆虫",
+   "type": "alias_of",
+   "label": "麦红吸浆虫"
+  }
+ ],
+ "built_at": "2026-12-27T06:21:53.905Z"
+}

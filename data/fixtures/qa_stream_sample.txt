@@ -1,0 +1,111 @@
+event: trace
+data: {"stage": "safety", "state": "done", "label": "正在检查输入安全…", "detail": "未发现越权指令", "meta": {}}
+
+event: trace
+data: {"stage": "understand", "state": "running", "label": "正在分析图像…", "detail": "路由改写解析提问意图与关键实体", "meta": {}}
+
+event: status
+data: 路由改写理解问题中，正在检索 CropDP-KG 子图…
+
+event: trace
+data: {"stage": "understand", "state": "done", "label": "正在分析图像…", "detail": "意图：general · 0ms", "meta": {"intent": "general", "focus": [], "took_ms": 0, "router": ""}}
+
+event: trace
+data: {"stage": "retrieve", "state": "running", "label": "正在检索知识图谱…", "detail": "实体链接 → k 跳子图抽取", "meta": {}}
+
+event: trace
+data: {"stage": "retrieve", "state": "done", "label": "正在检索知识图谱…", "detail": "命中 6 条可核查来源（命中缓存）", "meta": {"hits": 6, "took_ms": 0, "cached": true, "backend": "memory"}}
+
+event: trace
+data: {"stage": "web", "state": "skip", "label": "正在联网检索…", "detail": "本次未开启联网检索", "meta": {}}
+
+event: meta
+data: {"references": [{"disease": "锈病", "label": "锈病", "node_type": "病害", "node_id": "Disease::rust", "source": "小麦病害百科（本地知识库）", "references": "全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程", "score": 1.0, "excerpt": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。 喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈", "path": "锈病", "doses": [{"name": "三唑酮", "product": "15% 三唑酮可湿性粉剂", "dose": "80—100 克/亩", "kind": "封锁+治疗", "phi": "收获前 21 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "戊唑醇", "product": "43% 戊唑醇悬浮剂", "dose": "15—20 毫升/亩", "kind": "内吸治疗", "phi": "收获前 21 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "吡唑醚菌酯", "product": "25% 吡唑醚菌酯悬浮剂", "dose": "20—30 毫升/亩", "kind": "保护持效", "phi": "收获前 21 天停止用药（具体以登记标签为准）", "role": "药剂"}]}, {"disease": "小麦锈病（条锈/叶锈/秆锈）流行规律与监测", "label": "小麦锈病（条锈/叶锈/秆锈）流行规律与监测", "node_type": "资料文档", "node_id": "Doc::6", "source": "全国农技中心/《中国小麦锈病》", "references": "全国农技中心/《中国小麦锈病》", "score": 1.0, "excerpt": "【小麦锈病（条锈/叶锈/秆锈）流行规律与监测】三者均为空气传播的真菌病害，靠夏孢子反复侵染。条锈喜凉（10—15℃），春季返青后由发病中心向全田扩散，大流行可减产30%—50%；叶锈适温15—22℃，主要危叶片、重损旗叶；秆锈喜高温（18—25℃），危害茎秆可致倒伏白穗。监测要点：返青后“带药侦察、发现一点控制一片”，", "path": "小麦锈病（条锈/叶锈/秆锈）流行规律与监测", "doses": []}, {"disease": "锈病 · 病害专题", "label": "锈病 · 病害专题", "node_type": "资料文档", "node_id": "Doc::88", "source": "全国农技中心/中国农药信息网/NY/T标准/权威专著", "references": "全国农技中心/中国农药信息网/NY/T标准/权威专著", "score": 1.0, "excerpt": "小麦三种锈病田间鉴别要点：条锈病（Puccinia striiformis）夏孢子堆鲜黄色、小而椭圆，沿叶脉排列成整齐条带，'条锈成行'，喜凉（7-12℃），春季流行最早；叶锈病（Puccinia triticina）夏孢子堆橙褐色、圆形，在叶正面散生不成行，'叶锈乱'，适温 15-22℃，抽穗后盛发；秆锈病（Pucc", "path": "锈病 · 病害专题", "doses": []}, {"disease": "小麦", "label": "小麦", "node_type": "作物", "node_id": "Crop::wheat", "source": "本地小麦植保知识库", "references": "全国农业技术推广服务中心《小麦重大病虫害防控技术方案》", "score": 1.0, "excerpt": "小麦（Triticum aestivum）是我国主要粮食作物；本图谱覆盖其真菌病害、细菌病害、病毒病、生理性病害与主要虫害。", "path": "小麦", "doses": []}, {"disease": "白粉病", "label": "白粉病", "node_type": "病害", "node_id": "Disease::powdery_mildew", "source": "小麦病害百科（本地知识库）", "references": "全国农业技术推广服务中心《小麦重大病虫害防控技术方案》；农业农村部农药检定所·中国农药信息网(icama.org.cn)农药登记信息；农业行业标准《小麦主要病虫害防治技术规程》(NY/T)；《中国小麦病害》(中国农业出版社)", "score": 0.62, "excerpt": "叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期霉层变灰褐色并散生黑色小点（闭囊壳）。病叶光合能力下降、提早枯黄，千粒重降低。典型特征是'正面白、背面绿'，与锈病的'正反面都有粉'不同。 气温 12-25℃、相对湿度 50% 以上；偏施氮肥、群体过大、通风透光差、田间郁闭湿度大的麦田发病重。密植高肥是主要诱因。", "path": "小麦 -[所属作物]-> 白粉病", "doses": [{"name": "三唑酮", "product": "15% 三唑酮可湿性粉剂", "dose": "60-80 克/亩", "kind": "治疗+保护", "phi": "收获前 20-21 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "戊唑醇", "product": "43% 戊唑醇悬浮剂", "dose": "12-15 毫升/亩", "kind": "内吸治疗", "phi": "收获前 20-21 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "嘧菌酯", "product": "25% 嘧菌酯悬浮剂", "dose": "20-30 毫升/亩", "kind": "保护+持效", "phi": "收获前 20-21 天停止用药（具体以登记标签为准）", "role": "药剂"}]}, {"disease": "赤霉病", "label": "赤霉病", "node_type": "病害", "node_id": "Disease::fusarium_head_blight", "source": "小麦病害百科（本地知识库）", "references": "全国农业技术推广服务中心《小麦赤霉病防控技术方案》；中国农药信息网(icama.org.cn)登记信息；GB 2761 食品中真菌毒素限量；NY/T 小麦防治技术规程", "score": 0.62, "excerpt": "先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时在颖壳基部和小穗轴上产生粉红色或橙红色霉层；后期籽粒皱缩干瘪、灰白带红，并产生 DON（呕吐毒素）等真菌毒素。 抽穗扬花期连续阴雨、气温 15-30℃（最适 24-25℃）、相对湿度 85% 以上持续 3 天以上即大流行；地势低洼、秸秆还田量大、稻茬麦田风险高。 ", "path": "小麦 -[所属作物]-> 赤霉病", "doses": [{"name": "氰烯菌酯", "product": "25% 氰烯菌酯悬浮剂", "dose": "100-150 毫升/亩", "kind": "强降毒素", "phi": "收获前 21-28 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "戊唑醇", "product": "43% 戊唑醇悬浮剂", "dose": "15-20 毫升/亩", "kind": "兼降毒素", "phi": "收获前 21-28 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "多菌灵", "product": "50% 多菌灵可湿性粉剂", "dose": "100-120 克/亩", "kind": "经典保护", "phi": "收获前 21-28 天停止用药（具体以登记标签为准）", "role": "药剂"}, {"name": "氟唑菌酰羟胺", "product": "200 克/升氟唑菌酰羟胺悬浮剂", "dose": "50-65 毫升/亩", "kind": "降毒+治疗", "phi": "收获前 21-28 天停止用药（具体以登记标签为准）", "role": "药剂"}]}], "engine": "llm", "model": "zhipu/glm-4-flash", "requested_model": "auto", "graph_backend": "memory", "pipeline": "结构化知识(CropDP-KG) → 子图检索(Crop GraphRAG) → 大模型生成", "web": {"enabled": false, "engine": "", "results": [], "error": ""}, "agent": {"mode": "off", "tools": [], "ok": 0, "took_ms": 0}, "evidence": [{"id": "Disease::rust", "title": "锈病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。 喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈", "score": 1.0, "rank": 1, "retriever": "graph", "rrf_score": 1.0}, {"id": "Doc::6", "title": "小麦锈病（条锈/叶锈/秆锈）流行规律与监测", "source": "全国农技中心/《中国小麦锈病》", "node_type": "资料文档", "excerpt": "【小麦锈病（条锈/叶锈/秆锈）流行规律与监测】三者均为空气传播的真菌病害，靠夏孢子反复侵染。条锈喜凉（10—15℃），春季返青后由发病中心向全田扩散，大流行可减产30%—50%；叶锈适温15—22℃，主要危叶片、重损旗叶；秆锈喜高温（18—25℃），危害茎秆可致倒伏白穗。监测要点：返青后“带药侦察、发现一点控制一片”，", "score": 1.0, "rank": 2, "retriever": "graph", "rrf_score": 0.9839}, {"id": "Doc::88", "title": "锈病 · 病害专题", "source": "全国农技中心/中国农药信息网/NY/T标准/权威专著", "node_type": "资料文档", "excerpt": "小麦三种锈病田间鉴别要点：条锈病（Puccinia striiformis）夏孢子堆鲜黄色、小而椭圆，沿叶脉排列成整齐条带，'条锈成行'，喜凉（7-12℃），春季流行最早；叶锈病（Puccinia triticina）夏孢子堆橙褐色、圆形，在叶正面散生不成行，'叶锈乱'，适温 15-22℃，抽穗后盛发；秆锈病（Pucc", "score": 1.0, "rank": 3, "retriever": "graph", "rrf_score": 0.9683}, {"id": "Crop::wheat", "title": "小麦", "source": "本地小麦植保知识库", "node_type": "作物", "excerpt": "小麦（Triticum aestivum）是我国主要粮食作物；本图谱覆盖其真菌病害、细菌病害、病毒病、生理性病害与主要虫害。", "score": 1.0, "rank": 4, "retriever": "graph", "rrf_score": 0.9531}, {"id": "Disease::powdery_mildew", "title": "白粉病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期霉层变灰褐色并散生黑色小点（闭囊壳）。病叶光合能力下降、提早枯黄，千粒重降低。典型特征是'正面白、背面绿'，与锈病的'正反面都有粉'不同。 气温 12-25℃、相对湿度 50% 以上；偏施氮肥、群体过大、通风透光差、田间郁闭湿度大的麦田发病重。密植高肥是主要诱因。", "score": 0.62, "rank": 5, "retriever": "graph", "rrf_score": 0.9385}, {"id": "Disease::fusarium_head_blight", "title": "赤霉病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时在颖壳基部和小穗轴上产生粉红色或橙红色霉层；后期籽粒皱缩干瘪、灰白带红，并产生 DON（呕吐毒素）等真菌毒素。 抽穗扬花期连续阴雨、气温 15-30℃（最适 24-25℃）、相对湿度 85% 以上持续 3 天以上即大流行；地势低洼、秸秆还田量大、稻茬麦田风险高。 ", "score": 0.62, "rank": 6, "retriever": "graph", "rrf_score": 0.9242}], "retrieval": {"mode": "hybrid", "graph_hits": 6, "text_hits": 7, "took_ms": 67}, "safety": {"risk": "low", "categories": []}}
+
+event: trace
+data: {"stage": "generate", "state": "running", "label": "正在生成答案…", "detail": "模型 zhipu/glm-4-flash · 注入 6 条图谱事实", "meta": {}}
+
+event: status
+data: 已命中知识来源，正在生成回答…
+
+event: token
+data: 锈病要早发现早封锁：见中心病株马上打药围住，全田
+
+event: token
+data: 达标后用三唑酮或戊唑醇喷雾，隔7—10天连喷2—
+
+event: token
+data: 3次，就能压住。
+data: 
+data: ### 一、怎么认
+data: 叶面或茎
+
+event: token
+data: 秆上长橙黄到红褐色的粉疱，一碰就掉粉。条锈沿叶脉
+
+event: token
+data: 排成鲜黄细线条，叶锈是散生的橘红疱、不成行，秆锈
+
+event: token
+data: 在茎秆上是大疱斑、表皮撕裂翻卷。
+data: 
+data: ### 二、
+
+event: token
+data: 什么时候防、什么条件下重
+data: 返青后常下田转，“发现
+
+event: token
+data: 一点、控制一片”，见中心病株立即封锁打药。全田达
+
+event: token
+data: 标就普治：条锈病叶率1%、叶锈5%—10%、秆锈
+
+event: token
+data: 病秆率1%—5%。天凉湿、夜里结露、麦苗密、氮肥
+
+event: token
+data: 偏多、低洼田最容易爆发。
+data: 
+data: ### 三、怎么打
+data: 
+
+event: token
+data: 每亩用15%三唑酮可湿性粉剂80—100克，或4
+
+event: token
+data: 3%戊唑醇悬浮剂15—20毫升，兑水均匀喷雾，叶
+
+event: token
+data: 片正反面打透。隔7—10天打一次，看病情连喷2—
+
+event: token
+data: 3次。也可用25%吡唑醚菌酯悬浮剂每亩20—30
+
+event: token
+data: 毫升做保护，和三唑类药轮着用。
+data: 
+data: ### 四、打
+
+event: token
+data: 完注意什么
+data: 收获前21天停止用药，具体以农药标签
+
+event: token
+data: 为准。别老用同一种药，轮换着打，免得病菌产生抗性
+
+event: token
+data: 。打完几天再复查，没压住就按间隔接着打；平时选抗
+
+event: token
+data: 病品种、适期播种防旺长、播前药剂拌种，能少发病。
+
+event: trace
+data: {"stage": "generate", "state": "done", "label": "正在生成答案…", "detail": "模型 custom_scnet/GLM-5.3-Flash（命中协作缓存） · 480 字", "meta": {"model": "custom_scnet/GLM-5.3-Flash", "chars": 480, "took_ms": 0, "cache_hit": true, "partial": false}}
+
+event: trace
+data: {"stage": "guard", "state": "skip", "label": "正在校验用药合规…", "detail": "未绑定合规校验模型，本条未做合规校验", "meta": {}}
+
+event: done
+data: {"chars": 480, "qa_id": 41, "engine": "llm", "model": "custom_scnet/GLM-5.3-Flash", "graph_backend": "memory", "collab": {"router": "", "main": "custom_scnet/GLM-5.3-Flash", "guard": "", "guard_verdict": "", "revised": false, "cache_hit": true, "issues": [], "took_ms": 0, "roles": {"router": {"label": "路由改写（轻量·查询改写与意图识别）", "desc": "改写查询与意图识别，短输出", "entry": "", "provider": "", "provider_label": "", "model": "", "active": false, "configured": false, "probe": {}}, "main": {"label": "主生成（领域·知识图谱为底座生成回答）", "desc": "以知识图谱子图为事实底座生成回答", "entry": "", "provider": "", "provider_label": "", "model": "", "active": false, "configured": false, "probe": {}}, "guard": {"label": "合规校验（用药/剂量合规，按需触发）", "desc": "用药/剂量合规校验，按需触发", "entry": "", "provider": "", "provider_label": "", "model": "", "active": false, "configured": false, "probe": {}}, "cache": {"size": 1, "ttl": 1800}}}, "partial": false, "trace": {"domain": "plant", "stages": [{"stage": "understand", "label": "正在分析图像…", "detail": "意图：general", "took_ms": 0}, {"stage": "retrieve", "label": "正在检索知识图谱…", "detail": "命中 6 条知识来源（缓存）", "took_ms": 0}, {"stage": "web", "label": "正在联网检索…", "detail": "未启用或不可用，仅用本地知识库", "took_ms": 0}, {"stage": "generate", "label": "正在生成答案…", "detail": "模型 custom_scnet/GLM-5.3-Flash（命中蒸馏缓存）", "took_ms": 0}, {"stage": "guard", "label": "正在校验用药合规…", "detail": "合规校验：已跳过", "took_ms": 0}], "web_enabled": false, "distilled": false, "has_weather": true, "refs": 6}, "agent": {"mode": "off", "tools": [], "took_ms": 0}, "confidence": {"score": 0.925, "level": "高", "basis": {"evidence": 1.0, "coverage": 1.0, "safety": 0.75, "refs": 6, "chars": 480}}, "evidence": [{"id": "Disease::rust", "title": "锈病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。 喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈", "score": 1.0, "rank": 1, "retriever": "graph", "rrf_score": 1.0}, {"id": "Doc::6", "title": "小麦锈病（条锈/叶锈/秆锈）流行规律与监测", "source": "全国农技中心/《中国小麦锈病》", "node_type": "资料文档", "excerpt": "【小麦锈病（条锈/叶锈/秆锈）流行规律与监测】三者均为空气传播的真菌病害，靠夏孢子反复侵染。条锈喜凉（10—15℃），春季返青后由发病中心向全田扩散，大流行可减产30%—50%；叶锈适温15—22℃，主要危叶片、重损旗叶；秆锈喜高温（18—25℃），危害茎秆可致倒伏白穗。监测要点：返青后“带药侦察、发现一点控制一片”，", "score": 1.0, "rank": 2, "retriever": "graph", "rrf_score": 0.9839}, {"id": "Doc::88", "title": "锈病 · 病害专题", "source": "全国农技中心/中国农药信息网/NY/T标准/权威专著", "node_type": "资料文档", "excerpt": "小麦三种锈病田间鉴别要点：条锈病（Puccinia striiformis）夏孢子堆鲜黄色、小而椭圆，沿叶脉排列成整齐条带，'条锈成行'，喜凉（7-12℃），春季流行最早；叶锈病（Puccinia triticina）夏孢子堆橙褐色、圆形，在叶正面散生不成行，'叶锈乱'，适温 15-22℃，抽穗后盛发；秆锈病（Pucc", "score": 1.0, "rank": 3, "retriever": "graph", "rrf_score": 0.9683}, {"id": "Crop::wheat", "title": "小麦", "source": "本地小麦植保知识库", "node_type": "作物", "excerpt": "小麦（Triticum aestivum）是我国主要粮食作物；本图谱覆盖其真菌病害、细菌病害、病毒病、生理性病害与主要虫害。", "score": 1.0, "rank": 4, "retriever": "graph", "rrf_score": 0.9531}, {"id": "Disease::powdery_mildew", "title": "白粉病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "叶面先出现白色绒絮状霉斑，逐渐扩大连片形成白色粉层，后期霉层变灰褐色并散生黑色小点（闭囊壳）。病叶光合能力下降、提早枯黄，千粒重降低。典型特征是'正面白、背面绿'，与锈病的'正反面都有粉'不同。 气温 12-25℃、相对湿度 50% 以上；偏施氮肥、群体过大、通风透光差、田间郁闭湿度大的麦田发病重。密植高肥是主要诱因。", "score": 0.62, "rank": 5, "retriever": "graph", "rrf_score": 0.9385}, {"id": "Disease::fusarium_head_blight", "title": "赤霉病", "source": "小麦病害百科（本地知识库）", "node_type": "病害", "excerpt": "先在个别小穗基部出现水渍状褐色斑，迅速扩展至整穗，潮湿时在颖壳基部和小穗轴上产生粉红色或橙红色霉层；后期籽粒皱缩干瘪、灰白带红，并产生 DON（呕吐毒素）等真菌毒素。 抽穗扬花期连续阴雨、气温 15-30℃（最适 24-25℃）、相对湿度 85% 以上持续 3 天以上即大流行；地势低洼、秸秆还田量大、稻茬麦田风险高。 ", "score": 0.62, "rank": 6, "retriever": "graph", "rrf_score": 0.9242}], "web": {"enabled": false, "engine": "", "count": 0}}
+

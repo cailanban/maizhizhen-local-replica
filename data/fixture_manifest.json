@@ -1,0 +1,1101 @@
+[
+  {
+    "path": "/",
+    "url": "https://maizhizhennongyepingtai.cloud/",
+    "status": 200,
+    "bytes": 3179,
+    "file": ".json"
+  },
+  {
+    "path": "/api/admin/clip/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/clip/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__clip__status.json"
+  },
+  {
+    "path": "/api/admin/consult-threads",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/consult-threads?status=&q=&trash=0&page=1&page_size=10",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__consult-threads.json"
+  },
+  {
+    "path": "/api/admin/consult-threads/{tid}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/consult-threads/1?reveal=0",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__consult-threads__{tid}.json"
+  },
+  {
+    "path": "/api/admin/distillation/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/distillation/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__distillation__stats.json"
+  },
+  {
+    "path": "/api/admin/edge_ft/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/edge_ft/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__edge_ft__status.json"
+  },
+  {
+    "path": "/api/admin/federation/deltas",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/federation/deltas",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__federation__deltas.json"
+  },
+  {
+    "path": "/api/admin/federation/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/federation/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__federation__stats.json"
+  },
+  {
+    "path": "/api/admin/feedback",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/feedback?status=&role=&keyword=&page=1&page_size=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__feedback.json"
+  },
+  {
+    "path": "/api/admin/feedback/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/feedback/summary",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__feedback__summary.json"
+  },
+  {
+    "path": "/api/admin/feedback/{feedback_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/feedback/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__feedback__{feedback_id}.json"
+  },
+  {
+    "path": "/api/admin/fewshot/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/fewshot/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__fewshot__status.json"
+  },
+  {
+    "path": "/api/admin/gnn/predict",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/gnn/predict?q=&top_k=3",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__gnn__predict.json"
+  },
+  {
+    "path": "/api/admin/gnn/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/gnn/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__gnn__status.json"
+  },
+  {
+    "path": "/api/admin/housekeeping/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/housekeeping/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__housekeeping__status.json"
+  },
+  {
+    "path": "/api/admin/kg/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/kg/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__kg__stats.json"
+  },
+  {
+    "path": "/api/admin/llm",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/llm",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__llm.json"
+  },
+  {
+    "path": "/api/admin/llm/custom",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/llm/custom",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__llm__custom.json"
+  },
+  {
+    "path": "/api/admin/logs",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/logs?limit=50&action=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__logs.json"
+  },
+  {
+    "path": "/api/admin/logs/trash",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/logs/trash?limit=100",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__logs__trash.json"
+  },
+  {
+    "path": "/api/admin/policies/autocollect",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/policies/autocollect",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__policies__autocollect.json"
+  },
+  {
+    "path": "/api/admin/policies/list",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/policies/list?status=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__policies__list.json"
+  },
+  {
+    "path": "/api/admin/policies/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/policies/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__policies__stats.json"
+  },
+  {
+    "path": "/api/admin/policies/{pid}/versions",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/policies/1/versions",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__policies__{pid}__versions.json"
+  },
+  {
+    "path": "/api/admin/policies/{pid}/versions/{version}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/policies/1/versions/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__policies__{pid}__versions__{version}.json"
+  },
+  {
+    "path": "/api/admin/station-applications",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-applications?status=pending&keyword=&page=1&page_size=10",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-applications.json"
+  },
+  {
+    "path": "/api/admin/station-applications/{app_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-applications/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-applications__{app_id}.json"
+  },
+  {
+    "path": "/api/admin/station-applications/{app_id}/materials/{idx}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-applications/1/materials/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-applications__{app_id}__materials__{idx}.json"
+  },
+  {
+    "path": "/api/admin/station-archives",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-archives?keyword=&page=1&page_size=10",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-archives.json"
+  },
+  {
+    "path": "/api/admin/station-archives/{archive_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-archives/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-archives__{archive_id}.json"
+  },
+  {
+    "path": "/api/admin/station-archives/{archive_id}/files/{idx}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/station-archives/1/files/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__station-archives__{archive_id}__files__{idx}.json"
+  },
+  {
+    "path": "/api/admin/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/summary",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__summary.json"
+  },
+  {
+    "path": "/api/admin/users",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/users?page=1&page_size=10&keyword=&role=&active=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__users.json"
+  },
+  {
+    "path": "/api/admin/users/{user_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/admin/users/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__admin__users__{user_id}.json"
+  },
+  {
+    "path": "/api/ai-hub/mcp-status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/ai-hub/mcp-status",
+    "status": 403,
+    "bytes": 45,
+    "file": "api__ai-hub__mcp-status.json"
+  },
+  {
+    "path": "/api/ai-hub/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/ai-hub/overview",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__ai-hub__overview.json"
+  },
+  {
+    "path": "/api/ai-hub/retrieval-eval",
+    "url": "https://maizhizhennongyepingtai.cloud/api/ai-hub/retrieval-eval?k=3&limit=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__ai-hub__retrieval-eval.json"
+  },
+  {
+    "path": "/api/ai-hub/timeline",
+    "url": "https://maizhizhennongyepingtai.cloud/api/ai-hub/timeline?limit=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__ai-hub__timeline.json"
+  },
+  {
+    "path": "/api/analytics/confidence",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/confidence?days=90",
+    "status": 200,
+    "bytes": 281,
+    "file": "api__analytics__confidence.json"
+  },
+  {
+    "path": "/api/analytics/disease",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/disease?days=90",
+    "status": 200,
+    "bytes": 32,
+    "file": "api__analytics__disease.json"
+  },
+  {
+    "path": "/api/analytics/engines",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/engines?days=90",
+    "status": 200,
+    "bytes": 22,
+    "file": "api__analytics__engines.json"
+  },
+  {
+    "path": "/api/analytics/hourly",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/hourly?days=90",
+    "status": 200,
+    "bytes": 539,
+    "file": "api__analytics__hourly.json"
+  },
+  {
+    "path": "/api/analytics/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/overview?days=30",
+    "status": 200,
+    "bytes": 239,
+    "file": "api__analytics__overview.json"
+  },
+  {
+    "path": "/api/analytics/plots",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/plots?days=180&limit=10",
+    "status": 200,
+    "bytes": 23,
+    "file": "api__analytics__plots.json"
+  },
+  {
+    "path": "/api/analytics/region",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/region?days=180",
+    "status": 200,
+    "bytes": 76,
+    "file": "api__analytics__region.json"
+  },
+  {
+    "path": "/api/analytics/trend",
+    "url": "https://maizhizhennongyepingtai.cloud/api/analytics/trend?days=30&top=5",
+    "status": 200,
+    "bytes": 1397,
+    "file": "api__analytics__trend.json"
+  },
+  {
+    "path": "/api/auth/account/impact",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/account/impact",
+    "status": 200,
+    "bytes": 209,
+    "file": "api__auth__account__impact.json"
+  },
+  {
+    "path": "/api/auth/bindings",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/bindings",
+    "status": 200,
+    "bytes": 1086,
+    "file": "api__auth__bindings.json"
+  },
+  {
+    "path": "/api/auth/channels/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/channels/status",
+    "status": 200,
+    "bytes": 305,
+    "file": "api__auth__channels__status.json"
+  },
+  {
+    "path": "/api/auth/human-token",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/human-token",
+    "status": 200,
+    "bytes": 130,
+    "file": "api__auth__human-token.json"
+  },
+  {
+    "path": "/api/auth/logs",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/logs?limit=15",
+    "status": 200,
+    "bytes": 2,
+    "file": "api__auth__logs.json"
+  },
+  {
+    "path": "/api/auth/me",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/me",
+    "status": 200,
+    "bytes": 404,
+    "file": "api__auth__me.json"
+  },
+  {
+    "path": "/api/auth/roles",
+    "url": "https://maizhizhennongyepingtai.cloud/api/auth/roles",
+    "status": 200,
+    "bytes": 548,
+    "file": "api__auth__roles.json"
+  },
+  {
+    "path": "/api/consult/experts",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/experts",
+    "status": 200,
+    "bytes": 81,
+    "file": "api__consult__experts.json"
+  },
+  {
+    "path": "/api/consult/my/contacts",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/my/contacts",
+    "status": 200,
+    "bytes": 89,
+    "file": "api__consult__my__contacts.json"
+  },
+  {
+    "path": "/api/consult/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/summary",
+    "status": 200,
+    "bytes": 99,
+    "file": "api__consult__summary.json"
+  },
+  {
+    "path": "/api/consult/threads",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/threads?status=&q=&limit=50&trash=0",
+    "status": 200,
+    "bytes": 14,
+    "file": "api__consult__threads.json"
+  },
+  {
+    "path": "/api/consult/threads/{tid}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/threads/1?reveal=0",
+    "status": 403,
+    "bytes": 61,
+    "file": "api__consult__threads__{tid}.json"
+  },
+  {
+    "path": "/api/consult/threads/{tid}/messages",
+    "url": "https://maizhizhennongyepingtai.cloud/api/consult/threads/1/messages?after=0&reveal=0",
+    "status": 403,
+    "bytes": 49,
+    "file": "api__consult__threads__{tid}__messages.json"
+  },
+  {
+    "path": "/api/dashboard/health",
+    "url": "https://maizhizhennongyepingtai.cloud/api/dashboard/health",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__dashboard__health.json"
+  },
+  {
+    "path": "/api/dashboard/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/dashboard/stats?days=30&disease=&region=&engine=&user=&date=&conf=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__dashboard__stats.json"
+  },
+  {
+    "path": "/api/detect-params",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params.json"
+  },
+  {
+    "path": "/api/detect-params/server-info",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params/server-info",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params__server-info.json"
+  },
+  {
+    "path": "/api/detect-params/train/scripts",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params/train/scripts",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params__train__scripts.json"
+  },
+  {
+    "path": "/api/detect-params/train/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params/train/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params__train__status.json"
+  },
+  {
+    "path": "/api/detect-params/weights",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params/weights",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params__weights.json"
+  },
+  {
+    "path": "/api/detect-params/weights/promotions",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect-params/weights/promotions",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__detect-params__weights__promotions.json"
+  },
+  {
+    "path": "/api/detect/disease/{name}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect/disease/%E8%B5%A4%E9%9C%89%E7%97%85",
+    "status": 200,
+    "bytes": 3509,
+    "file": "api__detect__disease__{name}.json"
+  },
+  {
+    "path": "/api/detect/diseases",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect/diseases",
+    "status": 200,
+    "bytes": 64330,
+    "file": "api__detect__diseases.json"
+  },
+  {
+    "path": "/api/detect/engine",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect/engine",
+    "status": 200,
+    "bytes": 8585,
+    "file": "api__detect__engine.json"
+  },
+  {
+    "path": "/api/detect/samples",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect/samples",
+    "status": 200,
+    "bytes": 2382,
+    "file": "api__detect__samples.json"
+  },
+  {
+    "path": "/api/detect/search",
+    "url": "https://maizhizhennongyepingtai.cloud/api/detect/search?q=&limit=6",
+    "status": 200,
+    "bytes": 69,
+    "file": "api__detect__search.json"
+  },
+  {
+    "path": "/api/docs/endpoints",
+    "url": "https://maizhizhennongyepingtai.cloud/api/docs/endpoints",
+    "status": 200,
+    "bytes": 50555,
+    "file": "api__docs__endpoints.json"
+  },
+  {
+    "path": "/api/feedback/mine",
+    "url": "https://maizhizhennongyepingtai.cloud/api/feedback/mine",
+    "status": 200,
+    "bytes": 91,
+    "file": "api__feedback__mine.json"
+  },
+  {
+    "path": "/api/gis/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/gis/overview?days=90&disease=&region=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__gis__overview.json"
+  },
+  {
+    "path": "/api/history/detection/trash",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/detection/trash?page=1&page_size=20",
+    "status": 200,
+    "bytes": 46,
+    "file": "api__history__detection__trash.json"
+  },
+  {
+    "path": "/api/history/detection/{log_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/detection/1",
+    "status": 403,
+    "bytes": 37,
+    "file": "api__history__detection__{log_id}.json"
+  },
+  {
+    "path": "/api/history/detections",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/detections?page=1&page_size=10&disease=&region=&engine=&conf=&user=&start=&end=&keyword=",
+    "status": 200,
+    "bytes": 46,
+    "file": "api__history__detections.json"
+  },
+  {
+    "path": "/api/history/export",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/export?disease=&region=&engine=&conf=&user=&keyword=&start=&end=",
+    "status": 200,
+    "bytes": 69,
+    "file": "api__history__export.json"
+  },
+  {
+    "path": "/api/history/location-archive",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/location-archive?page=1&page_size=20&region=&q=&disease=&engine=&date=&conf=&user=",
+    "status": 200,
+    "bytes": 46,
+    "file": "api__history__location-archive.json"
+  },
+  {
+    "path": "/api/history/location-archive/groups",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/location-archive/groups?disease=&engine=&date=&conf=&user=&q=",
+    "status": 200,
+    "bytes": 48,
+    "file": "api__history__location-archive__groups.json"
+  },
+  {
+    "path": "/api/history/pool",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/pool?status=&strategy=least_confident&limit=100",
+    "status": 403,
+    "bytes": 67,
+    "file": "api__history__pool.json"
+  },
+  {
+    "path": "/api/history/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/history/stats?days=30&region=&disease=&engine=&conf=&user=",
+    "status": 200,
+    "bytes": 1096,
+    "file": "api__history__stats.json"
+  },
+  {
+    "path": "/api/insight/ask",
+    "url": "https://maizhizhennongyepingtai.cloud/api/insight/ask?q=&days=30&disease=&region=&engine=&user=&date=&conf=",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__insight__ask.json"
+  },
+  {
+    "path": "/api/insight/decision",
+    "url": "https://maizhizhennongyepingtai.cloud/api/insight/decision?days=90&plot_ids=&disease=&region=&delay_days=0&coverage=100&cost_per_mu=14&yield_kg=450&price=2.4&efficacy=0.72",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__insight__decision.json"
+  },
+  {
+    "path": "/api/insight/topics",
+    "url": "https://maizhizhennongyepingtai.cloud/api/insight/topics",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__insight__topics.json"
+  },
+  {
+    "path": "/api/learning/annotations",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/annotations?limit=50",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__annotations.json"
+  },
+  {
+    "path": "/api/learning/annotators",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/annotators",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__annotators.json"
+  },
+  {
+    "path": "/api/learning/models",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/models?limit=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__models.json"
+  },
+  {
+    "path": "/api/learning/models/{version_id}/guard",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/models/1/guard",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__models__{version_id}__guard.json"
+  },
+  {
+    "path": "/api/learning/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/overview?light=false",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__overview.json"
+  },
+  {
+    "path": "/api/learning/pool-health",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/pool-health",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__pool-health.json"
+  },
+  {
+    "path": "/api/learning/pool-stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/pool-stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__pool-stats.json"
+  },
+  {
+    "path": "/api/learning/train-status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/learning/train-status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__learning__train-status.json"
+  },
+  {
+    "path": "/api/lesions/by-image/{image_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/lesions/by-image/1",
+    "status": 404,
+    "bytes": 46,
+    "file": "api__lesions__by-image__{image_id}.json"
+  },
+  {
+    "path": "/api/lesions/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/lesions/summary?days=90&region=",
+    "status": 200,
+    "bytes": 124,
+    "file": "api__lesions__summary.json"
+  },
+  {
+    "path": "/api/notifications/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/notifications/summary",
+    "status": 200,
+    "bytes": 73,
+    "file": "api__notifications__summary.json"
+  },
+  {
+    "path": "/api/plots",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots?status=&keyword=&page=1&page_size=20",
+    "status": 200,
+    "bytes": 46,
+    "file": "api__plots.json"
+  },
+  {
+    "path": "/api/plots/archived/list",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/archived/list",
+    "status": 200,
+    "bytes": 22,
+    "file": "api__plots__archived__list.json"
+  },
+  {
+    "path": "/api/plots/delete-requests/list",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/delete-requests/list",
+    "status": 200,
+    "bytes": 24,
+    "file": "api__plots__delete-requests__list.json"
+  },
+  {
+    "path": "/api/plots/edit-requests/list",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/edit-requests/list",
+    "status": 200,
+    "bytes": 24,
+    "file": "api__plots__edit-requests__list.json"
+  },
+  {
+    "path": "/api/plots/{plot_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/1",
+    "status": 403,
+    "bytes": 91,
+    "file": "api__plots__{plot_id}.json"
+  },
+  {
+    "path": "/api/plots/{plot_id}/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/1/summary?days=90",
+    "status": 403,
+    "bytes": 91,
+    "file": "api__plots__{plot_id}__summary.json"
+  },
+  {
+    "path": "/api/plots/{plot_id}/timeline",
+    "url": "https://maizhizhennongyepingtai.cloud/api/plots/1/timeline?limit=50",
+    "status": 403,
+    "bytes": 91,
+    "file": "api__plots__{plot_id}__timeline.json"
+  },
+  {
+    "path": "/api/policies",
+    "url": "https://maizhizhennongyepingtai.cloud/api/policies?region=&category=&keyword=",
+    "status": 200,
+    "bytes": 3931,
+    "file": "api__policies.json"
+  },
+  {
+    "path": "/api/policies/",
+    "url": "https://maizhizhennongyepingtai.cloud/api/policies/?region=&category=&keyword=",
+    "status": 200,
+    "bytes": 3931,
+    "file": "api__policies.json"
+  },
+  {
+    "path": "/api/policies/meta",
+    "url": "https://maizhizhennongyepingtai.cloud/api/policies/meta",
+    "status": 200,
+    "bytes": 588,
+    "file": "api__policies__meta.json"
+  },
+  {
+    "path": "/api/policies/search",
+    "url": "https://maizhizhennongyepingtai.cloud/api/policies/search?q=1&top_k=5",
+    "status": 200,
+    "bytes": 1018,
+    "file": "api__policies__search.json"
+  },
+  {
+    "path": "/api/policies/{pid}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/policies/1",
+    "status": 404,
+    "bytes": 43,
+    "file": "api__policies__{pid}.json"
+  },
+  {
+    "path": "/api/public/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/public/stats",
+    "status": 200,
+    "bytes": 213,
+    "file": "api__public__stats.json"
+  },
+  {
+    "path": "/api/qa/history",
+    "url": "https://maizhizhennongyepingtai.cloud/api/qa/history?limit=20",
+    "status": 200,
+    "bytes": 2,
+    "file": "api__qa__history.json"
+  },
+  {
+    "path": "/api/qa/history/{qa_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/qa/history/1",
+    "status": 403,
+    "bytes": 52,
+    "file": "api__qa__history__{qa_id}.json"
+  },
+  {
+    "path": "/api/qa/models",
+    "url": "https://maizhizhennongyepingtai.cloud/api/qa/models",
+    "status": 200,
+    "bytes": 1645,
+    "file": "api__qa__models.json"
+  },
+  {
+    "path": "/api/qa/web-search",
+    "url": "https://maizhizhennongyepingtai.cloud/api/qa/web-search?q=1&max_results=6",
+    "status": 200,
+    "bytes": 1351,
+    "file": "api__qa__web-search.json"
+  },
+  {
+    "path": "/api/qa/web-search/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/qa/web-search/status",
+    "status": 200,
+    "bytes": 295,
+    "file": "api__qa__web-search__status.json"
+  },
+  {
+    "path": "/api/region/bounds/coverage",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/bounds/coverage",
+    "status": 200,
+    "bytes": 243,
+    "file": "api__region__bounds__coverage.json"
+  },
+  {
+    "path": "/api/region/children",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/children?parent_code=&level=0",
+    "status": 200,
+    "bytes": 3352,
+    "file": "api__region__children.json"
+  },
+  {
+    "path": "/api/region/detail",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/detail?code=1",
+    "status": 422,
+    "bytes": 147,
+    "file": "api__region__detail.json"
+  },
+  {
+    "path": "/api/region/locate",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/locate?province=&city=&county=&town=&address=",
+    "status": 200,
+    "bytes": 281,
+    "file": "api__region__locate.json"
+  },
+  {
+    "path": "/api/region/reverse",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/reverse?lat=34.75&lon=113.63&limit=5",
+    "status": 200,
+    "bytes": 1279,
+    "file": "api__region__reverse.json"
+  },
+  {
+    "path": "/api/region/reverse/town",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/reverse/town?lat=34.75&lon=113.63&county_code=",
+    "status": 200,
+    "bytes": 703,
+    "file": "api__region__reverse__town.json"
+  },
+  {
+    "path": "/api/region/search",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/search?keyword=&level=0&limit=20",
+    "status": 422,
+    "bytes": 148,
+    "file": "api__region__search.json"
+  },
+  {
+    "path": "/api/region/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/stats",
+    "status": 200,
+    "bytes": 544,
+    "file": "api__region__stats.json"
+  },
+  {
+    "path": "/api/region/tree",
+    "url": "https://maizhizhennongyepingtai.cloud/api/region/tree",
+    "status": 200,
+    "bytes": 3542,
+    "file": "api__region__tree.json"
+  },
+  {
+    "path": "/api/security-center/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/security-center/overview",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__security-center__overview.json"
+  },
+  {
+    "path": "/api/spray/tasks",
+    "url": "https://maizhizhennongyepingtai.cloud/api/spray/tasks?status=&page=1&page_size=20",
+    "status": 200,
+    "bytes": 46,
+    "file": "api__spray__tasks.json"
+  },
+  {
+    "path": "/api/spray/window",
+    "url": "https://maizhizhennongyepingtai.cloud/api/spray/window?date=",
+    "status": 200,
+    "bytes": 275,
+    "file": "api__spray__window.json"
+  },
+  {
+    "path": "/api/system/service-status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/system/service-status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__system__service-status.json"
+  },
+  {
+    "path": "/api/trash/items",
+    "url": "https://maizhizhennongyepingtai.cloud/api/trash/items?kind=logs&limit=100",
+    "status": 200,
+    "bytes": 36,
+    "file": "api__trash__items.json"
+  },
+  {
+    "path": "/api/trash/summary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/trash/summary",
+    "status": 200,
+    "bytes": 301,
+    "file": "api__trash__summary.json"
+  },
+  {
+    "path": "/api/uav/adapters",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/adapters",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__adapters.json"
+  },
+  {
+    "path": "/api/uav/compliance/{mission_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/compliance/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__compliance__{mission_id}.json"
+  },
+  {
+    "path": "/api/uav/dashboard",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/dashboard?level=village",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__dashboard.json"
+  },
+  {
+    "path": "/api/uav/devices",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/devices",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__devices.json"
+  },
+  {
+    "path": "/api/uav/dji/topology",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/dji/topology",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__dji__topology.json"
+  },
+  {
+    "path": "/api/uav/ingest/log",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/ingest/log?limit=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__ingest__log.json"
+  },
+  {
+    "path": "/api/uav/mission/{mission_id}",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/mission/1",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__mission__{mission_id}.json"
+  },
+  {
+    "path": "/api/uav/missions",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/missions?status=&page=1&page_size=20",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__missions.json"
+  },
+  {
+    "path": "/api/uav/mqtt/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/mqtt/status",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__mqtt__status.json"
+  },
+  {
+    "path": "/api/uav/overview",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/overview",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__overview.json"
+  },
+  {
+    "path": "/api/uav/plot/{plot_id}/boundary",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/plot/1/boundary",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__plot__{plot_id}__boundary.json"
+  },
+  {
+    "path": "/api/uav/plots/nearby",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/plots/nearby?latitude=34.75&longitude=113.63&crs=wgs84&radius_m=3000&limit=8",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__plots__nearby.json"
+  },
+  {
+    "path": "/api/uav/region/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/region/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__region__stats.json"
+  },
+  {
+    "path": "/api/uav/roadmap",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/roadmap",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__roadmap.json"
+  },
+  {
+    "path": "/api/uav/upload/stats",
+    "url": "https://maizhizhennongyepingtai.cloud/api/uav/upload/stats",
+    "status": 403,
+    "bytes": 46,
+    "file": "api__uav__upload__stats.json"
+  },
+  {
+    "path": "/api/vision/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/vision/status",
+    "status": 200,
+    "bytes": 923,
+    "file": "api__vision__status.json"
+  },
+  {
+    "path": "/api/voice/status",
+    "url": "https://maizhizhennongyepingtai.cloud/api/voice/status",
+    "status": 200,
+    "bytes": 378,
+    "file": "api__voice__status.json"
+  },
+  {
+    "path": "/api/weather/advice",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/advice",
+    "status": 200,
+    "bytes": 573,
+    "file": "api__weather__advice.json"
+  },
+  {
+    "path": "/api/weather/alarms",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/alarms?province=&limit=6",
+    "status": 200,
+    "bytes": 1590,
+    "file": "api__weather__alarms.json"
+  },
+  {
+    "path": "/api/weather/cities",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/cities?keyword=&count=12&full=false",
+    "status": 200,
+    "bytes": 8120,
+    "file": "api__weather__cities.json"
+  },
+  {
+    "path": "/api/weather/compare",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/compare?city=34.7466%2C113.6254&dates=&refresh=false",
+    "status": 200,
+    "bytes": 25282,
+    "file": "api__weather__compare.json"
+  },
+  {
+    "path": "/api/weather/disasters",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/disasters?city=34.7466%2C113.6254&refresh=false",
+    "status": 200,
+    "bytes": 7069,
+    "file": "api__weather__disasters.json"
+  },
+  {
+    "path": "/api/weather/diseases",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/diseases",
+    "status": 200,
+    "bytes": 38530,
+    "file": "api__weather__diseases.json"
+  },
+  {
+    "path": "/api/weather/forecast",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/forecast?city=34.7466%2C113.6254&days=16&refresh=false",
+    "status": 200,
+    "bytes": 4657,
+    "file": "api__weather__forecast.json"
+  },
+  {
+    "path": "/api/weather/public/brief",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/public/brief?city=34.7466%2C113.6254&alarm_limit=4&refresh=false",
+    "status": 200,
+    "bytes": 3409,
+    "file": "api__weather__public__brief.json"
+  },
+  {
+    "path": "/api/weather/risk",
+    "url": "https://maizhizhennongyepingtai.cloud/api/weather/risk?disease=%E8%B5%A4%E9%9C%89%E7%97%85&city=34.7466%2C113.6254&dates=&days=16&refresh=false",
+    "status": 200,
+    "bytes": 18838,
+    "file": "api__weather__risk.json"
+  },
+  {
+    "path": "/health",
+    "url": "https://maizhizhennongyepingtai.cloud/health",
+    "status": 200,
+    "bytes": 9574,
+    "file": "health.json"
+  }
+]

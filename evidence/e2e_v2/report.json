@@ -1,0 +1,71 @@
+{
+  "version": "v2.2.0",
+  "tests": [
+    {
+      "name": "登录页演示账号一键填充并登录",
+      "ok": true,
+      "detail": {
+        "uval": "admin",
+        "finalUrl": "http://127.0.0.1:4173/#/"
+      }
+    },
+    {
+      "name": "典型样例真实 YOLO 推理出结果",
+      "ok": true,
+      "detail": {
+        "snippet": "诊断结论 | 模型置信 69% | 👀 | 发现「小麦条锈病」，建议再确认一下 | 把握只有 69%，可能是病斑不典型或拍摄角度问题。建议框选病斑区域重新识别，或去问农技助手，再把症状描述细一点。 | 1 | 小麦条锈病 | 危害高级 | 条锈病专用 YOLO-ACBG | 定位 | 模型置信度 69% | 2 | 小麦叶锈病 | 危害中级 | 通用 YOLOv8 | 定位 | ",
+        "apiFail": [],
+        "pageErrs": []
+      }
+    },
+    {
+      "name": "生成完整防治处方（DeepSeek RAG）",
+      "ok": true,
+      "detail": {
+        "qaStatus": 200,
+        "lenDelta": 662,
+        "apiFail": []
+      }
+    },
+    {
+      "name": "农技助手抽屉 DeepSeek SSE 流式回答渲染",
+      "ok": true,
+      "detail": {
+        "len": 1298,
+        "apiFail": [],
+        "pageErrs": []
+      }
+    },
+    {
+      "name": "问诊详情发送回复",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "apiFail": [],
+        "pageErrs": []
+      }
+    },
+    {
+      "name": "标注工作台真实样本渲染与提交标注",
+      "ok": true,
+      "detail": {
+        "snippet": "",
+        "apiFail": []
+      }
+    },
+    {
+      "name": "运营分析自动分析报告与指标图表",
+      "ok": true,
+      "detail": {
+        "len": 580
+      }
+    },
+    {
+      "name": "防治指南真实 Open-Meteo 天气与风险",
+      "ok": true,
+      "detail": {
+        "len": 1218
+      }
+    }
+  ]
+}

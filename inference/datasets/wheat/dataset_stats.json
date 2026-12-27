@@ -1,0 +1,69 @@
+{
+  "source": "Inria AgML datasets (CC-BY-4.0)",
+  "classes": [
+    "白粉病",
+    "赤霉病",
+    "小麦叶锈病",
+    "小麦条锈病",
+    "小麦颖枯病",
+    "蚜虫",
+    "纹枯病",
+    "麦蜘蛛",
+    "黑穗病",
+    "全蚀病",
+    "健康"
+  ],
+  "splits": {
+    "test": 480,
+    "train": 3823,
+    "val": 436
+  },
+  "per_class": {
+    "白粉病": {
+      "images": 504,
+      "boxes": 1337
+    },
+    "赤霉病": {
+      "images": 1346,
+      "boxes": 1581
+    },
+    "小麦叶锈病": {
+      "images": 755,
+      "boxes": 1152
+    },
+    "小麦条锈病": {
+      "images": 443,
+      "boxes": 593
+    },
+    "小麦颖枯病": {
+      "images": 425,
+      "boxes": 426
+    },
+    "蚜虫": {
+      "images": 77,
+      "boxes": 171
+    },
+    "纹枯病": {
+      "images": 61,
+      "boxes": 100
+    },
+    "麦蜘蛛": {
+      "images": 72,
+      "boxes": 180
+    },
+    "黑穗病": {
+      "images": 78,
+      "boxes": 170
+    },
+    "全蚀病": {
+      "images": 58,
+      "boxes": 116
+    },
+    "健康": {
+      "images": 1044,
+      "boxes": 1469
+    }
+  },
+  "total_images": 4739,
+  "total_boxes": 7295
+}

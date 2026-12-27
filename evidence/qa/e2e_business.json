@@ -1,0 +1,164 @@
+{
+  "version": "2.2.1-qa",
+  "tests": [
+    {
+      "name": "地块档案：导出地块表 CSV",
+      "ok": true,
+      "detail": {
+        "download": "地块档案.csv",
+        "hasHeader": true,
+        "len": 651,
+        "errors": []
+      }
+    },
+    {
+      "name": "诊断记录：详情弹窗 + 导出 CSV",
+      "ok": true,
+      "detail": {
+        "detailOk": true,
+        "download": "麦智诊诊断记录_2026-12-27.csv",
+        "csvHeader": "编号,图片编号,病害类型,置信度,地块ID,区域,经度,纬度,诊断用户,备注,诊断时间\r | 507,cda309745ba",
+        "errors": []
+      }
+    },
+    {
+      "name": "防治调度：下发防治工单并展示工单号",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "hasTicketNo": true,
+        "errors": []
+      }
+    },
+    {
+      "name": "AI 能力中枢：运行检索评测并展示真实结果",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "seeResult": true,
+        "errors": []
+      }
+    },
+    {
+      "name": "安全治理中心：防护项 8/8 与登录态势渲染",
+      "ok": true,
+      "detail": {
+        "has88": true,
+        "errors": []
+      }
+    },
+    {
+      "name": "模型网关：DeepSeek 已配 Key、三模型角色激活、实测通过",
+      "ok": true,
+      "detail": {
+        "snippet": "麦智诊 | WHEAT AI DOCTOR | 首页总览 | 无人机巡检 | 惠农政策 | 档案数据 | 运营分析 | AI 能力中枢 | 系统管理 | 权限设置 | 反馈管理 | 申请管理 | 资质档案箱 | 工单台账 | 安全治理 | 个人中心 | 收起 | 模型网关 | 通知 | 晨光 | 使用引导 | 平台管理员 | 1 | / 4 | 厂商已配 Key | 3 | / 3 | 三模型角色激活 | 1 | 自定义 API 端点 | 厂商密钥 | 已配 Key | 1/4 | 实测通过 | 1 | 进入管理 → | 问答生成链路 | 已激活 | 3/3 | 进入管理 → | 自定义 API / 模型 | 已登记 | 进入管理 → | 管理助手",
+        "errors": []
+      }
+    },
+    {
+      "name": "工单台账：查看详情弹窗（补齐接口）",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "dialog": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "系统管理：申请管理/资质档案箱渲染与档案抽屉",
+      "ok": true,
+      "detail": {
+        "appsOk": true,
+        "arcsOk": true,
+        "drawerOk": true,
+        "errors": []
+      }
+    },
+    {
+      "name": "惠农政策：关键词搜索生效",
+      "ok": true,
+      "detail": {
+        "inputPh": "搜政策名称、文号或关键词，如「最低收购价」「完全成本保险」「耕地地力」",
+        "snippet": "案 | 现行有效 | 防灾减灾 | 农技植保〔2026〕12号 | 全国农业技术推广服务中心 | 发布 2026-02-18 | 全国 | 部署条锈病、赤霉病、蚜虫等重大病虫害监测防控与统防统治工作。 | 条锈病“发现一点、控制一片” | 赤霉病坚持预防为主、见花打药 | 推进高效低风险药剂替代 | 就这条问助手 | 河南省小麦“一喷三防”补助实施方案 | 现行有效 | 补贴 | 豫农文〔2026〕56号 | 河南省农业农村厅 | 发布 2026-03-10 | 河南",
+        "errors": []
+      }
+    },
+    {
+      "name": "病害图谱：搜索条锈病并过滤结果",
+      "ok": true,
+      "detail": {
+        "ph": "搜病名或别名",
+        "snippet": "· 虫害 24 | 类型 | 全部 | 病害 34 | 虫害 24 | 危害 | 全部 | 高危 16 | 中危 35 | 类别 | 全部（58） | 真菌病害（25） | 害虫（13） | 线虫病害（2） | 病毒病害（4） | 细菌病害（3） | 刺吸式害虫（3） | 螨类害虫（2） | 双翅目害虫（4） | 地下害虫（1） | 鞘翅目害虫（1） | 分组视图 | 危害高级 | 危害中级 | 危害低级 | 舒适 | 紧凑 | 病害 | 共 2 条 | 危害高级 | 2 条 | 锈病 | 病害 | 危害高级 | 真菌病害 |  | 叶子上长出橙黄到红褐色的粉疱，一碰就掉粉。条锈是沿着叶脉排成黄线条，叶锈是散生的橘红",
+        "errors": []
+      }
+    },
+    {
+      "name": "无人机巡检：任务列表→查看报告",
+      "ok": true,
+      "detail": {
+        "hash": "/uav-report/13",
+        "errors": []
+      }
+    },
+    {
+      "name": "QA 补齐接口：KG 统计/模型 guard/维护状态/区划/导出 CSV 全链路",
+      "ok": true,
+      "detail": {
+        "kgstats": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 1105,
+          "head": "{\"ready\":true,\"backend\":\"memory\",\"nodes\":559,\"relations\":783,\"node_types\":{\"Dise"
+        },
+        "guard100": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 320,
+          "head": "{\"version_id\":100,\"version\":\"yolov8-best.pt\",\"report\":{\"verdict\":\"promote\",\"chec"
+        },
+        "housekeeping": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 70,
+          "head": "{\"enabled\":true,\"retention_days\":7,\"last_run\":null,\"last_result\":null}"
+        },
+        "regionSearch": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 167,
+          "head": "{\"items\":[{\"code\":\"4101\",\"name\":\"郑州市\",\"level\":2,\"parent_code\":\"41\",\"lat\":34.7466"
+        },
+        "regionChildren": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 2407,
+          "head": "{\"level\":2,\"level_name\":\"市\",\"items\":[{\"code\":\"4101\",\"name\":\"郑州市\",\"level\":2,\"pare"
+        },
+        "gis": {
+          "status": 200,
+          "ct": "application/json",
+          "len": 2188,
+          "head": "{\"level\":\"province\",\"region\":\"河南省\",\"plot_total\":8,\"detection_total\":19,\"area_mu\""
+        },
+        "exportUsers": {
+          "status": 200,
+          "ct": "text/csv",
+          "len": 436,
+          "head": "编号,用户名,姓名,角色,单位,状态,诊断次数,注册时间\r\n1,farmer,示范农户,农户,郑东种粮合作社,正常,16,2026-10-01 09:00:00"
+        },
+        "exportPlots": {
+          "status": 200,
+          "ct": "text/csv",
+          "len": 650,
+          "head": "编号,地块名称,地块编码,区域,面积(亩),作物,品种,状态,最近诊断,最近检出时间,经度,纬度\r\n17,冒烟测试地块,,河南省郑州市,88,小麦,郑麦 136"
+        },
+        "exportQa": {
+          "status": 200,
+          "ct": "text/csv",
+          "len": 2986,
+          "head": "编号,提问,回答,病种,模型,提问用户,时间\r\n108,蚜虫怎么防治？,# 小麦蚜虫防治要点 **结论：蚜虫防在抽穗—灌浆期前，达标再打药，穗部是关键；同时要“"
+        }
+      }
+    }
+  ]
+}

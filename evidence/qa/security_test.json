@@ -1,0 +1,235 @@
+{
+  "version": "2.2.1-qa",
+  "tests": [
+    {
+      "cat": "认证",
+      "name": "未登录访问受保护业务接口一律 401",
+      "pass": true,
+      "detail": {
+        "passed": 8,
+        "total": 8
+      }
+    },
+    {
+      "cat": "认证",
+      "name": "公开接口 /api/public/stats 未登录可访问",
+      "pass": true
+    },
+    {
+      "cat": "认证",
+      "name": "健康检查 /api/health 公开",
+      "pass": true
+    },
+    {
+      "cat": "授权",
+      "name": "管理员专属接口对农户/农技站均返回 403",
+      "pass": true,
+      "detail": {
+        "passed": 8,
+        "total": 8,
+        "fails": []
+      }
+    },
+    {
+      "cat": "授权",
+      "name": "标注/学习接口：农技站可读，农户 403",
+      "pass": true,
+      "detail": {
+        "station": 200,
+        "farmer": 403
+      }
+    },
+    {
+      "cat": "授权",
+      "name": "无人机写操作：农户 403、农技站可创建",
+      "pass": true,
+      "detail": {
+        "farmer": 403,
+        "station": 200
+      }
+    },
+    {
+      "cat": "授权",
+      "name": "越权写操作（改角色/提交标注）被 403 拦截",
+      "pass": true,
+      "detail": {
+        "role": 403,
+        "annotate": 403
+      }
+    },
+    {
+      "cat": "Token",
+      "name": "伪造管理员 payload 无签名被拒绝（401）",
+      "pass": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "cat": "Token",
+      "name": "篡改签名的 token 被拒绝",
+      "pass": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "cat": "Token",
+      "name": "合法签名 token 正常通过",
+      "pass": true
+    },
+    {
+      "cat": "注册",
+      "name": "公开注册传 role=admin 只得到农户角色（不可提权）",
+      "pass": true,
+      "detail": {
+        "registerStatus": 200,
+        "role": "farmer",
+        "adminAccess": 403
+      }
+    },
+    {
+      "cat": "边界",
+      "name": "PUT 不存在的地块返回 404 且不误改其他地块",
+      "pass": true,
+      "detail": {
+        "put": 404,
+        "before": "郑东示范麦田 1 号",
+        "after": "郑东示范麦田 1 号"
+      }
+    },
+    {
+      "cat": "边界",
+      "name": "DELETE 不存在的检测记录返回 404",
+      "pass": true,
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "cat": "边界",
+      "name": "不存在的工单详情返回 404",
+      "pass": true,
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "cat": "注入",
+      "name": "SQL 注入字符串作为关键字被安全处理（200 且数据未受损）",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "cat": "注入",
+      "name": "XSS payload 提交被接受为纯文本数据（200）",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "cat": "健壮性",
+      "name": "畸形 JSON 请求体不导致 5xx",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "cat": "健壮性",
+      "name": "非法分页参数不导致 5xx",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "cat": "健壮性",
+      "name": "负页码/超大分页被钳制",
+      "pass": true,
+      "detail": {
+        "len": 19
+      }
+    },
+    {
+      "cat": "健壮性",
+      "name": "空问题返回 400",
+      "pass": true,
+      "detail": {
+        "status": 400
+      }
+    },
+    {
+      "cat": "健壮性",
+      "name": "非图片内容提交检测返回 400（或 4xx）",
+      "pass": true,
+      "detail": {
+        "status": 400,
+        "detail": "缺少图片文件：请上传 JPG / PNG / WEBP 图片"
+      }
+    },
+    {
+      "cat": "上传",
+      "name": "伪造 jpg 魔数的文件被 400 拒绝",
+      "pass": true,
+      "detail": {
+        "status": 400,
+        "detail": "文件格式不支持：仅接受 JPG / PNG / WEBP 图片"
+      }
+    },
+    {
+      "cat": "路径穿越",
+      "name": "静态路径穿越/读取运行密钥被阻止",
+      "pass": true,
+      "detail": {
+        "details": [
+          [
+            "/static/../server.mjs",
+            200,
+            false
+          ],
+          [
+            "/static/%2e%2e/server.mjs",
+            200,
+            false
+          ],
+          [
+            "/..%2fserver.mjs",
+            200,
+            false
+          ],
+          [
+            "/static/uploads/../../data/runtime/llm_key.json",
+            200,
+            false
+          ],
+          [
+            "/static/..%2f..%2fdata/runtime/llm_key.json",
+            200,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cat": "路径穿越",
+      "name": "API 路径穿越不绕过权限",
+      "pass": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "cat": "数据隔离",
+      "name": "农户只能看到自己的工单（均为 farmer 用户）",
+      "pass": true,
+      "detail": {
+        "count": 11,
+        "adminCount": 11
+      }
+    }
+  ]
+}

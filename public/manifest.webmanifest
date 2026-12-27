@@ -1,0 +1,18 @@
+{
+  "name": "麦智诊 · 小麦病虫害智能诊断与防治决策平台",
+  "short_name": "麦智诊",
+  "description": "拍照即诊断、循证式问答、气象作业决策与主动学习飞轮闭环。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#04140d",
+  "theme_color": "#04140d",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,1 @@
+{"detail":[{"type":"string_too_short","loc":["query","code"],"msg":"String should have at least 2 characters","input":"1","ctx":{"min_length":2}}]}

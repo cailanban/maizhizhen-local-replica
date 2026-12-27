@@ -1,0 +1,161 @@
+{
+  "generic": {
+    "task": "generic",
+    "weight": "yolov8-best.pt",
+    "weight_mb": 6.47,
+    "epochs": 12,
+    "imgsz": 416,
+    "trained_at": "2026-12-27 15:28:57",
+    "mAP50": 0.17158,
+    "mAP50_95": 0.07567,
+    "precision": 0.64743,
+    "recall": 0.15336,
+    "train_box_loss": 2.04902,
+    "val_box_loss": 2.19893,
+    "classes": [
+      "白粉病",
+      "赤霉病",
+      "小麦叶锈病",
+      "小麦条锈病",
+      "小麦颖枯病",
+      "蚜虫",
+      "纹枯病",
+      "麦蜘蛛",
+      "黑穗病",
+      "全蚀病",
+      "健康"
+    ],
+    "dataset": {
+      "source": "Inria AgML datasets (CC-BY-4.0)",
+      "classes": [
+        "白粉病",
+        "赤霉病",
+        "小麦叶锈病",
+        "小麦条锈病",
+        "小麦颖枯病",
+        "蚜虫",
+        "纹枯病",
+        "麦蜘蛛",
+        "黑穗病",
+        "全蚀病",
+        "健康"
+      ],
+      "splits": {
+        "test": 480,
+        "train": 3823,
+        "val": 436
+      },
+      "per_class": {
+        "白粉病": {
+          "images": 504,
+          "boxes": 1337
+        },
+        "赤霉病": {
+          "images": 1346,
+          "boxes": 1581
+        },
+        "小麦叶锈病": {
+          "images": 755,
+          "boxes": 1152
+        },
+        "小麦条锈病": {
+          "images": 443,
+          "boxes": 593
+        },
+        "小麦颖枯病": {
+          "images": 425,
+          "boxes": 426
+        },
+        "蚜虫": {
+          "images": 77,
+          "boxes": 171
+        },
+        "纹枯病": {
+          "images": 61,
+          "boxes": 100
+        },
+        "麦蜘蛛": {
+          "images": 72,
+          "boxes": 180
+        },
+        "黑穗病": {
+          "images": 78,
+          "boxes": 170
+        },
+        "全蚀病": {
+          "images": 58,
+          "boxes": 116
+        },
+        "健康": {
+          "images": 1044,
+          "boxes": 1469
+        }
+      },
+      "total_images": 4739,
+      "total_boxes": 7295
+    },
+    "base": "yolov8n.pt",
+    "source_dataset": "InriaXagriscienceFM (AgML, CC-BY-4.0) 小麦病害检测数据集",
+    "test_mAP50": 0.1946,
+    "test_mAP50_95": 0.0885,
+    "test_precision": 0.6239,
+    "test_recall": 0.191
+  },
+  "updated_at": "2026-12-27 15:42:37",
+  "ebs": {
+    "task": "ebs",
+    "weight": "ebs_yolo.pt",
+    "weight_mb": 6.47,
+    "epochs": 6,
+    "imgsz": 416,
+    "trained_at": "2026-12-27 15:38:47",
+    "mAP50": 0.32397,
+    "mAP50_95": 0.1462,
+    "precision": 0.35902,
+    "recall": 0.30534,
+    "train_box_loss": 2.06385,
+    "val_box_loss": 2.035,
+    "classes": [
+      "赤霉病"
+    ],
+    "dataset": {
+      "train": 1104,
+      "val": 115,
+      "test": 127
+    },
+    "base": "best.pt",
+    "source_dataset": "InriaXagriscienceFM (AgML, CC-BY-4.0) 小麦病害检测数据集",
+    "test_mAP50": 0.33229143615469453,
+    "test_mAP50_95": 0.13828700200973187,
+    "test_precision": 0.45095977535226617,
+    "test_recall": 0.3455434626545362
+  },
+  "acbg": {
+    "task": "acbg",
+    "weight": "yolo_acbg.pt",
+    "weight_mb": 6.47,
+    "epochs": 6,
+    "imgsz": 416,
+    "trained_at": "2026-12-27 15:42:37",
+    "mAP50": 0.06819,
+    "mAP50_95": 0.03068,
+    "precision": 0.18935,
+    "recall": 0.15,
+    "train_box_loss": 1.9634,
+    "val_box_loss": 2.40976,
+    "classes": [
+      "小麦条锈病"
+    ],
+    "dataset": {
+      "train": 349,
+      "val": 37,
+      "test": 57
+    },
+    "base": "best.pt",
+    "source_dataset": "InriaXagriscienceFM (AgML, CC-BY-4.0) 小麦病害检测数据集",
+    "test_mAP50": 0.1823442217352751,
+    "test_mAP50_95": 0.06510166657768694,
+    "test_precision": 0.25537927937140825,
+    "test_recall": 0.3333333333333333
+  }
+}

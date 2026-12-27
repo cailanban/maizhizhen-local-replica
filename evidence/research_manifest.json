@@ -1,0 +1,100 @@
+{
+  "target": "https://maizhizhennongyepingtai.cloud/",
+  "local_url": "http://127.0.0.1:4173/",
+  "stack_observed": "Vue 3 + Pinia + Vue Router hash history + Element Plus + ECharts + Leaflet (Vite build)",
+  "rea_evidence": {
+    "analyze_javascript_application_parent": "ev_ecd02d35ed097b0f565a95d5dc2d99e6f75776f38e0e791d3634ea26f1d481b2",
+    "analyze_javascript_application_summary_view": "ev_2b893bffcb41fcc232b6191334ad01c4410442439fc9a4bb0c9f9c3daffec83f",
+    "list_browser_targets": "ev_d02fd279a1efac928f7a194b1a4dae683b845a375cc5b11354555c1ce92a9e0b",
+    "inspect_web_page_login": "ev_f0575f3d45d2ab50d22ec7b87d37bae6e8d49475d63ec300f59e8523383edbdc",
+    "capture_web_screenshot_login": "ev_1ccff9196c1a6a3fcbcadc00c40f9e2f2a8121a9282cee663f94925b7c4b1307"
+  },
+  "local_accounts": {
+    "farmer": {
+      "username": "farmer",
+      "password": "123456"
+    },
+    "nongjizhan": {
+      "username": "station",
+      "password": "123456"
+    },
+    "admin": {
+      "username": "admin",
+      "password": "123456"
+    }
+  },
+  "notes": [
+    "本地通过内置演示账号按钮（来自 /api/public/stats 的 demo_accounts）或上述账号密码登录；不依赖远端账号。",
+    "Pinia 在整页加载时从 localStorage 读取 token/user；测试脚本在设置 localStorage 后必须 page.reload() 或用 addInitScript 后再 goto，单纯 hash goto 不会刷新 store。",
+    "原站 store Qt(user, role) 会过滤权限：admin 排除 diagnose/annotate/history/weather（实际角色配置需以后端返回为准），nongjizhan 排除 weather；路由守卫随后按 Qt 结果判定。",
+    "首次进入有引导弹窗，关闭标记 localStorage key 为 mz_guided:<username> = '1'。",
+    "远端测试账号 mzrecon...（见 /tmp/mzz-research/test_account.json）仅用于取证，本地运行完全不依赖它。",
+    "public/ 是原站完整构建产物（含 51+ 分包、CSS、图标、5 张典型演示样例、截图结果图）；server.mjs + lib/mock-data.mjs + lib/seed.mjs 是自建本地后端与状态持久化。"
+  ],
+  "version": "2.2.0",
+  "v2.2.0_real_capabilities": {
+    "summary": "不再使用模板/模拟：真实 YOLO 检测推理 + DeepSeek 官方 API 大模型 RAG + Open-Meteo 真实气象 + 真实知识图谱",
+    "detection": {
+      "runtime": "inference/serve.py (Python + ultralytics 8.4 + PyTorch 2.8 MPS，端口 4180)",
+      "weights_dir": "inference/models/",
+      "models": {
+        "generic": "yolov8-best.pt（YOLOv8n 在 4739 图 / 7295 框 / 11 类公开小麦病害检测数据集上训练）",
+        "ebs": "ebs_yolo.pt（赤霉病单类专用，由通用权重微调）",
+        "acbg": "yolo_acbg.pt（条锈病单类专用，由通用权重微调）"
+      },
+      "training_data": {
+        "source": "InriaXagriscienceFM/bread_wheat_wheat_disease_detection + bread_wheat_field_wheat_pest_and_disease_8_cl_detection（AgML, CC-BY-4.0）",
+        "images": 4739,
+        "boxes": 7295,
+        "classes": [
+          "白粉病",
+          "赤霉病",
+          "小麦叶锈病",
+          "小麦条锈病",
+          "小麦颖枯病",
+          "蚜虫",
+          "纹枯病",
+          "麦蜘蛛",
+          "黑穗病",
+          "全蚀病",
+          "健康"
+        ],
+        "splits": {
+          "train": 3823,
+          "val": 436,
+          "test": 480
+        }
+      },
+      "reproduce_scripts": [
+        "inference/export_dataset.py",
+        "inference/train_models.py",
+        "inference/finalize.py"
+      ]
+    },
+    "qa": {
+      "provider": "DeepSeek 官方 API（OpenAI 兼容 /chat/completions，SSE 流式）",
+      "models": {
+        "main": "deepseek-v4-pro",
+        "router": "deepseek-flash",
+        "guard": "deepseek-flash"
+      },
+      "key_storage": "data/runtime/llm_key.json（权限 600，不进入交付快照；也可用环境变量 DEEPSEEK_API_KEY）",
+      "rag": "62 种病害完整档案 -> 559 节点/783 边知识图谱 + BM25/图邻居混合检索；检索评测 15 条：hybrid recall@3=1.0、MRR=1.0；TF-IDF 基线 recall=0.8667、MRR=0.6667",
+      "verified": "POST /api/qa/ask 约 18.7s/436 字、SSE 约 25.7s/407 字/278 token 块、guard 合规审查 pass"
+    },
+    "weather": {
+      "provider": "Open-Meteo（ECMWF/GFS，真实实时预报，16 天）",
+      "note": "Node 内置 CA 不识别 Let's Encrypt 新中间证书 → 使用系统 CA（/etc/ssl/cert.pem）请求；缓存 10 分钟",
+      "risk_engine": "按原站 64 病种规则（weather/diseases 阈值）对真实逐日预报计算风险、适宜侵染日、施药窗口与总结"
+    },
+    "knowledge": {
+      "details": "data/knowledge/disease_details.json（原站公开接口 62 种病害完整档案：症状/病原/条件/药剂/亩用量/安全间隔/混淆病害/参考）",
+      "graph": "data/knowledge/graph.json（559 节点：Disease 62, Chemical 61, Symptom 62, Pathogen 62, Condition 62, Part 62, Stage 59, Measure 62, Variety 38, Reference 29；783 关系）"
+    },
+    "honesty_notes": [
+      "用户业务数据（原站私有账号/地块/诊断/工单）无法获取，种子演示数据为本地构造，但所有写操作真实持久化、所有计算真实执行",
+      "检测精度受限于公开数据集与本地训练预算，真实指标见 inference/models/metrics.json（不虚标）",
+      "DeepSeek API Key 保存在 data/runtime/llm_key.json（600），交付快照不包含该文件；还原时需用户自配"
+    ]
+  }
+}

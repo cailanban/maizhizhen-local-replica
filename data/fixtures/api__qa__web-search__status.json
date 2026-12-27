@@ -1,0 +1,1 @@
+{"tavily_configured":false,"chain":["360","bing","sogou","baidu","duckduckgo"],"cooldown":{},"cache_size":0,"hint":"配置 TAVILY_API_KEY 可获得更稳定的搜索结果；未配置时走免 Key 网页抓取（360/Bing/搜狗/百度/DDG 依次降级，带相关性校验、熔断与缓存）"}

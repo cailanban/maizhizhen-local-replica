@@ -1,0 +1,1 @@
+{"available":true,"model":"vosk-model-small-cn-0.22","engine":"Sherpa-onnx 流式识别","max_seconds":30,"model_path":"/opt/maizhizhen/backend/data/models/vosk/vosk-model-small-cn-0.22","error":"","vosk":true,"sherpa":true,"sherpa_model":"Sherpa-onnx Zipformer 中文 14M（int8）","sherpa_error":"","note":"浏览器采集，音频只用于本次转写，不落盘保存。"}

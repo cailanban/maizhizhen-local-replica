@@ -1,0 +1,32 @@
+# ===== 运行时数据与密钥（绝不入库）=====
+data/runtime/
+data/cache/
+data/extra_fixtures/
+
+# ===== 训练数据与大体积训练产物（不入库；dataset.yaml / stats 通过例外保留）=====
+inference/datasets/*
+!inference/datasets/wheat/
+inference/datasets/wheat/*
+!inference/datasets/wheat/dataset.yaml
+!inference/datasets/wheat/dataset_stats.json
+inference/runs/
+inference/*.log
+runs/
+
+# ===== 依赖与系统文件 =====
+node_modules/
+.screenshots/
+.trae-html-share-packages/
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 证据目录仅保留精选测试报告（其余本地截图/中间产物不入库）=====
+evidence/e2e/
+evidence/farmer_shots/
+evidence/station_shots/
+evidence/admin_shots/
+evidence/final_route_check/
+evidence/qa/*.log

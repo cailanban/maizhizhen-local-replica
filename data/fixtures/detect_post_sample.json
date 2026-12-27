@@ -1,0 +1,501 @@
+{
+  "image_id": "5774244c6891",
+  "image_url": "/static/uploads/5774244c6891.jpg",
+  "log_id": 70,
+  "image_width": 324,
+  "image_height": 362,
+  "engine": "yolov8-best.pt",
+  "took_ms": 3576,
+  "pooled": true,
+  "pool_id": 22,
+  "pool_reason": "例行质量抽检",
+  "detections": [
+    {
+      "class_name": "rust",
+      "class_cn": "锈病",
+      "confidence": 0.8804,
+      "confidence_basis": "model",
+      "model": "acbg+generic",
+      "bbox": [
+        57.7,
+        0.1,
+        228.9,
+        359.0
+      ],
+      "bbox_norm": [
+        18.06,
+        0.04,
+        72.74,
+        98.59
+      ],
+      "wbf_agreement": 2,
+      "wbf_fused": true,
+      "severity": "高",
+      "symptoms": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。",
+      "pathogen": "小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）、禾柄锈菌（秆锈），均为空气传播的活体营养真菌，靠夏孢子反复再侵染、远距离气流扩散。",
+      "category": "真菌病害",
+      "peak_stage": "返青期—灌浆期（3—5 月），因种类与区域而异",
+      "condition": "喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈 18—25℃，相对湿度高或结露利于流行。",
+      "recommend_chemical": "三唑酮、戊唑醇、烯唑醇、丙环唑、吡唑醚菌酯、氟环唑",
+      "chemical_list": [
+        "三唑酮",
+        "戊唑醇",
+        "烯唑醇",
+        "丙环唑",
+        "吡唑醚菌酯",
+        "氟环唑"
+      ],
+      "dosage": [
+        {
+          "name": "15% 三唑酮可湿性粉剂",
+          "dose": "80—100 克/亩",
+          "type": "封锁+治疗"
+        },
+        {
+          "name": "43% 戊唑醇悬浮剂",
+          "dose": "15—20 毫升/亩",
+          "type": "内吸治疗"
+        },
+        {
+          "name": "25% 吡唑醚菌酯悬浮剂",
+          "dose": "20—30 毫升/亩",
+          "type": "保护持效"
+        }
+      ],
+      "per_mu_dosages": [
+        {
+          "product": "15% 三唑酮可湿性粉剂",
+          "raw": "80—100 克/亩",
+          "type": "封锁+治疗",
+          "min": 80.0,
+          "max": 100.0,
+          "unit": "克/亩"
+        },
+        {
+          "product": "43% 戊唑醇悬浮剂",
+          "raw": "15—20 毫升/亩",
+          "type": "内吸治疗",
+          "min": 15.0,
+          "max": 20.0,
+          "unit": "毫升/亩"
+        },
+        {
+          "product": "25% 吡唑醚菌酯悬浮剂",
+          "raw": "20—30 毫升/亩",
+          "type": "保护持效",
+          "min": 20.0,
+          "max": 30.0,
+          "unit": "毫升/亩"
+        }
+      ],
+      "method": "发现中心病株立即封锁扑灭；全田达标后亩用 15% 三唑酮可湿性粉剂 80—100 克或 43% 戊唑醇悬浮剂 15—20 毫升喷雾，间隔 7—10 天，视流行连喷 2—3 次；轮换不同作用机理药剂延缓抗药性。",
+      "agronomic": "选用抗（耐）锈病品种；适期播种避免冬前旺长；清除转主寄主（小檗等）；药剂拌种压低初始菌源。",
+      "phi": "收获前 21 天停止用药（具体以登记标签为准）",
+      "loss_rate": "大流行年可减产 30%—50%，甚至绝收",
+      "confusable": [
+        "白粉病",
+        "全蚀病",
+        "缺素性发黄"
+      ],
+      "farmer_summary": "叶子上长出橙黄到红褐色的粉疱，一碰就掉粉。条锈是沿着叶脉排成黄线条，叶锈是散生的橘红疱，秆锈在茎秆上长成大疱。春天凉湿、气流一传就爆发，减产很猛，得早发现早封锁。",
+      "resistant_varieties": "（抗病品种须合理布局、定期轮换，避免单一化导致抗性丧失）条锈：陕麦 M8003、长武 131、陕 229、陕 861、陕 927、陕 160、绵阳 15/19/20、川育 9/10、冀麦 19/26/5418、豫麦 17/35/39、京冬 8 号、京 411、百农 64、周麦 9 号、绵阳 25/26、皖麦 26/27/28、滇麦 18/19/20、渭麦 8 号、秦麦 12 号、西农 1376 等；叶锈：陕农 7859、冀 5418、鲁麦 1 号、小偃 6 号、徐州 21 号、京冬 1/8 号、京 411、百农 64、周麦 9 号、绵阳 26 号、皖麦 26/27/28、豫麦 39、龙麦 23、蒙麦 30、陇春 8139、定丰 3 号等。",
+      "references": "全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程",
+      "center_x_pct": 45.4,
+      "center_y_pct": 49.32,
+      "pos_band_h": "center",
+      "pos_band_v": "middle",
+      "position_zone": "middle_center",
+      "position_label": "中部",
+      "area_pct": 53.89,
+      "pool_id": 22
+    },
+    {
+      "class_name": "rust",
+      "class_cn": "锈病",
+      "confidence": 0.2846,
+      "confidence_basis": "model",
+      "model": "acbg",
+      "specialized": true,
+      "bbox": [
+        0.0,
+        0.0,
+        58.7,
+        361.3
+      ],
+      "bbox_norm": [
+        0.0,
+        0.0,
+        18.11,
+        99.8
+      ],
+      "evidence": "；专用模型全图召回（通用未提议）",
+      "full_recall": true,
+      "severity": "高",
+      "symptoms": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。",
+      "pathogen": "小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）、禾柄锈菌（秆锈），均为空气传播的活体营养真菌，靠夏孢子反复再侵染、远距离气流扩散。",
+      "category": "真菌病害",
+      "peak_stage": "返青期—灌浆期（3—5 月），因种类与区域而异",
+      "condition": "喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈 18—25℃，相对湿度高或结露利于流行。",
+      "recommend_chemical": "三唑酮、戊唑醇、烯唑醇、丙环唑、吡唑醚菌酯、氟环唑",
+      "chemical_list": [
+        "三唑酮",
+        "戊唑醇",
+        "烯唑醇",
+        "丙环唑",
+        "吡唑醚菌酯",
+        "氟环唑"
+      ],
+      "dosage": [
+        {
+          "name": "15% 三唑酮可湿性粉剂",
+          "dose": "80—100 克/亩",
+          "type": "封锁+治疗"
+        },
+        {
+          "name": "43% 戊唑醇悬浮剂",
+          "dose": "15—20 毫升/亩",
+          "type": "内吸治疗"
+        },
+        {
+          "name": "25% 吡唑醚菌酯悬浮剂",
+          "dose": "20—30 毫升/亩",
+          "type": "保护持效"
+        }
+      ],
+      "per_mu_dosages": [
+        {
+          "product": "15% 三唑酮可湿性粉剂",
+          "raw": "80—100 克/亩",
+          "type": "封锁+治疗",
+          "min": 80.0,
+          "max": 100.0,
+          "unit": "克/亩"
+        },
+        {
+          "product": "43% 戊唑醇悬浮剂",
+          "raw": "15—20 毫升/亩",
+          "type": "内吸治疗",
+          "min": 15.0,
+          "max": 20.0,
+          "unit": "毫升/亩"
+        },
+        {
+          "product": "25% 吡唑醚菌酯悬浮剂",
+          "raw": "20—30 毫升/亩",
+          "type": "保护持效",
+          "min": 20.0,
+          "max": 30.0,
+          "unit": "毫升/亩"
+        }
+      ],
+      "method": "发现中心病株立即封锁扑灭；全田达标后亩用 15% 三唑酮可湿性粉剂 80—100 克或 43% 戊唑醇悬浮剂 15—20 毫升喷雾，间隔 7—10 天，视流行连喷 2—3 次；轮换不同作用机理药剂延缓抗药性。",
+      "agronomic": "选用抗（耐）锈病品种；适期播种避免冬前旺长；清除转主寄主（小檗等）；药剂拌种压低初始菌源。",
+      "phi": "收获前 21 天停止用药（具体以登记标签为准）",
+      "loss_rate": "大流行年可减产 30%—50%，甚至绝收",
+      "confusable": [
+        "白粉病",
+        "全蚀病",
+        "缺素性发黄"
+      ],
+      "farmer_summary": "叶子上长出橙黄到红褐色的粉疱，一碰就掉粉。条锈是沿着叶脉排成黄线条，叶锈是散生的橘红疱，秆锈在茎秆上长成大疱。春天凉湿、气流一传就爆发，减产很猛，得早发现早封锁。",
+      "resistant_varieties": "（抗病品种须合理布局、定期轮换，避免单一化导致抗性丧失）条锈：陕麦 M8003、长武 131、陕 229、陕 861、陕 927、陕 160、绵阳 15/19/20、川育 9/10、冀麦 19/26/5418、豫麦 17/35/39、京冬 8 号、京 411、百农 64、周麦 9 号、绵阳 25/26、皖麦 26/27/28、滇麦 18/19/20、渭麦 8 号、秦麦 12 号、西农 1376 等；叶锈：陕农 7859、冀 5418、鲁麦 1 号、小偃 6 号、徐州 21 号、京冬 1/8 号、京 411、百农 64、周麦 9 号、绵阳 26 号、皖麦 26/27/28、豫麦 39、龙麦 23、蒙麦 30、陇春 8139、定丰 3 号等。",
+      "references": "全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程",
+      "center_x_pct": 9.05,
+      "center_y_pct": 49.9,
+      "pos_band_h": "left",
+      "pos_band_v": "middle",
+      "position_zone": "middle_left",
+      "position_label": "中部左侧",
+      "area_pct": 18.07,
+      "pool_id": 22
+    },
+    {
+      "class_name": "rust",
+      "class_cn": "锈病",
+      "confidence": 0.2119,
+      "confidence_basis": "model",
+      "model": "acbg",
+      "specialized": true,
+      "bbox": [
+        167.8,
+        0.0,
+        324.0,
+        361.5
+      ],
+      "bbox_norm": [
+        51.79,
+        0.0,
+        100.0,
+        99.87
+      ],
+      "evidence": "；专用模型全图召回（通用未提议）",
+      "full_recall": true,
+      "severity": "高",
+      "symptoms": "共同特征是叶片或茎秆上产生橙黄至褐红色粉状夏孢子堆（破裂散粉）。条锈：沿叶脉平行排列成虚线状鲜黄条斑；叶锈：叶片散生橘红色椭圆形疱斑、不连行；秆锈：茎秆叶鞘上深褐红色大疱斑、穿透表皮撕裂翻卷。三者大区流行性，重发田可成片枯死。",
+      "pathogen": "小麦锈菌复合种群：条形柄锈菌（条锈）、小麦叶锈菌（叶锈）、禾柄锈菌（秆锈），均为空气传播的活体营养真菌，靠夏孢子反复再侵染、远距离气流扩散。",
+      "category": "真菌病害",
+      "peak_stage": "返青期—灌浆期（3—5 月），因种类与区域而异",
+      "condition": "喜凉湿、群体郁闭、偏施氮肥、低洼麦田发病重；条锈最适 10—15℃、叶锈 15—22℃、秆锈 18—25℃，相对湿度高或结露利于流行。",
+      "recommend_chemical": "三唑酮、戊唑醇、烯唑醇、丙环唑、吡唑醚菌酯、氟环唑",
+      "chemical_list": [
+        "三唑酮",
+        "戊唑醇",
+        "烯唑醇",
+        "丙环唑",
+        "吡唑醚菌酯",
+        "氟环唑"
+      ],
+      "dosage": [
+        {
+          "name": "15% 三唑酮可湿性粉剂",
+          "dose": "80—100 克/亩",
+          "type": "封锁+治疗"
+        },
+        {
+          "name": "43% 戊唑醇悬浮剂",
+          "dose": "15—20 毫升/亩",
+          "type": "内吸治疗"
+        },
+        {
+          "name": "25% 吡唑醚菌酯悬浮剂",
+          "dose": "20—30 毫升/亩",
+          "type": "保护持效"
+        }
+      ],
+      "per_mu_dosages": [
+        {
+          "product": "15% 三唑酮可湿性粉剂",
+          "raw": "80—100 克/亩",
+          "type": "封锁+治疗",
+          "min": 80.0,
+          "max": 100.0,
+          "unit": "克/亩"
+        },
+        {
+          "product": "43% 戊唑醇悬浮剂",
+          "raw": "15—20 毫升/亩",
+          "type": "内吸治疗",
+          "min": 15.0,
+          "max": 20.0,
+          "unit": "毫升/亩"
+        },
+        {
+          "product": "25% 吡唑醚菌酯悬浮剂",
+          "raw": "20—30 毫升/亩",
+          "type": "保护持效",
+          "min": 20.0,
+          "max": 30.0,
+          "unit": "毫升/亩"
+        }
+      ],
+      "method": "发现中心病株立即封锁扑灭；全田达标后亩用 15% 三唑酮可湿性粉剂 80—100 克或 43% 戊唑醇悬浮剂 15—20 毫升喷雾，间隔 7—10 天，视流行连喷 2—3 次；轮换不同作用机理药剂延缓抗药性。",
+      "agronomic": "选用抗（耐）锈病品种；适期播种避免冬前旺长；清除转主寄主（小檗等）；药剂拌种压低初始菌源。",
+      "phi": "收获前 21 天停止用药（具体以登记标签为准）",
+      "loss_rate": "大流行年可减产 30%—50%，甚至绝收",
+      "confusable": [
+        "白粉病",
+        "全蚀病",
+        "缺素性发黄"
+      ],
+      "farmer_summary": "叶子上长出橙黄到红褐色的粉疱，一碰就掉粉。条锈是沿着叶脉排成黄线条，叶锈是散生的橘红疱，秆锈在茎秆上长成大疱。春天凉湿、气流一传就爆发，减产很猛，得早发现早封锁。",
+      "resistant_varieties": "（抗病品种须合理布局、定期轮换，避免单一化导致抗性丧失）条锈：陕麦 M8003、长武 131、陕 229、陕 861、陕 927、陕 160、绵阳 15/19/20、川育 9/10、冀麦 19/26/5418、豫麦 17/35/39、京冬 8 号、京 411、百农 64、周麦 9 号、绵阳 25/26、皖麦 26/27/28、滇麦 18/19/20、渭麦 8 号、秦麦 12 号、西农 1376 等；叶锈：陕农 7859、冀 5418、鲁麦 1 号、小偃 6 号、徐州 21 号、京冬 1/8 号、京 411、百农 64、周麦 9 号、绵阳 26 号、皖麦 26/27/28、豫麦 39、龙麦 23、蒙麦 30、陇春 8139、定丰 3 号等。",
+      "references": "全国农业技术推广服务中心《小麦条锈病等重大病虫害防控技术方案》；中国农药信息网(icama.org.cn)；《中国小麦锈病》(农业出版社)；NY/T 小麦防治技术规程",
+      "center_x_pct": 75.89,
+      "center_y_pct": 49.94,
+      "pos_band_h": "mid_right",
+      "pos_band_v": "middle",
+      "position_zone": "middle_mid_right",
+      "position_label": "中部偏右",
+      "area_pct": 48.15,
+      "pool_id": 22
+    }
+  ],
+  "lesion_count": 3,
+  "architecture": "cascade",
+  "generic_name": "YOLOv8 通用检测模型（17 类）",
+  "specialized_models": [
+    {
+      "key": "fusarium_head_blight",
+      "model_key": "ebs",
+      "name": "EBS-YOLO（赤霉病专用）",
+      "role": "赤霉病专用独立检测模型：YOLOv8n 量级，轻量、高召回，适合田间移动端 / 边缘设备实时精检，与通用模型并行互不干扰",
+      "map": 0.7894,
+      "map50": 0.7894,
+      "map50_95": 0.3939,
+      "imgsz": 675,
+      "epochs": null,
+      "best": {
+        "map50": 0.7894,
+        "map50_95": 0.3939,
+        "precision": 0.8684,
+        "recall": 0.68,
+        "imgsz": 675,
+        "params": 2926692,
+        "gflops": null,
+        "cpu_latency_ms": null,
+        "epochs": null,
+        "arch": "embedded:DetectionModel(29L,head=Detect)",
+        "weight": "ebs_yolo.pt",
+        "evaluated_at": "2026-11-03",
+        "source": "真实权重说明.txt：源工程 eval_model.py --no-write 实测（RTX 5090，训练 imgsz）",
+        "nc": 1,
+        "val_images": null,
+        "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=675"
+      },
+      "history": [
+        {
+          "map50": 0.6953,
+          "map50_95": 0.2833,
+          "precision": null,
+          "recall": null,
+          "imgsz": 640,
+          "params": null,
+          "gflops": null,
+          "cpu_latency_ms": null,
+          "epochs": 60,
+          "arch": "ebs_v2.yaml",
+          "weight": "ebs_yolo.pt",
+          "evaluated_at": "2026-10-08 20:07:34",
+          "source": "train_specialized.py:results_dict",
+          "nc": 1,
+          "val_images": 30,
+          "caliber": "nc=1 · val=30 张 · imgsz=640"
+        },
+        {
+          "map50": 0.7894,
+          "map50_95": 0.3939,
+          "precision": 0.8684,
+          "recall": 0.68,
+          "imgsz": 675,
+          "params": 2926692,
+          "gflops": null,
+          "cpu_latency_ms": null,
+          "epochs": null,
+          "arch": "embedded:DetectionModel(29L,head=Detect)",
+          "weight": "ebs_yolo.pt",
+          "evaluated_at": "2026-11-03",
+          "source": "真实权重说明.txt：源工程 eval_model.py --no-write 实测（RTX 5090，训练 imgsz）",
+          "nc": 1,
+          "val_images": null,
+          "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=675"
+        }
+      ],
+      "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=675",
+      "evaluated_at": "2026-11-03",
+      "measured": true,
+      "metric_untrusted": false,
+      "untrusted_reason": null,
+      "nc": 1,
+      "val_images": null,
+      "target_class": "fusarium_head_blight",
+      "target_file": "ebs_yolo.pt",
+      "infer_imgsz": 416,
+      "available": true,
+      "enabled": true,
+      "weight": {
+        "verified": false,
+        "manifest": "weight_manifest.json",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/opt/maizhizhen/backend/data/models/weight_manifest.json'"
+      }
+    },
+    {
+      "key": "rust",
+      "model_key": "acbg",
+      "name": "YOLO-ACBG（条锈病专用）",
+      "role": "条锈病专用独立检测模型：注意力增强型架构（ADown + C2fPSA 位置敏感注意力，见 data/models/acbg_v3.yaml），面向细小密集锈病夏孢子堆的高精度检测",
+      "map": 0.9613,
+      "map50": 0.9613,
+      "map50_95": 0.9223,
+      "imgsz": 672,
+      "epochs": null,
+      "best": {
+        "map50": 0.9613,
+        "map50_95": 0.9223,
+        "precision": 0.9201,
+        "recall": 0.8901,
+        "imgsz": 672,
+        "params": 3046756,
+        "gflops": 13.56,
+        "cpu_latency_ms": null,
+        "epochs": null,
+        "arch": "embedded:DetectionModel(30L,head=Detect)",
+        "weight": "yolo_acbg.pt",
+        "evaluated_at": "2026-11-03",
+        "source": "真实权重说明.txt：源工程 eval_model.py --no-write 实测（RTX 5090，训练 imgsz）",
+        "nc": 1,
+        "val_images": null,
+        "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=672"
+      },
+      "history": [
+        {
+          "map50": 0.718,
+          "map50_95": 0.5113,
+          "precision": null,
+          "recall": null,
+          "imgsz": 640,
+          "params": null,
+          "gflops": null,
+          "cpu_latency_ms": null,
+          "epochs": 60,
+          "arch": "acbg_v3.yaml",
+          "weight": "yolo_acbg.pt",
+          "evaluated_at": "2026-10-08 20:12:59",
+          "source": "train_specialized.py:results_dict",
+          "nc": 1,
+          "val_images": 30,
+          "caliber": "nc=1 · val=30 张 · imgsz=640"
+        },
+        {
+          "map50": 0.9613,
+          "map50_95": 0.9223,
+          "precision": 0.9201,
+          "recall": 0.8901,
+          "imgsz": 672,
+          "params": 3046756,
+          "gflops": 13.56,
+          "cpu_latency_ms": null,
+          "epochs": null,
+          "arch": "embedded:DetectionModel(30L,head=Detect)",
+          "weight": "yolo_acbg.pt",
+          "evaluated_at": "2026-11-03",
+          "source": "真实权重说明.txt：源工程 eval_model.py --no-write 实测（RTX 5090，训练 imgsz）",
+          "nc": 1,
+          "val_images": null,
+          "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=672"
+        }
+      ],
+      "caliber": "nc=1 · val=源工程验证集（张数未记录） · imgsz=672",
+      "evaluated_at": "2026-11-03",
+      "measured": true,
+      "metric_untrusted": false,
+      "untrusted_reason": null,
+      "nc": 1,
+      "val_images": null,
+      "target_class": "rust",
+      "target_file": "yolo_acbg.pt",
+      "infer_imgsz": 640,
+      "available": true,
+      "enabled": true,
+      "weight": {
+        "verified": false,
+        "manifest": "weight_manifest.json",
+        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/opt/maizhizhen/backend/data/models/weight_manifest.json'"
+      }
+    }
+  ],
+  "mode": "all",
+  "clip": {
+    "ready": false,
+    "reason": "缺少图文校验依赖：请安装 open_clip，或 transformers + torch；未找到本地图文模型：请放到 data/models/chinese-clip-vit-b-16，或指定其他本地权重目录",
+    "backend": "auto"
+  },
+  "review_hint": "",
+  "input_quality": {
+    "background_ratio": 0.008,
+    "dark_ratio": 0.008,
+    "sharpness": 21.9,
+    "lab_like": false,
+    "reasons": []
+  },
+  "class_rules": {}
+}
