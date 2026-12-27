@@ -165,14 +165,14 @@ python3 -m pip install -r inference/requirements.txt
 
 ```bash
 # 方式 A：环境变量
-export DEEPSEEK_API_KEY="sk-你的Key"
+export DEEPSEEK_API_KEY="你的-DeepSeek-API-Key"
 ```
 
 或创建 `data/runtime/llm_key.json`：
 ```json
 {
   "provider": "deepseek",
-  "api_key": "sk-你的Key",
+  "api_key": "你的-DeepSeek-API-Key",
   "base_url": "https://api.deepseek.com",
   "model": "deepseek-flash"
 }
